@@ -61,27 +61,29 @@
         "contest": "casmi26",
         "title": "CASMI 2026: Molecule ID From Mass Spectra",
         "state": "live",
-        "updated": "2026-11-26",
-        "headline": "Our best is 0.509 and tenth place is 0.532. Fragment Agreement moved five correct answers up and none down on a local panel.",
+        "updated": "2026-11-28",
+        "headline": "Our best is 0.509 and tenth place is 0.536. Two new challengers try to find missing structures on the public 0.511 base.",
         "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
         "deadline": "2026-12-14",
         "board": {
-          "rank": 876,
-          "of": 6084,
+          "rank": 1115,
+          "of": 6228,
           "best_score": 0.509,
           "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
           "higher_is_better": true,
-          "observed": "2026-11-26"
+          "observed": "2026-11-28"
         },
         "entries": {
-          "used_today": 0,
+          "used_today": 5,
           "daily_limit": 5,
-          "total": 84,
-          "observed": "2026-11-26"
+          "total": 89,
+          "observed": "2026-11-28"
         },
-        "running": [],
+        "running": [
+          "Kaggle is saving the Light Formula Rescue and Fragment Partner Join notebooks"
+        ],
         "next": [
-          "Save and submit Fragment Agreement when Kaggle refreshes the GPU quota Friday at 7 p.m. Eastern"
+          "Check both saved notebooks and submit them after the 7 p.m. Eastern slot reset"
         ]
       },
       "note": null
@@ -214,17 +216,17 @@
         "title": "Generalist Gaming Agent (GARC)",
         "state": "live",
         "updated": "2026-11-28",
-        "headline": "As of 2026-11-28T23:00:04Z: our best is 96th of 623 teams at 0.333, the leader is at 0.588. Updated by a poller.",
+        "headline": "As of 2026-11-28T23:30:05Z: our best is 96th of 624 teams at 0.333, the leader is at 0.588. Updated by a poller.",
         "kaggle_url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
         "deadline": "2027-03-01",
         "board": {
           "rank": 96,
-          "of": 623,
+          "of": 624,
           "best_score": 0.333,
           "metric": "Public score (higher is better)",
           "higher_is_better": true,
           "observed": "2026-11-28",
-          "note": "Read from the public leaderboard download at 2026-11-28T23:00:04Z."
+          "note": "Read from the public leaderboard download at 2026-11-28T23:30:05Z."
         },
         "entries": {
           "used_today": 0,
