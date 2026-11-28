@@ -1,13 +1,13 @@
 {
   "title": "The research notebook, at a glance",
-  "date": "27 November 2026",
-  "snapshot_utc": "2026-11-27T23:05:00+00:00",
+  "date": "28 November 2026",
+  "snapshot_utc": "2026-11-28T23:05:00+00:00",
   "scope": "Selected current rental campaigns and research results \u2014 not an all-time account reconciliation.",
   "spending": {
     "observed_rental_usd": 19.499,
     "qwen_cap_usd": 24,
     "glm_cap_usd": 10,
-    "unbilled": "Rentals cached (Qwen 11 Nov, GLM 10 Nov), no fresh bill. Data $57.71 provisional (call receipts 26 Nov); $0 new on 27 Nov. Twenty-seven November reports record $0 new spend (CPU, Jethro and free Kaggle quota). Rentals: Qwen cached 11 Nov 08:58 EST; GLM cached 10 Nov 14:25 EST; no fresh billing receipt, later charges and settlement unknown. Synthetic data on OpenRouter is provisional, summed from each run's own per-call usage receipts at 2026-11-26 18:00 EST, not an invoice: five-model pair-fill $36.395 (GLM pair $1.921, Kimi/Qwen/Gemini $34.474), GLM five-thousand $20.520 over three runs, a small bilingual test $0.799. Free Claude passages came through the subscription; Jethro GPU time is our own machine.",
+    "unbilled": "Rentals cached (Qwen 11 Nov, GLM 10 Nov), no fresh bill. Data $57.87 provisional (call receipts 26 and 28 Nov); about $0.15 new on 28 Nov for a 350-call Z.AI control batch, everything else free Kaggle quota, Jethro and CPU. Rentals: Qwen cached 11 Nov 08:58 EST; GLM cached 10 Nov 14:25 EST; no fresh billing receipt, later charges and settlement unknown. Synthetic data on OpenRouter is provisional, summed from each run's own per-call usage receipts at 2026-11-26 18:00 EST, not an invoice: five-model pair-fill $36.395 (GLM pair $1.921, Kimi/Qwen/Gemini $34.474), GLM five-thousand $20.520 over three runs, a small bilingual test $0.799. Free Claude passages came through the subscription; Jethro GPU time is our own machine.",
     "items": [
       {
         "title": "Qwen one-pass model",
@@ -53,11 +53,11 @@
     "observed_date": "2026-11-10"
   },
   "leaderboard": {
-    "score": 0.724,
-    "rank": 732,
-    "teams": 7283,
+    "score": 0.725,
+    "rank": 835,
+    "teams": 7360,
     "leader": 0.813,
-    "asof": "2026-11-27 18:01 EST",
+    "asof": "2026-11-28 18:01 EST",
     "history": [
       {
         "label": "Previous public ensemble",
@@ -81,6 +81,12 @@
         "label": "Lumibee recipe reproduced",
         "score": 0.724,
         "date": "25 Nov",
+        "evidence": "SUBMISSIONS.md"
+      },
+      {
+        "label": "Our GLM batch in the pattern head",
+        "score": 0.725,
+        "date": "28 Nov",
         "evidence": "SUBMISSIONS.md"
       }
     ],
@@ -129,10 +135,20 @@
         "label": "Authorship + WeMM",
         "score": 0.716,
         "delta": -0.005
+      },
+      {
+        "label": "GLM + five-model in svc4",
+        "score": 0.72,
+        "delta": -0.005
+      },
+      {
+        "label": "GLM + five-model + Claude",
+        "score": 0.72,
+        "delta": -0.005
       }
     ],
-    "pending": "Team board 0.724 with 56 submissions (was 51), rank 732 of 7283 (was 460 of 7195), leader 0.813, at 2026-11-27 18:01 EST. Top-10 cutoff 0.787, top-1% 0.732, top-5% 0.728, top-10% 0.724. Best is still entry 58883560 from 25 Nov. Today's two full entries scored 0.719 and 0.716 against the 0.721 parent; three head-only CPU entries scored 0.471, 0.460 and 0.417 (SUBMISSIONS.md).",
-    "asof_short": "2026-11-27 18:01 EST"
+    "pending": "Team board 0.725 with 59 submissions (was 56), rank 835 of 7360 (was 732 of 7283), leader 0.813, at 2026-11-28 18:01 EST. Top-10 cutoff 0.787, top-1% 0.734, top-5% 0.729, top-10% 0.726. New best is entry 59043182 (GLM batch in the pattern head). The full Ramp stack with WeMM (59069160) and full native GLM coverage (59069319) were still pending at about 18:00 EST (SUBMISSIONS.md).",
+    "asof_short": "2026-11-28 18:01 EST"
   },
   "results": [
     {
@@ -236,11 +252,11 @@
     }
   ],
   "next_bets": [
-    "Testing next, at the 7 p.m. Eastern quota reset: the sealed native group punctuation package (fixed 89, lost 2 on publisher answers) on dual T4, then the paired Ramp plus e152 rehearsal on the second lane (QUEUE.md).",
-    "Then the five built full-notebook versions of our data mixes, keeping the pool weight and the Open Pool, which the head-only entries backed.",
-    "Resource constraint: zero GPU hours and zero submissions left on 27 Nov; the strongest replays (grouping-first Ramp +0.036, Ramp with e152 +0.022) are validation only until they run on T4.",
-    "Request for the Boss: the 26 Nov decisions, making dataset version 2 public and buying about 2,000 more Gemini 3.7 Flash answers (about $21), have no recorded answer yet.",
-    "Forum 751370 (Anelie, 27 Nov): dropping late Gemini 3.7 rows cost -0.017 grouped CV, so they look genuine; keep them."
+    "Testing next: the two pending scores. If the full Ramp stack with WeMM beats 0.725 it becomes the base and gets the 2% WeMM cap and our GLM pattern head; if full GLM coverage wins, it becomes the base and the work moves to queue order.",
+    "Then build the 0.725 line with GLM data only in the pattern head; five-model and Claude passages stay out of it after two board losses.",
+    "Resource constraint: no submissions left on 28 Nov and the weekly GPU allowance is the bottleneck for full-notebook entries; the strongest replays stay validation-only until they run on T4.",
+    "Request for the Boss: the 26 Nov decisions, making dataset version 2 public and buying about 2,000 more Gemini 3.7 Flash answers (about $21), still have no recorded answer. Staff confirmed the 3.7 Flash contest text predates the 3.8 rerouting, so that route is the right one.",
+    "Forum 762499 (28 Nov) asks why so many teams sit at 0.730; we are at that wall too, so fresh ideas beat more baseline variants."
   ],
   "notes": [
     "Percentage-point validation gains use different named baselines. Never add them or compare them with leaderboard gains.",
@@ -259,7 +275,8 @@
     "14 Nov daily review 2026-11-14 18:02 EST: four sequential Kaggle reads; board score 0.693 verified, individual attribution not fetched. Other new/changed forum bodies deferred; notebook listing cached 11 Nov. Saved costs rechecked, no newer billing receipt. No matching local collector/watcher/research sync observed excluding inspection; remote process state unverified.",
     "15 Nov daily review: four sequential Kaggle reads, no retry or rate limit. Team score unchanged 0.693; individual entry attribution not fetched. Two new topic snapshots contain only titles, no body/comments; remaining changed bodies deferred, notebook listing cached 11 Nov 20:32 EST. All saved matched-data receipts and itemized rental rows rechecked; no newer billing receipt. No matching local collector/watcher/research sync observed excluding inspection; remote jobs and live billing unverified.",
     "16 Nov daily review: five attempted Kaggle reads including one duplicate listing and repeated successful thread read after a local wrapper error; no HTTP rate limit. Team best unchanged 0.693; rank 765 of 6121. Updated thread 759103 reports encoder baselines, attributed not independently verified. Other changed bodies deferred; notebook listing cached 11 Nov 20:32 EST. Itemized rentals and matched-data receipts rechecked; no newer billing receipt. No matching local collector/watcher/research sync observed excluding inspection; remote jobs and live billing unverified.",
-    "17 Nov daily review: four sequential Kaggle reads (board, newest topics, two changed threads), no retries or rate limit. Team best 0.702, rank 168 of 6229. Individual attribution unverified; no new original research report on current main. Community author reports 0.616 encoder blend and punctuation signals, not our measurements; recruitment comment reports trimming without receipts. Notebook listing cached 11 Nov 20:32 EST; other bodies deferred. Original itemized rentals and 1470 saved matched-data receipts rechecked; no fresh billing invoice. Local process list at 18:01 EST showed no matching collector/watcher/research sync excluding inspection; remote jobs/live billing unverified."
+    "17 Nov daily review: four sequential Kaggle reads (board, newest topics, two changed threads), no retries or rate limit. Team best 0.702, rank 168 of 6229. Individual attribution unverified; no new original research report on current main. Community author reports 0.616 encoder blend and punctuation signals, not our measurements; recruitment comment reports trimming without receipts. Notebook listing cached 11 Nov 20:32 EST; other bodies deferred. Original itemized rentals and 1470 saved matched-data receipts rechecked; no fresh billing invoice. Local process list at 18:01 EST showed no matching collector/watcher/research sync excluding inspection; remote jobs/live billing unverified.",
+    "28 Nov daily review: board and forum snapshots by the runbook scripts only (40 topics, 4 new, 55 notebooks; three new topics captured title-only). Best 0.725, rank 835 of 7360. Two entries pending per the local score watchers at 22:58-22:59 UTC. New spend: about $0.15 Z.AI control batch from the report's call receipts, provisional. No fresh rental billing receipt; rentals stay cached at their 10-11 Nov dates."
   ],
   "evidence": {
     "leaderboard": "status.json",
@@ -269,12 +286,12 @@
     "mistral": "reports/2026-11-10-public-mistral-olmo-oof.md",
     "creative": "research/comparison-2026-11-03/creative-glm-kimi-matched-result-20261110.json",
     "creative_cost": "reports/scorecard/creative-usage.json",
-    "board": "reports/scorecard/board/2026-11-26.json",
+    "board": "reports/scorecard/board/2026-11-28.json",
     "scored_pair": "research/comparison-2026-11-03/submissions-58217555-58217579-scored-20261111.json",
     "qwen_cost": "research/comparison-2026-11-03/full-pool-e3-shutdown-20261111.json",
     "creative_wave2": "research/comparison-2026-11-03/creative-wave2-summary-20261110.json"
   },
-  "status_line": "Best 0.724 unchanged; rank 732 of 7283 (was 460) at 2026-11-27 18:01 EST. Five entries, none beat their parents; the GPU allowance ran out. Replays show grouping-first Ramp up +0.036 on publisher validation. No new spend; rentals cached.",
+  "status_line": "New best 0.725 from our GLM batch in the pattern head; rank 835 of 7360 at 2026-11-28 18:01 EST as the field bunches near 0.73. Five-model and Claude passages hurt (0.720). Two bold entries pending. About $0.15 new data spend; rentals cached.",
   "history_intro": "Every day of the project, from the first Kaggle try on 26 October to today: what we tried, what happened, and what it cost.",
   "spending_line": "Cached posted rental charges; data usage is separate and provisional",
   "spend_log": [
@@ -361,6 +378,13 @@
       "kind": "Data generation",
       "usd": 0.799,
       "evidence": "data_prep/pair_fill/bilingual_prompts.json"
+    },
+    {
+      "date": "2026-11-28",
+      "what": "Same-settings GLM control batch, 350 Z.AI calls through OpenRouter; provisional from call receipts",
+      "kind": "Data generation",
+      "usd": 0.153,
+      "evidence": "reports/2026-11-28-glm-same-setting-t4.md"
     }
   ],
   "chapters": [
@@ -431,6 +455,11 @@
       "name": "Bilingual test usage",
       "used": 0.799,
       "cap": 3
+    },
+    {
+      "name": "Same-settings GLM control usage (Flash $0.45 + GLM $0.65 ceilings)",
+      "used": 0.153,
+      "cap": 1.1
     }
   ]
 }
