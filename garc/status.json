@@ -4,17 +4,17 @@
   "title": "Generalist Gaming Agent (GARC)",
   "state": "live",
   "updated": "2026-11-28",
-  "headline": "As of 2026-11-28T22:30:03Z: our best is 95th of 622 teams at 0.333, the leader is at 0.588. Updated by a poller.",
+  "headline": "As of 2026-11-28T23:00:04Z: our best is 96th of 623 teams at 0.333, the leader is at 0.588. Updated by a poller.",
   "kaggle_url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
   "deadline": "2027-03-01",
   "board": {
-    "rank": 95,
-    "of": 622,
+    "rank": 96,
+    "of": 623,
     "best_score": 0.333,
     "metric": "Public score (higher is better)",
     "higher_is_better": true,
     "observed": "2026-11-28",
-    "note": "Read from the public leaderboard download at 2026-11-28T22:30:03Z."
+    "note": "Read from the public leaderboard download at 2026-11-28T23:00:04Z."
   },
   "entries": {
     "used_today": 0,
