@@ -62,12 +62,12 @@
         "title": "CASMI 2026: Molecule ID From Mass Spectra",
         "state": "live",
         "updated": "2026-11-28",
-        "headline": "A wider search put 23 additional molecules first in local testing. Kaggle is validating it.",
+        "headline": "The larger search fixed 31 first guesses on 287 local molecules. Kaggle is validating it.",
         "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
         "deadline": "2026-12-14",
         "board": {
-          "rank": 1137,
-          "of": 6234,
+          "rank": 1141,
+          "of": 6237,
           "best_score": 0.509,
           "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
           "higher_is_better": true,
@@ -80,12 +80,12 @@
           "observed": "2026-11-28"
         },
         "running": [
-          "The wide search and shortlist reranker are validating on Kaggle",
-          "Three submissions await Kaggle scores, with two daily slots left"
+          "Three wide-search notebooks are validating on Kaggle",
+          "Three earlier submissions await scores, with two daily slots left"
         ],
         "next": [
-          "Submit the wider search and shortlist reranker once Kaggle validates them",
-          "Compare the pending scores with the 0.509 best and the 0.536 top-ten cutoff"
+          "Submit the strongest validated notebooks",
+          "Check the pending scores against the 0.536 top-ten cutoff"
         ]
       },
       "note": null
