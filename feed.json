@@ -141,27 +141,27 @@
         "contest": "credit-card-fraud",
         "title": "Predicting Credit Card Fraud",
         "state": "live",
-        "updated": "2026-11-27",
-        "headline": "Our best verified public ROC AUC is 0.95579, achieved by the merchant-risk correction in slot 059.",
+        "updated": "2026-11-29",
+        "headline": "Our verified public ROC AUC is 0.95796, ranked 43rd of 3,533 teams.",
         "kaggle_url": "https://www.kaggle.com/competitions/playground-series-s6e11",
         "deadline": "2026-11-30",
         "board": {
-          "rank": 188,
-          "of": 3295,
-          "best_score": 0.95579,
+          "rank": 43,
+          "of": 3533,
+          "best_score": 0.95796,
           "metric": "AUC (area under the ROC curve)",
           "higher_is_better": true,
-          "observed": "2026-11-27"
+          "observed": "2026-11-29"
         },
         "entries": {
           "used_today": 10,
           "daily_limit": 10,
-          "total": 83,
-          "observed": "2026-11-27"
+          "total": 93,
+          "observed": "2026-11-29"
         },
         "running": [],
         "next": [
-          "A four-epoch RealMLP candidate is prepared for the November 28 UTC window."
+          "After the UTC reset, submit and assess each final-day candidate in sequence, then review the two final selections."
         ]
       },
       "note": null
