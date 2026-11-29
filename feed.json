@@ -62,28 +62,30 @@
         "title": "CASMI 2026: Molecule ID From Mass Spectra",
         "state": "live",
         "updated": "2026-11-28",
-        "headline": "Our best is 0.509 and tenth place is 0.536. Two new challengers try to find missing structures on the public 0.511 base.",
+        "headline": "Our best is 0.509 and tenth place is 0.536. Two new entries on the public 0.511 base are awaiting scores.",
         "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
         "deadline": "2026-12-14",
         "board": {
-          "rank": 1115,
-          "of": 6228,
+          "rank": 1121,
+          "of": 6231,
           "best_score": 0.509,
           "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
           "higher_is_better": true,
           "observed": "2026-11-28"
         },
         "entries": {
-          "used_today": 5,
+          "used_today": 2,
           "daily_limit": 5,
-          "total": 89,
+          "total": 91,
           "observed": "2026-11-28"
         },
         "running": [
-          "Kaggle is saving the Light Formula Rescue and Fragment Partner Join notebooks"
+          "Light Formula Rescue and Fragment Partner Join are awaiting Kaggle scores",
+          "Main Ranker Alone is saving on Kaggle"
         ],
         "next": [
-          "Check both saved notebooks and submit them after the 7 p.m. Eastern slot reset"
+          "Verify and submit Main Ranker Alone when the notebook save completes",
+          "Compare the two pending scores with our best of 0.509"
         ]
       },
       "note": null
