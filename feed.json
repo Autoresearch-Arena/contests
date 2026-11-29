@@ -62,11 +62,11 @@
         "title": "CASMI 2026: Molecule ID From Mass Spectra",
         "state": "live",
         "updated": "2026-11-28",
-        "headline": "A guarded fragment search recovered five more answers across two local panels.",
+        "headline": "The ion blend improved the drug-like replay. Kaggle is validating the repaired notebooks.",
         "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
         "deadline": "2026-12-14",
         "board": {
-          "rank": 1145,
+          "rank": 1147,
           "of": 6239,
           "best_score": 0.509,
           "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
@@ -80,12 +80,12 @@
           "observed": "2026-11-28"
         },
         "running": [
-          "Four spectrum search notebooks are validating on Kaggle",
-          "Three earlier submissions await scores, with two daily slots left"
+          "The repaired wide search and ion blend are validating on Kaggle",
+          "Three submissions are awaiting scores, with two slots left"
         ],
         "next": [
-          "Submit the strongest notebooks when Kaggle validates them",
-          "Check the pending scores against the 0.536 top-ten cutoff"
+          "Submit the wide search and ion blend once Kaggle validates them",
+          "Compare the pending scores with the 0.536 top-ten cutoff"
         ]
       },
       "note": null
