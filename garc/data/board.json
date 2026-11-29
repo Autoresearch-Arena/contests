@@ -2,7 +2,7 @@
  "schema": "garc-leaderboard-board/1",
  "competition": "generalist-gaming-agent",
  "kaggle_url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
- "built_for": "2026-11-29T18:30:06Z",
+ "built_for": "2026-11-29T19:00:06Z",
  "snapshots": [
   {
    "taken_at": "2026-11-24T16:12:46Z",
@@ -1445,6 +1445,13 @@
    "top_score": 0.588,
    "median_score": 0.24,
    "baseline": false
+  },
+  {
+   "taken_at": "2026-11-29T19:00:06Z",
+   "teams": 690,
+   "top_score": 0.588,
+   "median_score": 0.24,
+   "baseline": false
   }
  ],
  "live": true,
@@ -1654,7 +1661,7 @@
    "score": 0.359,
    "entries": 19,
    "last_entry": "2026-11-29 12:25:24",
-   "moved": 4,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -1669,7 +1676,7 @@
    "score": 0.358,
    "entries": 16,
    "last_entry": "2026-11-29 04:47:28",
-   "moved": -1,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -1683,7 +1690,7 @@
    "score": 0.358,
    "entries": 9,
    "last_entry": "2026-11-27 10:50:26",
-   "moved": -1,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -1695,9 +1702,9 @@
     "ra1nac1d"
    ],
    "score": 0.356,
-   "entries": 13,
-   "last_entry": "2026-11-29 12:11:02",
-   "moved": -1,
+   "entries": 14,
+   "last_entry": "2026-11-29 12:51:59",
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -1711,7 +1718,7 @@
    "score": 0.356,
    "entries": 7,
    "last_entry": "2026-11-28 18:58:52",
-   "moved": -1,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -1724,8 +1731,8 @@
     "ozertuu"
    ],
    "score": 0.351,
-   "entries": 17,
-   "last_entry": "2026-11-29 12:20:12",
+   "entries": 18,
+   "last_entry": "2026-11-29 12:28:29",
    "moved": 0,
    "new_since_prev": false,
    "band": "silver"
@@ -1752,8 +1759,8 @@
     "alexchilton"
    ],
    "score": 0.35,
-   "entries": 28,
-   "last_entry": "2026-11-29 06:25:33",
+   "entries": 29,
+   "last_entry": "2026-11-29 12:24:09",
    "moved": 0,
    "new_since_prev": false,
    "band": "silver"
@@ -2032,8 +2039,8 @@
     "ajarihant"
    ],
    "score": 0.342,
-   "entries": 13,
-   "last_entry": "2026-11-29 07:59:22",
+   "entries": 14,
+   "last_entry": "2026-11-29 12:32:59",
    "moved": 0,
    "new_since_prev": false,
    "band": "silver"
@@ -2048,7 +2055,7 @@
    "score": 0.342,
    "entries": 4,
    "last_entry": "2026-11-29 12:16:31",
-   "moved": 188,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2062,7 +2069,7 @@
    "score": 0.342,
    "entries": 16,
    "last_entry": "2026-11-29 12:00:18",
-   "moved": -1,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2076,7 +2083,7 @@
    "score": 0.342,
    "entries": 6,
    "last_entry": "2026-11-28 14:00:52",
-   "moved": -1,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2090,7 +2097,7 @@
    "score": 0.341,
    "entries": 12,
    "last_entry": "2026-11-28 21:59:10",
-   "moved": -1,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2104,7 +2111,7 @@
    "score": 0.34,
    "entries": 7,
    "last_entry": "2026-11-29 11:27:32",
-   "moved": -1,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2118,7 +2125,7 @@
    "score": 0.34,
    "entries": 7,
    "last_entry": "2026-11-29 07:22:59",
-   "moved": -1,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2132,7 +2139,7 @@
    "score": 0.34,
    "entries": 10,
    "last_entry": "2026-11-29 12:09:38",
-   "moved": -1,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2146,7 +2153,7 @@
    "score": 0.34,
    "entries": 3,
    "last_entry": "2026-11-26 13:58:02",
-   "moved": -1,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2160,7 +2167,7 @@
    "score": 0.34,
    "entries": 10,
    "last_entry": "2026-11-28 08:47:40",
-   "moved": -1,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2174,7 +2181,7 @@
    "score": 0.34,
    "entries": 8,
    "last_entry": "2026-11-29 05:25:45",
-   "moved": -1,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2186,9 +2193,9 @@
     "zhitong45"
    ],
    "score": 0.34,
-   "entries": 9,
-   "last_entry": "2026-11-29 06:31:17",
-   "moved": -1,
+   "entries": 10,
+   "last_entry": "2026-11-29 12:36:06",
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2203,7 +2210,7 @@
    "score": 0.34,
    "entries": 8,
    "last_entry": "2026-11-27 23:52:10",
-   "moved": -1,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2217,7 +2224,7 @@
    "score": 0.34,
    "entries": 1,
    "last_entry": "2026-11-27 11:13:19",
-   "moved": -1,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2231,7 +2238,7 @@
    "score": 0.339,
    "entries": 10,
    "last_entry": "2026-11-26 17:30:26",
-   "moved": -1,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2245,7 +2252,7 @@
    "score": 0.339,
    "entries": 4,
    "last_entry": "2026-11-29 12:14:30",
-   "moved": 199,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2259,7 +2266,7 @@
    "score": 0.339,
    "entries": 18,
    "last_entry": "2026-11-27 06:19:25",
-   "moved": -2,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2273,7 +2280,7 @@
    "score": 0.339,
    "entries": 11,
    "last_entry": "2026-11-28 18:01:52",
-   "moved": -2,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2287,7 +2294,7 @@
    "score": 0.339,
    "entries": 7,
    "last_entry": "2026-11-28 09:06:08",
-   "moved": -2,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2301,7 +2308,7 @@
    "score": 0.339,
    "entries": 23,
    "last_entry": "2026-11-29 06:54:57",
-   "moved": -2,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2315,7 +2322,7 @@
    "score": 0.338,
    "entries": 5,
    "last_entry": "2026-11-28 15:12:46",
-   "moved": -2,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2329,7 +2336,7 @@
    "score": 0.338,
    "entries": 26,
    "last_entry": "2026-11-29 11:11:23",
-   "moved": -2,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2343,7 +2350,7 @@
    "score": 0.338,
    "entries": 5,
    "last_entry": "2026-11-26 19:46:53",
-   "moved": -2,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2357,7 +2364,7 @@
    "score": 0.338,
    "entries": 5,
    "last_entry": "2026-11-29 08:45:18",
-   "moved": -2,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2371,7 +2378,7 @@
    "score": 0.338,
    "entries": 5,
    "last_entry": "2026-11-29 06:11:06",
-   "moved": -2,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2385,7 +2392,7 @@
    "score": 0.338,
    "entries": 11,
    "last_entry": "2026-11-27 00:24:41",
-   "moved": -2,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2399,7 +2406,7 @@
    "score": 0.338,
    "entries": 12,
    "last_entry": "2026-11-29 00:16:45",
-   "moved": -2,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2413,7 +2420,7 @@
    "score": 0.338,
    "entries": 8,
    "last_entry": "2026-11-29 00:01:16",
-   "moved": -2,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2427,7 +2434,7 @@
    "score": 0.338,
    "entries": 13,
    "last_entry": "2026-11-27 23:55:22",
-   "moved": -2,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2441,7 +2448,7 @@
    "score": 0.338,
    "entries": 13,
    "last_entry": "2026-11-29 11:09:40",
-   "moved": -2,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2459,7 +2466,7 @@
    "score": 0.338,
    "entries": 7,
    "last_entry": "2026-11-28 09:43:52",
-   "moved": -2,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2473,7 +2480,7 @@
    "score": 0.338,
    "entries": 4,
    "last_entry": "2026-11-29 08:37:26",
-   "moved": -2,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2487,7 +2494,7 @@
    "score": 0.338,
    "entries": 14,
    "last_entry": "2026-11-29 07:02:51",
-   "moved": -2,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2501,7 +2508,7 @@
    "score": 0.338,
    "entries": 7,
    "last_entry": "2026-11-27 19:13:42",
-   "moved": -2,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2515,7 +2522,7 @@
    "score": 0.337,
    "entries": 11,
    "last_entry": "2026-11-29 09:01:09",
-   "moved": -2,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2529,7 +2536,7 @@
    "score": 0.337,
    "entries": 12,
    "last_entry": "2026-11-29 00:43:02",
-   "moved": -2,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2543,8 +2550,8 @@
    "score": 0.337,
    "entries": 1,
    "last_entry": "2026-11-29 12:00:35",
-   "moved": null,
-   "new_since_prev": true,
+   "moved": 0,
+   "new_since_prev": false,
    "band": "silver"
   },
   {
@@ -2557,7 +2564,7 @@
    "score": 0.337,
    "entries": 5,
    "last_entry": "2026-11-28 08:03:51",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2572,7 +2579,7 @@
    "score": 0.337,
    "entries": 12,
    "last_entry": "2026-11-29 07:41:24",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2586,7 +2593,7 @@
    "score": 0.337,
    "entries": 4,
    "last_entry": "2026-11-27 07:13:25",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2600,7 +2607,7 @@
    "score": 0.337,
    "entries": 13,
    "last_entry": "2026-11-29 04:51:24",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2614,7 +2621,7 @@
    "score": 0.337,
    "entries": 4,
    "last_entry": "2026-11-26 07:01:35",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2628,7 +2635,7 @@
    "score": 0.337,
    "entries": 3,
    "last_entry": "2026-11-29 02:45:31",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2642,7 +2649,7 @@
    "score": 0.337,
    "entries": 10,
    "last_entry": "2026-11-28 13:47:31",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2656,7 +2663,7 @@
    "score": 0.337,
    "entries": 5,
    "last_entry": "2026-11-26 10:47:43",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2670,7 +2677,7 @@
    "score": 0.336,
    "entries": 16,
    "last_entry": "2026-11-29 07:02:37",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2684,7 +2691,7 @@
    "score": 0.336,
    "entries": 9,
    "last_entry": "2026-11-29 08:48:52",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2698,7 +2705,7 @@
    "score": 0.336,
    "entries": 2,
    "last_entry": "2026-11-28 22:57:03",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2710,9 +2717,9 @@
     "thtooong"
    ],
    "score": 0.336,
-   "entries": 1,
-   "last_entry": "2026-11-28 12:10:29",
-   "moved": -3,
+   "entries": 2,
+   "last_entry": "2026-11-29 12:34:14",
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2726,7 +2733,7 @@
    "score": 0.336,
    "entries": 5,
    "last_entry": "2026-11-29 01:08:31",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2740,7 +2747,7 @@
    "score": 0.336,
    "entries": 3,
    "last_entry": "2026-11-28 14:09:57",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2752,9 +2759,9 @@
     "hyunsikpark"
    ],
    "score": 0.336,
-   "entries": 29,
-   "last_entry": "2026-11-29 06:33:09",
-   "moved": -3,
+   "entries": 30,
+   "last_entry": "2026-11-29 12:46:27",
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2768,7 +2775,7 @@
    "score": 0.336,
    "entries": 3,
    "last_entry": "2026-11-29 09:13:59",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2782,7 +2789,7 @@
    "score": 0.336,
    "entries": 1,
    "last_entry": "2026-11-29 11:19:53",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2796,7 +2803,7 @@
    "score": 0.336,
    "entries": 4,
    "last_entry": "2026-11-28 20:59:31",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2810,7 +2817,7 @@
    "score": 0.335,
    "entries": 12,
    "last_entry": "2026-11-28 05:29:27",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2824,7 +2831,7 @@
    "score": 0.335,
    "entries": 10,
    "last_entry": "2026-11-28 10:54:10",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2838,7 +2845,7 @@
    "score": 0.335,
    "entries": 9,
    "last_entry": "2026-11-29 10:21:37",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2852,7 +2859,7 @@
    "score": 0.335,
    "entries": 15,
    "last_entry": "2026-11-29 06:43:42",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2866,7 +2873,7 @@
    "score": 0.335,
    "entries": 12,
    "last_entry": "2026-11-29 09:19:02",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2880,7 +2887,7 @@
    "score": 0.335,
    "entries": 1,
    "last_entry": "2026-11-29 11:23:29",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2894,7 +2901,7 @@
    "score": 0.335,
    "entries": 5,
    "last_entry": "2026-11-29 06:22:03",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2908,7 +2915,7 @@
    "score": 0.335,
    "entries": 13,
    "last_entry": "2026-11-29 06:14:37",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2922,7 +2929,7 @@
    "score": 0.335,
    "entries": 7,
    "last_entry": "2026-11-29 03:04:55",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2936,7 +2943,7 @@
    "score": 0.334,
    "entries": 7,
    "last_entry": "2026-11-27 19:46:22",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2950,7 +2957,7 @@
    "score": 0.334,
    "entries": 7,
    "last_entry": "2026-11-29 11:01:39",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2964,7 +2971,7 @@
    "score": 0.334,
    "entries": 3,
    "last_entry": "2026-11-29 07:13:48",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2978,7 +2985,7 @@
    "score": 0.334,
    "entries": 5,
    "last_entry": "2026-11-29 06:41:56",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2992,12 +2999,26 @@
    "score": 0.334,
    "entries": 1,
    "last_entry": "2026-11-26 13:35:17",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "silver"
   },
   {
    "rank": 110,
+   "team_id": "17455668",
+   "team": "binhle2410",
+   "members": [
+    "binhle2410"
+   ],
+   "score": 0.334,
+   "entries": 16,
+   "last_entry": "2026-11-29 12:37:47",
+   "moved": 45,
+   "new_since_prev": false,
+   "band": "silver"
+  },
+  {
+   "rank": 111,
    "team_id": "17472204",
    "team": "永雏塔菲",
    "members": [
@@ -3006,12 +3027,12 @@
    "score": 0.334,
    "entries": 5,
    "last_entry": "2026-11-29 11:07:38",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 111,
+   "rank": 112,
    "team_id": "17455246",
    "team": "Sahil Yadav",
    "members": [
@@ -3020,12 +3041,12 @@
    "score": 0.334,
    "entries": 1,
    "last_entry": "2026-11-26 06:57:54",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 112,
+   "rank": 113,
    "team_id": "17461744",
    "team": "jasy",
    "members": [
@@ -3034,12 +3055,12 @@
    "score": 0.334,
    "entries": 7,
    "last_entry": "2026-11-29 03:23:45",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 113,
+   "rank": 114,
    "team_id": "17445249",
    "team": "feng chen202",
    "members": [
@@ -3048,12 +3069,12 @@
    "score": 0.334,
    "entries": 5,
    "last_entry": "2026-11-27 02:26:09",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 114,
+   "rank": 115,
    "team_id": "17433538",
    "team": "Giridharan R",
    "members": [
@@ -3062,12 +3083,12 @@
    "score": 0.334,
    "entries": 13,
    "last_entry": "2026-11-28 04:47:48",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 115,
+   "rank": 116,
    "team_id": "17440352",
    "team": "Bohdan Somriakov",
    "members": [
@@ -3076,12 +3097,12 @@
    "score": 0.334,
    "entries": 5,
    "last_entry": "2026-11-27 07:32:22",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 116,
+   "rank": 117,
    "team_id": "17434298",
    "team": "sanyul",
    "members": [
@@ -3090,12 +3111,12 @@
    "score": 0.334,
    "entries": 8,
    "last_entry": "2026-11-28 01:33:45",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 117,
+   "rank": 118,
    "team_id": "17446721",
    "team": "Prince AJ CUYOS",
    "members": [
@@ -3104,12 +3125,26 @@
    "score": 0.334,
    "entries": 4,
    "last_entry": "2026-11-26 12:04:08",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 118,
+   "rank": 119,
+   "team_id": "17434181",
+   "team": "Bao Tran",
+   "members": [
+    "solirus"
+   ],
+   "score": 0.334,
+   "entries": 5,
+   "last_entry": "2026-11-29 12:30:25",
+   "moved": 130,
+   "new_since_prev": false,
+   "band": "silver"
+  },
+  {
+   "rank": 120,
    "team_id": "17461968",
    "team": "Sung Heo",
    "members": [
@@ -3118,12 +3153,12 @@
    "score": 0.334,
    "entries": 4,
    "last_entry": "2026-11-28 12:32:42",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 119,
+   "rank": 121,
    "team_id": "17467224",
    "team": "Harijs Ceriņš",
    "members": [
@@ -3132,12 +3167,12 @@
    "score": 0.334,
    "entries": 6,
    "last_entry": "2026-11-29 05:09:37",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 120,
+   "rank": 122,
    "team_id": "17458870",
    "team": "jiangnanxn",
    "members": [
@@ -3146,12 +3181,12 @@
    "score": 0.334,
    "entries": 11,
    "last_entry": "2026-11-29 06:51:07",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 121,
+   "rank": 123,
    "team_id": "17433636",
    "team": "Saiprakash Nayak",
    "members": [
@@ -3160,12 +3195,12 @@
    "score": 0.334,
    "entries": 17,
    "last_entry": "2026-11-29 06:12:15",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 122,
+   "rank": 124,
    "team_id": "17439768",
    "team": "Staratnyte",
    "members": [
@@ -3174,12 +3209,12 @@
    "score": 0.334,
    "entries": 8,
    "last_entry": "2026-11-29 07:27:29",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 123,
+   "rank": 125,
    "team_id": "17474820",
    "team": "Mazka Buana Hidayat",
    "members": [
@@ -3188,12 +3223,12 @@
    "score": 0.334,
    "entries": 2,
    "last_entry": "2026-11-29 10:54:54",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 124,
+   "rank": 126,
    "team_id": "17445978",
    "team": "Adaluvu",
    "members": [
@@ -3202,12 +3237,12 @@
    "score": 0.333,
    "entries": 6,
    "last_entry": "2026-11-28 06:46:03",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 125,
+   "rank": 127,
    "team_id": "17431348",
    "team": "today",
    "members": [
@@ -3216,12 +3251,12 @@
    "score": 0.333,
    "entries": 1,
    "last_entry": "2026-11-26 22:04:00",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 126,
+   "rank": 128,
    "team_id": "17437708",
    "team": "Junior_ak",
    "members": [
@@ -3230,12 +3265,12 @@
    "score": 0.333,
    "entries": 16,
    "last_entry": "2026-11-28 23:24:13",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 127,
+   "rank": 129,
    "team_id": "17430159",
    "team": "Vladislav Kartashov",
    "members": [
@@ -3244,12 +3279,12 @@
    "score": 0.333,
    "entries": 2,
    "last_entry": "2026-11-28 22:05:42",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 128,
+   "rank": 130,
    "team_id": "17464361",
    "team": "lucky syt",
    "members": [
@@ -3258,12 +3293,12 @@
    "score": 0.333,
    "entries": 8,
    "last_entry": "2026-11-29 08:06:51",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 129,
+   "rank": 131,
    "team_id": "17441448",
    "team": "Ralf",
    "members": [
@@ -3272,12 +3307,12 @@
    "score": 0.333,
    "entries": 11,
    "last_entry": "2026-11-27 13:43:48",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 130,
+   "rank": 132,
    "team_id": "17464496",
    "team": "奶龙",
    "members": [
@@ -3286,12 +3321,12 @@
    "score": 0.332,
    "entries": 10,
    "last_entry": "2026-11-29 05:30:00",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 131,
+   "rank": 133,
    "team_id": "17476116",
    "team": "Chaos",
    "members": [
@@ -3300,12 +3335,12 @@
    "score": 0.332,
    "entries": 2,
    "last_entry": "2026-11-29 11:57:35",
-   "moved": null,
-   "new_since_prev": true,
+   "moved": -2,
+   "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 132,
+   "rank": 134,
    "team_id": "17468385",
    "team": "kwon yong deuk",
    "members": [
@@ -3314,12 +3349,12 @@
    "score": 0.332,
    "entries": 2,
    "last_entry": "2026-11-27 23:07:49",
-   "moved": -4,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 133,
+   "rank": 135,
    "team_id": "17438629",
    "team": "cm391",
    "members": [
@@ -3328,12 +3363,12 @@
    "score": 0.332,
    "entries": 1,
    "last_entry": "2026-11-25 12:38:25",
-   "moved": -4,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 134,
+   "rank": 136,
    "team_id": "17433390",
    "team": "Yuxiao Wang",
    "members": [
@@ -3342,12 +3377,12 @@
    "score": 0.332,
    "entries": 3,
    "last_entry": "2026-11-25 11:19:53",
-   "moved": -4,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 135,
+   "rank": 137,
    "team_id": "17462792",
    "team": "mahmoued nemer",
    "members": [
@@ -3356,12 +3391,12 @@
    "score": 0.332,
    "entries": 5,
    "last_entry": "2026-11-29 00:25:36",
-   "moved": -4,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 136,
+   "rank": 138,
    "team_id": "17469261",
    "team": "mrkunkun",
    "members": [
@@ -3370,12 +3405,12 @@
    "score": 0.332,
    "entries": 3,
    "last_entry": "2026-11-29 05:17:26",
-   "moved": -4,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 137,
+   "rank": 139,
    "team_id": "17445583",
    "team": "KAMITOcxy",
    "members": [
@@ -3384,12 +3419,12 @@
    "score": 0.332,
    "entries": 4,
    "last_entry": "2026-11-29 05:51:05",
-   "moved": -4,
+   "moved": -2,
    "new_since_prev": false,
-   "band": "silver"
+   "band": "bronze"
   },
   {
-   "rank": 138,
+   "rank": 140,
    "team_id": "17440877",
    "team": "Elie",
    "members": [
@@ -3398,12 +3433,12 @@
    "score": 0.332,
    "entries": 10,
    "last_entry": "2026-11-28 21:23:53",
-   "moved": -4,
+   "moved": -2,
    "new_since_prev": false,
-   "band": "silver"
+   "band": "bronze"
   },
   {
-   "rank": 139,
+   "rank": 141,
    "team_id": "17447300",
    "team": "taopy2",
    "members": [
@@ -3412,12 +3447,12 @@
    "score": 0.332,
    "entries": 9,
    "last_entry": "2026-11-29 05:16:42",
-   "moved": -4,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 140,
+   "rank": 142,
    "team_id": "17433735",
    "team": "Mathurin Ache",
    "members": [
@@ -3426,12 +3461,12 @@
    "score": 0.332,
    "entries": 1,
    "last_entry": "2026-11-28 22:05:16",
-   "moved": -4,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 141,
+   "rank": 143,
    "team_id": "17430354",
    "team": "john",
    "members": [
@@ -3440,12 +3475,12 @@
    "score": 0.332,
    "entries": 7,
    "last_entry": "2026-11-29 12:12:48",
-   "moved": 15,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 142,
+   "rank": 144,
    "team_id": "17446624",
    "team": "Jules",
    "members": [
@@ -3454,12 +3489,12 @@
    "score": 0.332,
    "entries": 5,
    "last_entry": "2026-11-28 09:15:16",
-   "moved": -5,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 143,
+   "rank": 145,
    "team_id": "17447728",
    "team": "xiao-xiao",
    "members": [
@@ -3468,12 +3503,12 @@
    "score": 0.332,
    "entries": 4,
    "last_entry": "2026-11-27 19:00:51",
-   "moved": -5,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 144,
+   "rank": 146,
    "team_id": "17437614",
    "team": "Etxfdc",
    "members": [
@@ -3482,12 +3517,12 @@
    "score": 0.332,
    "entries": 6,
    "last_entry": "2026-11-27 12:52:00",
-   "moved": -5,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 145,
+   "rank": 147,
    "team_id": "17450206",
    "team": "Diaa aldeen Naser",
    "members": [
@@ -3496,12 +3531,12 @@
    "score": 0.331,
    "entries": 1,
    "last_entry": "2026-11-29 07:17:48",
-   "moved": -5,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 146,
+   "rank": 148,
    "team_id": "17459290",
    "team": "Cleo",
    "members": [
@@ -3510,12 +3545,12 @@
    "score": 0.331,
    "entries": 3,
    "last_entry": "2026-11-27 00:16:34",
-   "moved": -5,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 147,
+   "rank": 149,
    "team_id": "17437917",
    "team": "Master Teo",
    "members": [
@@ -3524,12 +3559,12 @@
    "score": 0.331,
    "entries": 6,
    "last_entry": "2026-11-29 02:16:41",
-   "moved": -5,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 148,
+   "rank": 150,
    "team_id": "17466448",
    "team": "Mohameds727",
    "members": [
@@ -3538,26 +3573,26 @@
    "score": 0.331,
    "entries": 8,
    "last_entry": "2026-11-29 08:28:54",
-   "moved": -5,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 149,
+   "rank": 151,
    "team_id": "17452799",
    "team": "Saeed Sabzeh",
    "members": [
     "saeedsabzeh"
    ],
    "score": 0.331,
-   "entries": 19,
-   "last_entry": "2026-11-29 06:19:38",
-   "moved": -5,
+   "entries": 20,
+   "last_entry": "2026-11-29 12:21:11",
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 150,
+   "rank": 152,
    "team_id": "17467670",
    "team": "⸻AgentZZ ⸻",
    "members": [
@@ -3566,12 +3601,12 @@
    "score": 0.331,
    "entries": 2,
    "last_entry": "2026-11-28 10:37:58",
-   "moved": -5,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 151,
+   "rank": 153,
    "team_id": "17474635",
    "team": "Abu Kayyisah Basyid",
    "members": [
@@ -3580,12 +3615,12 @@
    "score": 0.331,
    "entries": 1,
    "last_entry": "2026-11-29 04:15:12",
-   "moved": -5,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 152,
+   "rank": 154,
    "team_id": "17474587",
    "team": "cyberia",
    "members": [
@@ -3594,12 +3629,12 @@
    "score": 0.331,
    "entries": 1,
    "last_entry": "2026-11-29 08:33:47",
-   "moved": -5,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 153,
+   "rank": 155,
    "team_id": "17454974",
    "team": "門脇陽七詩",
    "members": [
@@ -3608,12 +3643,12 @@
    "score": 0.331,
    "entries": 3,
    "last_entry": "2026-11-27 23:46:14",
-   "moved": -5,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 154,
+   "rank": 156,
    "team_id": "17438726",
    "team": "okkoj bjj",
    "members": [
@@ -3622,26 +3657,12 @@
    "score": 0.331,
    "entries": 4,
    "last_entry": "2026-11-27 10:47:17",
-   "moved": -5,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 155,
-   "team_id": "17455668",
-   "team": "binhle2410",
-   "members": [
-    "binhle2410"
-   ],
-   "score": 0.331,
-   "entries": 15,
-   "last_entry": "2026-11-29 02:36:17",
-   "moved": -5,
-   "new_since_prev": false,
-   "band": "bronze"
-  },
-  {
-   "rank": 156,
+   "rank": 157,
    "team_id": "17432807",
    "team": "Tanaka Ai24",
    "members": [
@@ -3650,12 +3671,12 @@
    "score": 0.331,
    "entries": 22,
    "last_entry": "2026-11-29 07:06:16",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 157,
+   "rank": 158,
    "team_id": "17441469",
    "team": "Blind Playthrough",
    "members": [
@@ -3664,12 +3685,12 @@
    "score": 0.331,
    "entries": 4,
    "last_entry": "2026-11-29 01:37:01",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 158,
+   "rank": 159,
    "team_id": "17470921",
    "team": "Yukai Liu",
    "members": [
@@ -3678,12 +3699,12 @@
    "score": 0.331,
    "entries": 3,
    "last_entry": "2026-11-28 16:16:33",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 159,
+   "rank": 160,
    "team_id": "17444924",
    "team": "Yin Ma",
    "members": [
@@ -3692,12 +3713,12 @@
    "score": 0.331,
    "entries": 16,
    "last_entry": "2026-11-29 02:36:43",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 160,
+   "rank": 161,
    "team_id": "17456663",
    "team": "aimeigaoshou",
    "members": [
@@ -3706,12 +3727,12 @@
    "score": 0.33,
    "entries": 11,
    "last_entry": "2026-11-29 07:45:56",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 161,
+   "rank": 162,
    "team_id": "17466769",
    "team": "QINGLAN LIU",
    "members": [
@@ -3720,12 +3741,12 @@
    "score": 0.33,
    "entries": 3,
    "last_entry": "2026-11-29 08:16:04",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 162,
+   "rank": 163,
    "team_id": "17472378",
    "team": "Borm22244",
    "members": [
@@ -3734,12 +3755,12 @@
    "score": 0.33,
    "entries": 1,
    "last_entry": "2026-11-28 15:47:52",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 163,
+   "rank": 164,
    "team_id": "17465563",
    "team": "Shotaro Takakura",
    "members": [
@@ -3748,12 +3769,12 @@
    "score": 0.33,
    "entries": 7,
    "last_entry": "2026-11-29 00:00:40",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 164,
+   "rank": 165,
    "team_id": "17447967",
    "team": "三天",
    "members": [
@@ -3762,12 +3783,12 @@
    "score": 0.33,
    "entries": 1,
    "last_entry": "2026-11-25 13:14:11",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 165,
+   "rank": 166,
    "team_id": "17438894",
    "team": "Gaurav Vyas",
    "members": [
@@ -3776,12 +3797,12 @@
    "score": 0.33,
    "entries": 16,
    "last_entry": "2026-11-29 08:50:48",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 166,
+   "rank": 167,
    "team_id": "17455904",
    "team": "Hào Nguyễn Quang",
    "members": [
@@ -3790,12 +3811,12 @@
    "score": 0.33,
    "entries": 7,
    "last_entry": "2026-11-29 02:40:09",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 167,
+   "rank": 168,
    "team_id": "17431775",
    "team": "Rishabh Bafna",
    "members": [
@@ -3804,12 +3825,12 @@
    "score": 0.33,
    "entries": 5,
    "last_entry": "2026-11-27 20:40:27",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 168,
+   "rank": 169,
    "team_id": "17433807",
    "team": "hackwall aimbot to win",
    "members": [
@@ -3818,12 +3839,12 @@
    "score": 0.33,
    "entries": 19,
    "last_entry": "2026-11-29 11:34:32",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 169,
+   "rank": 170,
    "team_id": "17463016",
    "team": "amanshaw101",
    "members": [
@@ -3832,12 +3853,12 @@
    "score": 0.33,
    "entries": 5,
    "last_entry": "2026-11-29 05:30:29",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 170,
+   "rank": 171,
    "team_id": "17468059",
    "team": "Shakthi Magenderan",
    "members": [
@@ -3846,12 +3867,12 @@
    "score": 0.33,
    "entries": 6,
    "last_entry": "2026-11-29 11:12:02",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 171,
+   "rank": 172,
    "team_id": "17435784",
    "team": "Generalistic RoyelBengalTiger",
    "members": [
@@ -3860,12 +3881,12 @@
    "score": 0.329,
    "entries": 1,
    "last_entry": "2026-11-26 15:26:32",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 172,
+   "rank": 173,
    "team_id": "17433207",
    "team": "Galaxy A55",
    "members": [
@@ -3874,12 +3895,12 @@
    "score": 0.329,
    "entries": 10,
    "last_entry": "2026-11-25 14:18:58",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 173,
+   "rank": 174,
    "team_id": "17475982",
    "team": "Valerii Tsaranov",
    "members": [
@@ -3888,12 +3909,12 @@
    "score": 0.329,
    "entries": 2,
    "last_entry": "2026-11-29 11:30:17",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 174,
+   "rank": 175,
    "team_id": "17431845",
    "team": "Howon Kang",
    "members": [
@@ -3902,12 +3923,12 @@
    "score": 0.329,
    "entries": 9,
    "last_entry": "2026-11-29 02:19:03",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 175,
+   "rank": 176,
    "team_id": "17448222",
    "team": "Nguyễn Trần Thanh Bình",
    "members": [
@@ -3916,12 +3937,12 @@
    "score": 0.329,
    "entries": 1,
    "last_entry": "2026-11-25 13:34:17",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 176,
+   "rank": 177,
    "team_id": "17455651",
    "team": "DocJlm",
    "members": [
@@ -3930,12 +3951,12 @@
    "score": 0.329,
    "entries": 3,
    "last_entry": "2026-11-27 08:26:01",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 177,
+   "rank": 178,
    "team_id": "17430337",
    "team": "Faycal Zouine",
    "members": [
@@ -3944,12 +3965,12 @@
    "score": 0.329,
    "entries": 5,
    "last_entry": "2026-11-28 17:24:49",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 178,
+   "rank": 179,
    "team_id": "17439158",
    "team": "Eric",
    "members": [
@@ -3958,12 +3979,12 @@
    "score": 0.329,
    "entries": 12,
    "last_entry": "2026-11-29 08:10:54",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 179,
+   "rank": 180,
    "team_id": "17447578",
    "team": "add_oils",
    "members": [
@@ -3972,12 +3993,12 @@
    "score": 0.329,
    "entries": 1,
    "last_entry": "2026-11-25 12:25:04",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 180,
+   "rank": 181,
    "team_id": "17443085",
    "team": "vvki123",
    "members": [
@@ -3986,12 +4007,12 @@
    "score": 0.329,
    "entries": 6,
    "last_entry": "2026-11-28 11:14:59",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 181,
+   "rank": 182,
    "team_id": "17471611",
    "team": "MJVinay",
    "members": [
@@ -4000,12 +4021,12 @@
    "score": 0.329,
    "entries": 4,
    "last_entry": "2026-11-29 04:45:35",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 182,
+   "rank": 183,
    "team_id": "17459514",
    "team": "Adele Yang",
    "members": [
@@ -4014,12 +4035,12 @@
    "score": 0.329,
    "entries": 3,
    "last_entry": "2026-11-28 19:20:25",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 183,
+   "rank": 184,
    "team_id": "17447460",
    "team": "wakaka",
    "members": [
@@ -4028,12 +4049,12 @@
    "score": 0.329,
    "entries": 14,
    "last_entry": "2026-11-28 22:23:10",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 184,
+   "rank": 185,
    "team_id": "17458373",
    "team": "Emre Çoban",
    "members": [
@@ -4042,12 +4063,12 @@
    "score": 0.329,
    "entries": 6,
    "last_entry": "2026-11-29 11:35:19",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 185,
+   "rank": 186,
    "team_id": "17459062",
    "team": "Ikeda0516",
    "members": [
@@ -4056,12 +4077,12 @@
    "score": 0.328,
    "entries": 1,
    "last_entry": "2026-11-26 16:16:31",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 186,
+   "rank": 187,
    "team_id": "17450204",
    "team": "Salem Ali",
    "members": [
@@ -4070,12 +4091,12 @@
    "score": 0.328,
    "entries": 5,
    "last_entry": "2026-11-28 19:05:11",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 187,
+   "rank": 188,
    "team_id": "17431730",
    "team": "Malyshev Danil",
    "members": [
@@ -4084,12 +4105,12 @@
    "score": 0.328,
    "entries": 10,
    "last_entry": "2026-11-26 02:07:02",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 188,
+   "rank": 189,
    "team_id": "17464949",
    "team": "NP",
    "members": [
@@ -4098,12 +4119,12 @@
    "score": 0.328,
    "entries": 3,
    "last_entry": "2026-11-28 15:24:25",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 189,
+   "rank": 190,
    "team_id": "17475370",
    "team": "teacup553",
    "members": [
@@ -4112,12 +4133,12 @@
    "score": 0.328,
    "entries": 2,
    "last_entry": "2026-11-29 08:06:29",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 190,
+   "rank": 191,
    "team_id": "17434534",
    "team": "Nikhil",
    "members": [
@@ -4126,12 +4147,12 @@
    "score": 0.328,
    "entries": 5,
    "last_entry": "2026-11-28 13:02:11",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 191,
+   "rank": 192,
    "team_id": "17451666",
    "team": "气砖双雄",
    "members": [
@@ -4141,12 +4162,12 @@
    "score": 0.328,
    "entries": 7,
    "last_entry": "2026-11-29 07:31:00",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 192,
+   "rank": 193,
    "team_id": "17438091",
    "team": "Ravindra",
    "members": [
@@ -4155,12 +4176,12 @@
    "score": 0.328,
    "entries": 2,
    "last_entry": "2026-11-26 10:43:00",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 193,
+   "rank": 194,
    "team_id": "17430290",
    "team": "Tong Hui Kang",
    "members": [
@@ -4169,12 +4190,12 @@
    "score": 0.328,
    "entries": 16,
    "last_entry": "2026-11-28 09:51:58",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 194,
+   "rank": 195,
    "team_id": "17454689",
    "team": "sofiya maslennikova",
    "members": [
@@ -4183,12 +4204,12 @@
    "score": 0.328,
    "entries": 5,
    "last_entry": "2026-11-26 17:31:13",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 195,
+   "rank": 196,
    "team_id": "17443902",
    "team": "Ankiy",
    "members": [
@@ -4197,12 +4218,12 @@
    "score": 0.328,
    "entries": 4,
    "last_entry": "2026-11-28 05:37:12",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 196,
+   "rank": 197,
    "team_id": "17430217",
    "team": "SeshuRaju 🧘‍♂️",
    "members": [
@@ -4211,12 +4232,12 @@
    "score": 0.328,
    "entries": 22,
    "last_entry": "2026-11-29 10:01:25",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 197,
+   "rank": 198,
    "team_id": "17460785",
    "team": "Daniel Kaligis",
    "members": [
@@ -4225,12 +4246,12 @@
    "score": 0.328,
    "entries": 4,
    "last_entry": "2026-11-29 10:12:46",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 198,
+   "rank": 199,
    "team_id": "17434004",
    "team": "Arturo Gutiérrez Aguilar",
    "members": [
@@ -4239,12 +4260,12 @@
    "score": 0.327,
    "entries": 1,
    "last_entry": "2026-11-26 21:50:21",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 199,
+   "rank": 200,
    "team_id": "17466062",
    "team": "Joseph Adamski",
    "members": [
@@ -4253,12 +4274,12 @@
    "score": 0.327,
    "entries": 7,
    "last_entry": "2026-11-28 12:46:11",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 200,
+   "rank": 201,
    "team_id": "17439665",
    "team": "TheBlackCat",
    "members": [
@@ -4267,12 +4288,12 @@
    "score": 0.327,
    "entries": 11,
    "last_entry": "2026-11-28 19:08:23",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 201,
+   "rank": 202,
    "team_id": "17442884",
    "team": "huangbin",
    "members": [
@@ -4281,12 +4302,12 @@
    "score": 0.327,
    "entries": 6,
    "last_entry": "2026-11-29 08:04:49",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 202,
+   "rank": 203,
    "team_id": "17454557",
    "team": "Rohan5054",
    "members": [
@@ -4295,12 +4316,12 @@
    "score": 0.327,
    "entries": 6,
    "last_entry": "2026-11-29 09:30:14",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 203,
+   "rank": 204,
    "team_id": "17468658",
    "team": "Gaddam ShivaTeja",
    "members": [
@@ -4309,12 +4330,12 @@
    "score": 0.327,
    "entries": 1,
    "last_entry": "2026-11-28 02:03:01",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 204,
+   "rank": 205,
    "team_id": "17476279",
    "team": "kazuhiro3381",
    "members": [
@@ -4323,12 +4344,12 @@
    "score": 0.327,
    "entries": 1,
    "last_entry": "2026-11-29 11:46:32",
-   "moved": null,
-   "new_since_prev": true,
+   "moved": -1,
+   "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 205,
+   "rank": 206,
    "team_id": "17449812",
    "team": "YangYanXue",
    "members": [
@@ -4337,12 +4358,12 @@
    "score": 0.327,
    "entries": 9,
    "last_entry": "2026-11-29 02:15:33",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 206,
+   "rank": 207,
    "team_id": "17468160",
    "team": "Edward Glöckner",
    "members": [
@@ -4351,12 +4372,12 @@
    "score": 0.327,
    "entries": 1,
    "last_entry": "2026-11-27 22:01:53",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 207,
+   "rank": 208,
    "team_id": "17434667",
    "team": "Norwin Yu",
    "members": [
@@ -4365,12 +4386,12 @@
    "score": 0.327,
    "entries": 28,
    "last_entry": "2026-11-29 09:19:57",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 208,
+   "rank": 209,
    "team_id": "17442246",
    "team": "samanyu1808",
    "members": [
@@ -4379,12 +4400,12 @@
    "score": 0.326,
    "entries": 2,
    "last_entry": "2026-11-27 16:22:30",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 209,
+   "rank": 210,
    "team_id": "17446522",
    "team": "Bupz Nguyen",
    "members": [
@@ -4393,12 +4414,12 @@
    "score": 0.326,
    "entries": 8,
    "last_entry": "2026-11-27 13:21:36",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 210,
+   "rank": 211,
    "team_id": "17431041",
    "team": "CurveCowboy",
    "members": [
@@ -4407,12 +4428,12 @@
    "score": 0.326,
    "entries": 5,
    "last_entry": "2026-11-28 19:13:33",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 211,
+   "rank": 212,
    "team_id": "17431025",
    "team": "Asterios Panoras",
    "members": [
@@ -4421,12 +4442,12 @@
    "score": 0.326,
    "entries": 10,
    "last_entry": "2026-11-28 19:06:44",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 212,
+   "rank": 213,
    "team_id": "17443435",
    "team": "Forrest",
    "members": [
@@ -4435,12 +4456,12 @@
    "score": 0.326,
    "entries": 1,
    "last_entry": "2026-11-28 08:21:10",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 213,
+   "rank": 214,
    "team_id": "17457105",
    "team": "Mudit Chaturvedi",
    "members": [
@@ -4449,12 +4470,12 @@
    "score": 0.326,
    "entries": 2,
    "last_entry": "2026-11-26 13:27:31",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 214,
+   "rank": 215,
    "team_id": "17435073",
    "team": "Kirderf",
    "members": [
@@ -4463,12 +4484,12 @@
    "score": 0.326,
    "entries": 5,
    "last_entry": "2026-11-27 06:25:31",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 215,
+   "rank": 216,
    "team_id": "17457106",
    "team": "TsingyuL",
    "members": [
@@ -4477,12 +4498,12 @@
    "score": 0.326,
    "entries": 3,
    "last_entry": "2026-11-27 05:00:46",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 216,
+   "rank": 217,
    "team_id": "17465835",
    "team": "JVVK",
    "members": [
@@ -4491,12 +4512,12 @@
    "score": 0.326,
    "entries": 2,
    "last_entry": "2026-11-27 20:16:31",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 217,
+   "rank": 218,
    "team_id": "17454145",
    "team": "ashark.0027",
    "members": [
@@ -4505,12 +4526,12 @@
    "score": 0.326,
    "entries": 5,
    "last_entry": "2026-11-29 10:16:01",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 218,
+   "rank": 219,
    "team_id": "17437862",
    "team": "baolong lin1",
    "members": [
@@ -4519,12 +4540,12 @@
    "score": 0.326,
    "entries": 7,
    "last_entry": "2026-11-26 23:33:20",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 219,
+   "rank": 220,
    "team_id": "17451779",
    "team": "None",
    "members": [
@@ -4533,12 +4554,12 @@
    "score": 0.326,
    "entries": 1,
    "last_entry": "2026-11-26 09:30:34",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 220,
+   "rank": 221,
    "team_id": "17430718",
    "team": "Ali",
    "members": [
@@ -4547,12 +4568,12 @@
    "score": 0.325,
    "entries": 16,
    "last_entry": "2026-11-28 21:55:12",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 221,
+   "rank": 222,
    "team_id": "17459648",
    "team": "Moltrax8",
    "members": [
@@ -4561,12 +4582,12 @@
    "score": 0.325,
    "entries": 1,
    "last_entry": "2026-11-27 09:25:45",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 222,
+   "rank": 223,
    "team_id": "17455879",
    "team": "Quit4LifeStreamV2&InternPipeli",
    "members": [
@@ -4575,12 +4596,12 @@
    "score": 0.325,
    "entries": 3,
    "last_entry": "2026-11-28 06:15:47",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 223,
+   "rank": 224,
    "team_id": "17469135",
    "team": "hwlee",
    "members": [
@@ -4589,12 +4610,12 @@
    "score": 0.325,
    "entries": 6,
    "last_entry": "2026-11-29 03:16:03",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 224,
+   "rank": 225,
    "team_id": "17451461",
    "team": "bsenst",
    "members": [
@@ -4603,12 +4624,12 @@
    "score": 0.325,
    "entries": 3,
    "last_entry": "2026-11-26 02:40:52",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 225,
+   "rank": 226,
    "team_id": "17455739",
    "team": "qingjainfeng666",
    "members": [
@@ -4617,12 +4638,12 @@
    "score": 0.325,
    "entries": 2,
    "last_entry": "2026-11-27 08:53:36",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 226,
+   "rank": 227,
    "team_id": "17468403",
    "team": "almost almost cmon",
    "members": [
@@ -4631,12 +4652,12 @@
    "score": 0.325,
    "entries": 4,
    "last_entry": "2026-11-29 10:10:02",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 227,
+   "rank": 228,
    "team_id": "17433474",
    "team": "Saheb",
    "members": [
@@ -4645,12 +4666,12 @@
    "score": 0.325,
    "entries": 11,
    "last_entry": "2026-11-28 00:08:57",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 228,
+   "rank": 229,
    "team_id": "17431628",
    "team": "Nicholas Hui",
    "members": [
@@ -4659,12 +4680,12 @@
    "score": 0.325,
    "entries": 14,
    "last_entry": "2026-11-29 00:04:50",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 229,
+   "rank": 230,
    "team_id": "17459489",
    "team": "SW/X7PPJ",
    "members": [
@@ -4673,12 +4694,12 @@
    "score": 0.325,
    "entries": 4,
    "last_entry": "2026-11-28 17:03:21",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 230,
+   "rank": 231,
    "team_id": "17454717",
    "team": "rupsa roy",
    "members": [
@@ -4687,12 +4708,12 @@
    "score": 0.325,
    "entries": 1,
    "last_entry": "2026-11-26 04:51:02",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 231,
+   "rank": 232,
    "team_id": "17453944",
    "team": "Peng Wang",
    "members": [
@@ -4701,12 +4722,12 @@
    "score": 0.325,
    "entries": 6,
    "last_entry": "2026-11-29 00:22:26",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 232,
+   "rank": 233,
    "team_id": "17431039",
    "team": "Pai",
    "members": [
@@ -4715,12 +4736,12 @@
    "score": 0.325,
    "entries": 12,
    "last_entry": "2026-11-28 21:36:59",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 233,
+   "rank": 234,
    "team_id": "17474205",
    "team": "Zbida Amine",
    "members": [
@@ -4729,12 +4750,12 @@
    "score": 0.325,
    "entries": 1,
    "last_entry": "2026-11-28 22:41:02",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 234,
+   "rank": 235,
    "team_id": "17440247",
    "team": "ML_Orlov_Dmitry",
    "members": [
@@ -4743,12 +4764,12 @@
    "score": 0.324,
    "entries": 6,
    "last_entry": "2026-11-27 17:33:31",
-   "moved": -5,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 235,
+   "rank": 236,
    "team_id": "17439214",
    "team": "Aman Khanna",
    "members": [
@@ -4757,12 +4778,12 @@
    "score": 0.324,
    "entries": 4,
    "last_entry": "2026-11-28 04:22:52",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 236,
+   "rank": 237,
    "team_id": "17469663",
    "team": "Jajs",
    "members": [
@@ -4771,12 +4792,12 @@
    "score": 0.324,
    "entries": 1,
    "last_entry": "2026-11-28 06:35:00",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 237,
+   "rank": 238,
    "team_id": "17469368",
    "team": "linzch3",
    "members": [
@@ -4785,12 +4806,12 @@
    "score": 0.324,
    "entries": 2,
    "last_entry": "2026-11-29 00:45:19",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 238,
+   "rank": 239,
    "team_id": "17447951",
    "team": "Vibhanshu Singh",
    "members": [
@@ -4799,12 +4820,12 @@
    "score": 0.324,
    "entries": 2,
    "last_entry": "2026-11-26 07:56:04",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 239,
+   "rank": 240,
    "team_id": "17430942",
    "team": "Дворкин Евгений Владимирович",
    "members": [
@@ -4813,12 +4834,12 @@
    "score": 0.324,
    "entries": 6,
    "last_entry": "2026-11-28 21:56:33",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 240,
+   "rank": 241,
    "team_id": "17458844",
    "team": "shoto124",
    "members": [
@@ -4827,12 +4848,12 @@
    "score": 0.324,
    "entries": 2,
    "last_entry": "2026-11-28 16:38:08",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 241,
+   "rank": 242,
    "team_id": "17453265",
    "team": "Shaurya Sahdev2",
    "members": [
@@ -4842,12 +4863,12 @@
    "score": 0.323,
    "entries": 6,
    "last_entry": "2026-11-27 13:06:24",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 242,
+   "rank": 243,
    "team_id": "17431361",
    "team": "occhan",
    "members": [
@@ -4856,12 +4877,12 @@
    "score": 0.323,
    "entries": 11,
    "last_entry": "2026-11-27 13:34:17",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 243,
+   "rank": 244,
    "team_id": "17437649",
    "team": "可爱大肥鱼",
    "members": [
@@ -4871,12 +4892,12 @@
    "score": 0.323,
    "entries": 9,
    "last_entry": "2026-11-28 15:34:14",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 244,
+   "rank": 245,
    "team_id": "17437817",
    "team": "TanTai31124",
    "members": [
@@ -4885,12 +4906,12 @@
    "score": 0.323,
    "entries": 6,
    "last_entry": "2026-11-25 21:49:44",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 245,
+   "rank": 246,
    "team_id": "17454349",
    "team": "Jeki Wan Taufik",
    "members": [
@@ -4899,12 +4920,12 @@
    "score": 0.323,
    "entries": 1,
    "last_entry": "2026-11-26 03:41:08",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 246,
+   "rank": 247,
    "team_id": "17475218",
    "team": "xutao26",
    "members": [
@@ -4913,12 +4934,12 @@
    "score": 0.323,
    "entries": 1,
    "last_entry": "2026-11-29 07:06:11",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 247,
+   "rank": 248,
    "team_id": "17458524",
    "team": "Timo Nagel",
    "members": [
@@ -4927,12 +4948,12 @@
    "score": 0.323,
    "entries": 2,
    "last_entry": "2026-11-28 15:14:43",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 248,
+   "rank": 249,
    "team_id": "17475264",
    "team": "Mowriss Mg",
    "members": [
@@ -4941,21 +4962,7 @@
    "score": 0.323,
    "entries": 1,
    "last_entry": "2026-11-29 06:08:41",
-   "moved": -4,
-   "new_since_prev": false,
-   "band": "bronze"
-  },
-  {
-   "rank": 249,
-   "team_id": "17434181",
-   "team": "Bao Tran",
-   "members": [
-    "solirus"
-   ],
-   "score": 0.323,
-   "entries": 4,
-   "last_entry": "2026-11-28 10:55:27",
-   "moved": -4,
+   "moved": -1,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -4969,7 +4976,7 @@
    "score": 0.322,
    "entries": 2,
    "last_entry": "2026-11-29 07:22:52",
-   "moved": -4,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -4984,7 +4991,7 @@
    "score": 0.322,
    "entries": 13,
    "last_entry": "2026-11-28 21:08:32",
-   "moved": -4,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -4998,7 +5005,7 @@
    "score": 0.322,
    "entries": 1,
    "last_entry": "2026-11-26 13:15:14",
-   "moved": -4,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5012,7 +5019,7 @@
    "score": 0.322,
    "entries": 4,
    "last_entry": "2026-11-26 09:56:27",
-   "moved": -4,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5026,7 +5033,7 @@
    "score": 0.322,
    "entries": 6,
    "last_entry": "2026-11-28 15:57:17",
-   "moved": -4,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5040,7 +5047,7 @@
    "score": 0.322,
    "entries": 1,
    "last_entry": "2026-11-27 05:14:58",
-   "moved": -4,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5054,7 +5061,7 @@
    "score": 0.321,
    "entries": 1,
    "last_entry": "2026-11-26 02:10:33",
-   "moved": -4,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5068,7 +5075,7 @@
    "score": 0.321,
    "entries": 1,
    "last_entry": "2026-11-25 11:37:40",
-   "moved": -4,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5082,7 +5089,7 @@
    "score": 0.321,
    "entries": 1,
    "last_entry": "2026-11-29 03:18:07",
-   "moved": -4,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5096,7 +5103,7 @@
    "score": 0.321,
    "entries": 1,
    "last_entry": "2026-11-28 05:59:28",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5110,7 +5117,7 @@
    "score": 0.32,
    "entries": 23,
    "last_entry": "2026-11-29 00:00:51",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5124,7 +5131,7 @@
    "score": 0.32,
    "entries": 1,
    "last_entry": "2026-11-29 09:45:47",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5138,7 +5145,7 @@
    "score": 0.32,
    "entries": 16,
    "last_entry": "2026-11-28 14:02:17",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5152,7 +5159,7 @@
    "score": 0.32,
    "entries": 10,
    "last_entry": "2026-11-28 03:02:18",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5166,7 +5173,7 @@
    "score": 0.32,
    "entries": 5,
    "last_entry": "2026-11-26 17:56:34",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5180,7 +5187,7 @@
    "score": 0.32,
    "entries": 4,
    "last_entry": "2026-11-27 03:58:19",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5194,7 +5201,7 @@
    "score": 0.32,
    "entries": 1,
    "last_entry": "2026-11-28 22:48:59",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5208,7 +5215,7 @@
    "score": 0.319,
    "entries": 4,
    "last_entry": "2026-11-29 08:15:46",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5222,7 +5229,7 @@
    "score": 0.319,
    "entries": 10,
    "last_entry": "2026-11-28 05:30:01",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5236,7 +5243,7 @@
    "score": 0.319,
    "entries": 1,
    "last_entry": "2026-11-26 15:24:57",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5250,7 +5257,7 @@
    "score": 0.319,
    "entries": 1,
    "last_entry": "2026-11-29 02:52:08",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5264,7 +5271,7 @@
    "score": 0.319,
    "entries": 1,
    "last_entry": "2026-11-26 21:06:26",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5278,7 +5285,7 @@
    "score": 0.319,
    "entries": 19,
    "last_entry": "2026-11-29 07:23:19",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5292,7 +5299,7 @@
    "score": 0.318,
    "entries": 1,
    "last_entry": "2026-11-27 22:20:14",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5306,7 +5313,7 @@
    "score": 0.318,
    "entries": 2,
    "last_entry": "2026-11-28 14:57:14",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5320,7 +5327,7 @@
    "score": 0.318,
    "entries": 1,
    "last_entry": "2026-11-28 18:35:08",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5334,7 +5341,7 @@
    "score": 0.318,
    "entries": 10,
    "last_entry": "2026-11-29 04:32:24",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": "bronze"
   },
@@ -5348,7 +5355,7 @@
    "score": 0.318,
    "entries": 1,
    "last_entry": "2026-11-25 16:19:50",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5362,7 +5369,7 @@
    "score": 0.318,
    "entries": 2,
    "last_entry": "2026-11-25 10:57:38",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5376,7 +5383,7 @@
    "score": 0.318,
    "entries": 3,
    "last_entry": "2026-11-29 06:35:28",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5390,7 +5397,7 @@
    "score": 0.317,
    "entries": 3,
    "last_entry": "2026-11-25 14:05:29",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5404,7 +5411,7 @@
    "score": 0.317,
    "entries": 2,
    "last_entry": "2026-11-28 23:55:45",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5418,7 +5425,7 @@
    "score": 0.317,
    "entries": 2,
    "last_entry": "2026-11-29 10:35:37",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5432,7 +5439,7 @@
    "score": 0.317,
    "entries": 16,
    "last_entry": "2026-11-29 10:29:56",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5446,7 +5453,7 @@
    "score": 0.317,
    "entries": 3,
    "last_entry": "2026-11-29 11:23:22",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5460,7 +5467,7 @@
    "score": 0.317,
    "entries": 9,
    "last_entry": "2026-11-29 08:01:41",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5474,7 +5481,7 @@
    "score": 0.317,
    "entries": 4,
    "last_entry": "2026-11-28 00:14:52",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5488,7 +5495,7 @@
    "score": 0.316,
    "entries": 5,
    "last_entry": "2026-11-26 13:55:13",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5502,7 +5509,7 @@
    "score": 0.316,
    "entries": 1,
    "last_entry": "2026-11-28 23:00:34",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5516,7 +5523,7 @@
    "score": 0.316,
    "entries": 4,
    "last_entry": "2026-11-28 00:36:20",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5530,7 +5537,7 @@
    "score": 0.316,
    "entries": 1,
    "last_entry": "2026-11-27 04:39:34",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5544,7 +5551,7 @@
    "score": 0.316,
    "entries": 2,
    "last_entry": "2026-11-28 08:21:31",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5558,7 +5565,7 @@
    "score": 0.316,
    "entries": 1,
    "last_entry": "2026-11-27 02:06:03",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5572,7 +5579,7 @@
    "score": 0.316,
    "entries": 1,
    "last_entry": "2026-11-26 16:21:14",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5586,7 +5593,7 @@
    "score": 0.315,
    "entries": 4,
    "last_entry": "2026-11-28 03:25:56",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5600,7 +5607,7 @@
    "score": 0.315,
    "entries": 3,
    "last_entry": "2026-11-29 11:00:05",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5614,7 +5621,7 @@
    "score": 0.315,
    "entries": 6,
    "last_entry": "2026-11-28 17:43:06",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5628,7 +5635,7 @@
    "score": 0.315,
    "entries": 1,
    "last_entry": "2026-11-27 09:59:46",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5642,7 +5649,7 @@
    "score": 0.315,
    "entries": 1,
    "last_entry": "2026-11-26 17:29:20",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5656,7 +5663,7 @@
    "score": 0.315,
    "entries": 14,
    "last_entry": "2026-11-29 08:23:20",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5670,7 +5677,7 @@
    "score": 0.315,
    "entries": 6,
    "last_entry": "2026-11-26 03:18:12",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5684,7 +5691,7 @@
    "score": 0.314,
    "entries": 1,
    "last_entry": "2026-11-25 03:54:21",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5698,7 +5705,7 @@
    "score": 0.314,
    "entries": 2,
    "last_entry": "2026-11-25 09:55:04",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5712,7 +5719,7 @@
    "score": 0.314,
    "entries": 1,
    "last_entry": "2026-11-25 12:17:44",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5726,7 +5733,7 @@
    "score": 0.314,
    "entries": 1,
    "last_entry": "2026-11-27 03:44:12",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5740,7 +5747,7 @@
    "score": 0.314,
    "entries": 2,
    "last_entry": "2026-11-26 11:53:27",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5754,7 +5761,7 @@
    "score": 0.313,
    "entries": 1,
    "last_entry": "2026-11-26 14:04:02",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5768,7 +5775,7 @@
    "score": 0.313,
    "entries": 4,
    "last_entry": "2026-11-28 13:41:30",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5782,7 +5789,7 @@
    "score": 0.313,
    "entries": 3,
    "last_entry": "2026-11-27 14:13:00",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5796,7 +5803,7 @@
    "score": 0.312,
    "entries": 2,
    "last_entry": "2026-11-28 11:20:01",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5810,7 +5817,7 @@
    "score": 0.312,
    "entries": 5,
    "last_entry": "2026-11-25 22:52:19",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5824,7 +5831,7 @@
    "score": 0.312,
    "entries": 3,
    "last_entry": "2026-11-29 11:02:56",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5838,7 +5845,7 @@
    "score": 0.312,
    "entries": 1,
    "last_entry": "2026-11-25 21:18:40",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5852,7 +5859,7 @@
    "score": 0.312,
    "entries": 1,
    "last_entry": "2026-11-25 12:45:31",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5866,7 +5873,7 @@
    "score": 0.312,
    "entries": 1,
    "last_entry": "2026-11-26 16:38:40",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5880,7 +5887,7 @@
    "score": 0.312,
    "entries": 21,
    "last_entry": "2026-11-29 11:14:11",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5894,7 +5901,7 @@
    "score": 0.311,
    "entries": 1,
    "last_entry": "2026-11-29 06:26:52",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5908,7 +5915,7 @@
    "score": 0.31,
    "entries": 5,
    "last_entry": "2026-11-29 09:19:32",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5922,7 +5929,7 @@
    "score": 0.31,
    "entries": 19,
    "last_entry": "2026-11-29 00:36:21",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5936,7 +5943,7 @@
    "score": 0.309,
    "entries": 1,
    "last_entry": "2026-11-29 07:15:33",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5950,7 +5957,7 @@
    "score": 0.308,
    "entries": 1,
    "last_entry": "2026-11-25 12:59:56",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5964,7 +5971,7 @@
    "score": 0.307,
    "entries": 8,
    "last_entry": "2026-11-26 07:11:41",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5978,7 +5985,7 @@
    "score": 0.306,
    "entries": 1,
    "last_entry": "2026-11-28 21:42:28",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -5992,7 +5999,7 @@
    "score": 0.306,
    "entries": 5,
    "last_entry": "2026-11-28 21:26:40",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6006,7 +6013,7 @@
    "score": 0.304,
    "entries": 2,
    "last_entry": "2026-11-25 07:07:21",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6020,7 +6027,7 @@
    "score": 0.303,
    "entries": 2,
    "last_entry": "2026-11-25 12:39:00",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6034,7 +6041,7 @@
    "score": 0.302,
    "entries": 6,
    "last_entry": "2026-11-25 18:03:09",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6048,7 +6055,7 @@
    "score": 0.3,
    "entries": 2,
    "last_entry": "2026-11-25 14:18:43",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6062,7 +6069,7 @@
    "score": 0.298,
    "entries": 11,
    "last_entry": "2026-11-29 07:38:05",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6076,7 +6083,7 @@
    "score": 0.296,
    "entries": 6,
    "last_entry": "2026-11-25 09:24:37",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6090,7 +6097,7 @@
    "score": 0.295,
    "entries": 11,
    "last_entry": "2026-11-28 21:26:14",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6104,7 +6111,7 @@
    "score": 0.294,
    "entries": 14,
    "last_entry": "2026-11-26 07:13:14",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6118,7 +6125,7 @@
    "score": 0.294,
    "entries": 3,
    "last_entry": "2026-11-27 12:25:48",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6132,7 +6139,7 @@
    "score": 0.292,
    "entries": 1,
    "last_entry": "2026-11-25 06:49:52",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6146,7 +6153,7 @@
    "score": 0.291,
    "entries": 10,
    "last_entry": "2026-11-29 06:54:01",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6160,7 +6167,7 @@
    "score": 0.286,
    "entries": 2,
    "last_entry": "2026-11-25 01:53:55",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6174,7 +6181,7 @@
    "score": 0.281,
    "entries": 1,
    "last_entry": "2026-11-26 04:44:57",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6188,7 +6195,7 @@
    "score": 0.258,
    "entries": 2,
    "last_entry": "2026-11-25 07:19:54",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6202,7 +6209,7 @@
    "score": 0.258,
    "entries": 17,
    "last_entry": "2026-11-29 04:22:47",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6214,9 +6221,9 @@
     "prvsiyan"
    ],
    "score": 0.254,
-   "entries": 7,
-   "last_entry": "2026-11-29 06:47:32",
-   "moved": -3,
+   "entries": 8,
+   "last_entry": "2026-11-29 12:43:22",
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6230,7 +6237,7 @@
    "score": 0.253,
    "entries": 1,
    "last_entry": "2026-11-28 17:14:09",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6244,7 +6251,7 @@
    "score": 0.253,
    "entries": 3,
    "last_entry": "2026-11-29 02:28:36",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6256,9 +6263,9 @@
     "marsyas"
    ],
    "score": 0.25,
-   "entries": 8,
-   "last_entry": "2026-11-29 11:10:29",
-   "moved": -3,
+   "entries": 9,
+   "last_entry": "2026-11-29 12:29:28",
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6272,7 +6279,7 @@
    "score": 0.249,
    "entries": 8,
    "last_entry": "2026-11-28 11:33:10",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6286,7 +6293,7 @@
    "score": 0.249,
    "entries": 23,
    "last_entry": "2026-11-28 16:23:05",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6300,7 +6307,7 @@
    "score": 0.242,
    "entries": 10,
    "last_entry": "2026-11-27 17:29:53",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6314,7 +6321,7 @@
    "score": 0.238,
    "entries": 7,
    "last_entry": "2026-11-25 08:04:07",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6328,7 +6335,7 @@
    "score": 0.23,
    "entries": 8,
    "last_entry": "2026-11-28 08:50:53",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6342,7 +6349,7 @@
    "score": 0.216,
    "entries": 1,
    "last_entry": "2026-11-29 07:09:07",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6356,7 +6363,7 @@
    "score": 0.216,
    "entries": 1,
    "last_entry": "2026-11-28 11:44:08",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6370,7 +6377,7 @@
    "score": 0.215,
    "entries": 3,
    "last_entry": "2026-11-25 22:11:32",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6384,7 +6391,7 @@
    "score": 0.21,
    "entries": 9,
    "last_entry": "2026-11-29 08:10:23",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6398,7 +6405,7 @@
    "score": 0.209,
    "entries": 6,
    "last_entry": "2026-11-29 10:20:16",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6413,7 +6420,7 @@
    "score": 0.208,
    "entries": 6,
    "last_entry": "2026-11-26 00:02:05",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6427,7 +6434,7 @@
    "score": 0.201,
    "entries": 1,
    "last_entry": "2026-11-25 13:05:28",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6441,7 +6448,7 @@
    "score": 0.2,
    "entries": 1,
    "last_entry": "2026-11-28 09:09:39",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6455,7 +6462,7 @@
    "score": 0.2,
    "entries": 6,
    "last_entry": "2026-11-27 16:19:31",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6469,7 +6476,7 @@
    "score": 0.198,
    "entries": 6,
    "last_entry": "2026-11-28 00:38:43",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6483,7 +6490,7 @@
    "score": 0.193,
    "entries": 4,
    "last_entry": "2026-11-29 05:53:03",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6497,7 +6504,7 @@
    "score": 0.187,
    "entries": 5,
    "last_entry": "2026-11-29 01:50:11",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6511,7 +6518,7 @@
    "score": 0.186,
    "entries": 13,
    "last_entry": "2026-11-27 07:56:35",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6525,7 +6532,7 @@
    "score": 0.183,
    "entries": 3,
    "last_entry": "2026-11-28 17:08:05",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6539,7 +6546,7 @@
    "score": 0.182,
    "entries": 11,
    "last_entry": "2026-11-29 11:04:43",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6555,7 +6562,7 @@
    "score": 0.179,
    "entries": 7,
    "last_entry": "2026-11-26 16:17:42",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6569,7 +6576,7 @@
    "score": 0.169,
    "entries": 14,
    "last_entry": "2026-11-28 14:24:48",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6583,7 +6590,7 @@
    "score": 0.167,
    "entries": 2,
    "last_entry": "2026-11-24 20:13:06",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6597,7 +6604,7 @@
    "score": 0.161,
    "entries": 6,
    "last_entry": "2026-11-28 11:52:25",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6611,7 +6618,7 @@
    "score": 0.159,
    "entries": 3,
    "last_entry": "2026-11-28 06:07:06",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6625,7 +6632,7 @@
    "score": 0.158,
    "entries": 8,
    "last_entry": "2026-11-29 09:01:42",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6639,7 +6646,7 @@
    "score": 0.158,
    "entries": 5,
    "last_entry": "2026-11-28 08:24:39",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6653,7 +6660,7 @@
    "score": 0.157,
    "entries": 4,
    "last_entry": "2026-11-28 12:16:48",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6667,7 +6674,7 @@
    "score": 0.157,
    "entries": 11,
    "last_entry": "2026-11-29 11:35:04",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6681,7 +6688,7 @@
    "score": 0.157,
    "entries": 8,
    "last_entry": "2026-11-28 20:05:34",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6695,7 +6702,7 @@
    "score": 0.157,
    "entries": 4,
    "last_entry": "2026-11-28 18:26:53",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6709,7 +6716,7 @@
    "score": 0.153,
    "entries": 7,
    "last_entry": "2026-11-28 11:34:48",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6723,7 +6730,7 @@
    "score": 0.152,
    "entries": 1,
    "last_entry": "2026-11-28 19:33:09",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6737,7 +6744,7 @@
    "score": 0.151,
    "entries": 18,
    "last_entry": "2026-11-27 08:45:16",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6751,7 +6758,7 @@
    "score": 0.15,
    "entries": 5,
    "last_entry": "2026-11-29 10:08:07",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6765,7 +6772,7 @@
    "score": 0.149,
    "entries": 18,
    "last_entry": "2026-11-29 07:26:12",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6779,7 +6786,7 @@
    "score": 0.147,
    "entries": 3,
    "last_entry": "2026-11-25 17:08:43",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6793,7 +6800,7 @@
    "score": 0.146,
    "entries": 2,
    "last_entry": "2026-11-25 14:39:52",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6807,7 +6814,7 @@
    "score": 0.145,
    "entries": 9,
    "last_entry": "2026-11-28 16:17:10",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6821,7 +6828,7 @@
    "score": 0.144,
    "entries": 2,
    "last_entry": "2026-11-25 16:06:29",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6835,7 +6842,7 @@
    "score": 0.144,
    "entries": 14,
    "last_entry": "2026-11-29 09:48:06",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6849,7 +6856,7 @@
    "score": 0.143,
    "entries": 9,
    "last_entry": "2026-11-29 00:18:08",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6863,7 +6870,7 @@
    "score": 0.143,
    "entries": 8,
    "last_entry": "2026-11-27 09:31:39",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6877,7 +6884,7 @@
    "score": 0.142,
    "entries": 6,
    "last_entry": "2026-11-29 02:43:32",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6891,7 +6898,7 @@
    "score": 0.142,
    "entries": 7,
    "last_entry": "2026-11-27 10:06:02",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6905,7 +6912,7 @@
    "score": 0.141,
    "entries": 2,
    "last_entry": "2026-11-24 18:56:13",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6919,7 +6926,7 @@
    "score": 0.141,
    "entries": 22,
    "last_entry": "2026-11-29 11:27:49",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6933,7 +6940,7 @@
    "score": 0.14,
    "entries": 15,
    "last_entry": "2026-11-28 12:35:15",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6947,7 +6954,7 @@
    "score": 0.14,
    "entries": 2,
    "last_entry": "2026-11-29 00:04:33",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6961,7 +6968,7 @@
    "score": 0.139,
    "entries": 5,
    "last_entry": "2026-11-29 03:35:46",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6975,7 +6982,7 @@
    "score": 0.139,
    "entries": 7,
    "last_entry": "2026-11-29 06:56:21",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -6989,7 +6996,7 @@
    "score": 0.138,
    "entries": 6,
    "last_entry": "2026-11-29 10:08:05",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7003,7 +7010,7 @@
    "score": 0.137,
    "entries": 4,
    "last_entry": "2026-11-26 20:50:50",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7017,7 +7024,7 @@
    "score": 0.137,
    "entries": 3,
    "last_entry": "2026-11-26 13:14:21",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7031,7 +7038,7 @@
    "score": 0.137,
    "entries": 4,
    "last_entry": "2026-11-27 23:58:31",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7046,7 +7053,7 @@
    "score": 0.137,
    "entries": 4,
    "last_entry": "2026-11-29 01:37:38",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7060,7 +7067,7 @@
    "score": 0.136,
    "entries": 7,
    "last_entry": "2026-11-29 09:09:33",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7074,7 +7081,7 @@
    "score": 0.136,
    "entries": 8,
    "last_entry": "2026-11-28 00:48:06",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7088,7 +7095,7 @@
    "score": 0.134,
    "entries": 25,
    "last_entry": "2026-11-29 12:17:30",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7102,7 +7109,7 @@
    "score": 0.132,
    "entries": 9,
    "last_entry": "2026-11-28 18:36:03",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7117,7 +7124,7 @@
    "score": 0.132,
    "entries": 6,
    "last_entry": "2026-11-27 06:26:28",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7131,7 +7138,7 @@
    "score": 0.13,
    "entries": 7,
    "last_entry": "2026-11-28 12:38:44",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7145,7 +7152,7 @@
    "score": 0.13,
    "entries": 2,
    "last_entry": "2026-11-25 07:31:25",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7159,7 +7166,7 @@
    "score": 0.129,
    "entries": 11,
    "last_entry": "2026-11-29 10:00:41",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7173,7 +7180,7 @@
    "score": 0.128,
    "entries": 10,
    "last_entry": "2026-11-28 09:52:14",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7187,7 +7194,7 @@
    "score": 0.127,
    "entries": 3,
    "last_entry": "2026-11-25 08:50:05",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7201,7 +7208,7 @@
    "score": 0.126,
    "entries": 1,
    "last_entry": "2026-11-28 12:16:31",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7215,7 +7222,7 @@
    "score": 0.126,
    "entries": 3,
    "last_entry": "2026-11-29 02:44:08",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7229,7 +7236,7 @@
    "score": 0.125,
    "entries": 6,
    "last_entry": "2026-11-29 11:17:16",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7243,7 +7250,7 @@
    "score": 0.125,
    "entries": 12,
    "last_entry": "2026-11-28 23:47:43",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7257,7 +7264,7 @@
    "score": 0.125,
    "entries": 10,
    "last_entry": "2026-11-27 12:56:28",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7271,7 +7278,7 @@
    "score": 0.124,
    "entries": 16,
    "last_entry": "2026-11-28 08:28:18",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7285,7 +7292,7 @@
    "score": 0.122,
    "entries": 15,
    "last_entry": "2026-11-27 20:45:59",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7299,7 +7306,7 @@
    "score": 0.122,
    "entries": 10,
    "last_entry": "2026-11-26 02:51:06",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7313,7 +7320,7 @@
    "score": 0.122,
    "entries": 11,
    "last_entry": "2026-11-29 10:41:45",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7327,7 +7334,7 @@
    "score": 0.121,
    "entries": 7,
    "last_entry": "2026-11-26 07:57:25",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7341,7 +7348,7 @@
    "score": 0.121,
    "entries": 1,
    "last_entry": "2026-11-28 18:16:27",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7355,7 +7362,7 @@
    "score": 0.121,
    "entries": 6,
    "last_entry": "2026-11-26 18:45:02",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7369,7 +7376,7 @@
    "score": 0.119,
    "entries": 11,
    "last_entry": "2026-11-26 06:14:15",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7383,7 +7390,7 @@
    "score": 0.119,
    "entries": 16,
    "last_entry": "2026-11-27 06:02:16",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7397,7 +7404,7 @@
    "score": 0.119,
    "entries": 2,
    "last_entry": "2026-11-25 23:30:27",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7411,7 +7418,7 @@
    "score": 0.118,
    "entries": 7,
    "last_entry": "2026-11-28 09:02:11",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7425,7 +7432,7 @@
    "score": 0.118,
    "entries": 2,
    "last_entry": "2026-11-29 00:43:57",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7439,7 +7446,7 @@
    "score": 0.118,
    "entries": 1,
    "last_entry": "2026-11-26 10:55:07",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7453,7 +7460,7 @@
    "score": 0.118,
    "entries": 6,
    "last_entry": "2026-11-24 18:30:58",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7467,7 +7474,7 @@
    "score": 0.118,
    "entries": 6,
    "last_entry": "2026-11-29 04:55:06",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7481,7 +7488,7 @@
    "score": 0.117,
    "entries": 3,
    "last_entry": "2026-11-26 10:43:38",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7495,7 +7502,7 @@
    "score": 0.117,
    "entries": 2,
    "last_entry": "2026-11-25 13:58:24",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7509,7 +7516,7 @@
    "score": 0.117,
    "entries": 1,
    "last_entry": "2026-11-28 19:24:33",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7523,7 +7530,7 @@
    "score": 0.117,
    "entries": 1,
    "last_entry": "2026-11-24 18:53:48",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7537,7 +7544,7 @@
    "score": 0.117,
    "entries": 8,
    "last_entry": "2026-11-29 07:03:45",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7551,7 +7558,7 @@
    "score": 0.117,
    "entries": 2,
    "last_entry": "2026-11-29 11:20:16",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7565,7 +7572,7 @@
    "score": 0.116,
    "entries": 1,
    "last_entry": "2026-11-24 17:16:41",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7579,7 +7586,7 @@
    "score": 0.115,
    "entries": 1,
    "last_entry": "2026-11-24 19:59:16",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7593,7 +7600,7 @@
    "score": 0.115,
    "entries": 2,
    "last_entry": "2026-11-25 14:36:21",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7607,7 +7614,7 @@
    "score": 0.114,
    "entries": 2,
    "last_entry": "2026-11-29 04:43:31",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7621,7 +7628,7 @@
    "score": 0.114,
    "entries": 3,
    "last_entry": "2026-11-24 14:24:04",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7635,7 +7642,7 @@
    "score": 0.114,
    "entries": 4,
    "last_entry": "2026-11-25 15:09:10",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7649,7 +7656,7 @@
    "score": 0.113,
    "entries": 2,
    "last_entry": "2026-11-29 05:50:58",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7663,7 +7670,7 @@
    "score": 0.113,
    "entries": 2,
    "last_entry": "2026-11-25 18:13:13",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7677,7 +7684,7 @@
    "score": 0.113,
    "entries": 1,
    "last_entry": "2026-11-24 00:02:14",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7691,7 +7698,7 @@
    "score": 0.112,
    "entries": 1,
    "last_entry": "2026-11-24 13:57:59",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7705,7 +7712,7 @@
    "score": 0.111,
    "entries": 3,
    "last_entry": "2026-11-26 18:13:42",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7719,7 +7726,7 @@
    "score": 0.111,
    "entries": 8,
    "last_entry": "2026-11-29 05:04:31",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7733,7 +7740,7 @@
    "score": 0.11,
    "entries": 5,
    "last_entry": "2026-11-28 11:03:05",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7747,7 +7754,7 @@
    "score": 0.109,
    "entries": 4,
    "last_entry": "2026-11-28 00:26:42",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7761,7 +7768,7 @@
    "score": 0.109,
    "entries": 2,
    "last_entry": "2026-11-25 14:42:57",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7775,7 +7782,7 @@
    "score": 0.109,
    "entries": 4,
    "last_entry": "2026-11-24 05:58:00",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7789,7 +7796,7 @@
    "score": 0.109,
    "entries": 4,
    "last_entry": "2026-11-28 07:34:31",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7803,7 +7810,7 @@
    "score": 0.108,
    "entries": 11,
    "last_entry": "2026-11-25 15:13:50",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7817,7 +7824,7 @@
    "score": 0.108,
    "entries": 3,
    "last_entry": "2026-11-26 17:49:49",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7831,7 +7838,7 @@
    "score": 0.107,
    "entries": 6,
    "last_entry": "2026-11-29 11:35:41",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7845,7 +7852,7 @@
    "score": 0.106,
    "entries": 5,
    "last_entry": "2026-11-26 03:15:39",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7859,7 +7866,7 @@
    "score": 0.106,
    "entries": 4,
    "last_entry": "2026-11-28 10:17:03",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7873,7 +7880,7 @@
    "score": 0.105,
    "entries": 2,
    "last_entry": "2026-11-29 08:33:55",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7887,7 +7894,7 @@
    "score": 0.105,
    "entries": 3,
    "last_entry": "2026-11-25 00:27:42",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7901,7 +7908,7 @@
    "score": 0.105,
    "entries": 1,
    "last_entry": "2026-11-24 14:12:36",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7915,7 +7922,7 @@
    "score": 0.104,
    "entries": 5,
    "last_entry": "2026-11-29 09:02:28",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7929,7 +7936,7 @@
    "score": 0.104,
    "entries": 1,
    "last_entry": "2026-11-25 01:15:20",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7943,7 +7950,7 @@
    "score": 0.104,
    "entries": 3,
    "last_entry": "2026-11-25 03:17:42",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7957,7 +7964,7 @@
    "score": 0.102,
    "entries": 1,
    "last_entry": "2026-11-28 17:26:04",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7971,7 +7978,7 @@
    "score": 0.102,
    "entries": 1,
    "last_entry": "2026-11-25 02:03:37",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7985,7 +7992,7 @@
    "score": 0.102,
    "entries": 6,
    "last_entry": "2026-11-25 02:08:16",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -7999,7 +8006,7 @@
    "score": 0.102,
    "entries": 10,
    "last_entry": "2026-11-27 23:44:18",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8013,7 +8020,7 @@
    "score": 0.101,
    "entries": 4,
    "last_entry": "2026-11-29 00:10:38",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8027,7 +8034,7 @@
    "score": 0.101,
    "entries": 13,
    "last_entry": "2026-11-29 11:28:00",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8041,7 +8048,7 @@
    "score": 0.1,
    "entries": 2,
    "last_entry": "2026-11-28 10:25:50",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8055,7 +8062,7 @@
    "score": 0.099,
    "entries": 1,
    "last_entry": "2026-11-24 07:00:58",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8069,7 +8076,7 @@
    "score": 0.099,
    "entries": 9,
    "last_entry": "2026-11-29 08:58:52",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8083,7 +8090,7 @@
    "score": 0.099,
    "entries": 4,
    "last_entry": "2026-11-29 09:13:33",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8097,7 +8104,7 @@
    "score": 0.099,
    "entries": 1,
    "last_entry": "2026-11-28 22:43:58",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8111,7 +8118,7 @@
    "score": 0.098,
    "entries": 2,
    "last_entry": "2026-11-28 15:09:08",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8125,7 +8132,7 @@
    "score": 0.098,
    "entries": 2,
    "last_entry": "2026-11-25 10:49:13",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8139,7 +8146,7 @@
    "score": 0.098,
    "entries": 1,
    "last_entry": "2026-11-24 09:32:44",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8153,7 +8160,7 @@
    "score": 0.095,
    "entries": 2,
    "last_entry": "2026-11-26 13:40:17",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8167,7 +8174,7 @@
    "score": 0.095,
    "entries": 6,
    "last_entry": "2026-11-28 23:03:52",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8181,7 +8188,7 @@
    "score": 0.094,
    "entries": 10,
    "last_entry": "2026-11-25 14:02:20",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8195,7 +8202,7 @@
    "score": 0.094,
    "entries": 11,
    "last_entry": "2026-11-29 07:58:50",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8209,7 +8216,7 @@
    "score": 0.093,
    "entries": 1,
    "last_entry": "2026-11-23 19:06:29",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8223,7 +8230,7 @@
    "score": 0.093,
    "entries": 1,
    "last_entry": "2026-11-23 20:04:04",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8237,7 +8244,7 @@
    "score": 0.093,
    "entries": 4,
    "last_entry": "2026-11-24 04:09:15",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8251,7 +8258,7 @@
    "score": 0.093,
    "entries": 1,
    "last_entry": "2026-11-24 02:13:44",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8265,7 +8272,7 @@
    "score": 0.093,
    "entries": 5,
    "last_entry": "2026-11-24 14:31:27",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8279,7 +8286,7 @@
    "score": 0.093,
    "entries": 1,
    "last_entry": "2026-11-24 09:56:24",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8293,7 +8300,7 @@
    "score": 0.093,
    "entries": 2,
    "last_entry": "2026-11-24 21:26:28",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8307,7 +8314,7 @@
    "score": 0.093,
    "entries": 2,
    "last_entry": "2026-11-25 16:20:21",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8321,7 +8328,7 @@
    "score": 0.093,
    "entries": 5,
    "last_entry": "2026-11-25 14:42:37",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8335,7 +8342,7 @@
    "score": 0.093,
    "entries": 1,
    "last_entry": "2026-11-25 01:41:31",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8350,7 +8357,7 @@
    "score": 0.093,
    "entries": 4,
    "last_entry": "2026-11-28 12:23:33",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8364,7 +8371,7 @@
    "score": 0.093,
    "entries": 1,
    "last_entry": "2026-11-26 01:26:24",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8378,7 +8385,7 @@
    "score": 0.093,
    "entries": 1,
    "last_entry": "2026-11-26 01:57:17",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8392,7 +8399,7 @@
    "score": 0.093,
    "entries": 4,
    "last_entry": "2026-11-28 11:10:59",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8406,7 +8413,7 @@
    "score": 0.093,
    "entries": 1,
    "last_entry": "2026-11-26 05:20:30",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8420,7 +8427,7 @@
    "score": 0.093,
    "entries": 3,
    "last_entry": "2026-11-26 19:25:48",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8434,7 +8441,7 @@
    "score": 0.093,
    "entries": 3,
    "last_entry": "2026-11-27 18:41:12",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8448,7 +8455,7 @@
    "score": 0.093,
    "entries": 1,
    "last_entry": "2026-11-26 16:56:06",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8462,7 +8469,7 @@
    "score": 0.093,
    "entries": 1,
    "last_entry": "2026-11-26 22:56:29",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8476,7 +8483,7 @@
    "score": 0.093,
    "entries": 3,
    "last_entry": "2026-11-28 18:40:23",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8490,7 +8497,7 @@
    "score": 0.093,
    "entries": 1,
    "last_entry": "2026-11-27 03:11:15",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8504,7 +8511,7 @@
    "score": 0.093,
    "entries": 1,
    "last_entry": "2026-11-27 08:20:56",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8518,7 +8525,7 @@
    "score": 0.093,
    "entries": 1,
    "last_entry": "2026-11-27 11:15:23",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8532,7 +8539,7 @@
    "score": 0.093,
    "entries": 2,
    "last_entry": "2026-11-28 14:59:01",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8546,7 +8553,7 @@
    "score": 0.093,
    "entries": 2,
    "last_entry": "2026-11-28 15:27:55",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8560,7 +8567,7 @@
    "score": 0.093,
    "entries": 2,
    "last_entry": "2026-11-29 05:48:14",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8574,7 +8581,7 @@
    "score": 0.093,
    "entries": 1,
    "last_entry": "2026-11-29 06:53:42",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8588,7 +8595,7 @@
    "score": 0.093,
    "entries": 1,
    "last_entry": "2026-11-25 17:40:14",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8602,7 +8609,7 @@
    "score": 0.093,
    "entries": 7,
    "last_entry": "2026-11-25 22:33:35",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8616,7 +8623,7 @@
    "score": 0.092,
    "entries": 2,
    "last_entry": "2026-11-23 21:38:34",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8630,7 +8637,7 @@
    "score": 0.092,
    "entries": 2,
    "last_entry": "2026-11-24 00:30:51",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8644,7 +8651,7 @@
    "score": 0.092,
    "entries": 2,
    "last_entry": "2026-11-27 12:26:57",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8658,7 +8665,7 @@
    "score": 0.092,
    "entries": 1,
    "last_entry": "2026-11-28 18:22:35",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8672,7 +8679,7 @@
    "score": 0.091,
    "entries": 1,
    "last_entry": "2026-11-26 12:55:06",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8686,7 +8693,7 @@
    "score": 0.091,
    "entries": 1,
    "last_entry": "2026-11-28 18:05:53",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8700,7 +8707,7 @@
    "score": 0.09,
    "entries": 3,
    "last_entry": "2026-11-26 22:03:52",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8714,7 +8721,7 @@
    "score": 0.09,
    "entries": 23,
    "last_entry": "2026-11-29 08:01:18",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8728,7 +8735,7 @@
    "score": 0.09,
    "entries": 2,
    "last_entry": "2026-11-27 09:34:09",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8742,7 +8749,7 @@
    "score": 0.09,
    "entries": 8,
    "last_entry": "2026-11-27 12:48:37",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8756,7 +8763,7 @@
    "score": 0.089,
    "entries": 2,
    "last_entry": "2026-11-26 06:28:08",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8770,7 +8777,7 @@
    "score": 0.089,
    "entries": 1,
    "last_entry": "2026-11-26 10:13:05",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8784,7 +8791,7 @@
    "score": 0.089,
    "entries": 1,
    "last_entry": "2026-11-27 23:34:44",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8798,7 +8805,7 @@
    "score": 0.089,
    "entries": 1,
    "last_entry": "2026-11-24 06:32:55",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8812,7 +8819,7 @@
    "score": 0.089,
    "entries": 1,
    "last_entry": "2026-11-25 13:29:32",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8826,7 +8833,7 @@
    "score": 0.088,
    "entries": 4,
    "last_entry": "2026-11-25 16:57:14",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8840,7 +8847,7 @@
    "score": 0.087,
    "entries": 1,
    "last_entry": "2026-11-28 02:57:19",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8854,7 +8861,7 @@
    "score": 0.087,
    "entries": 4,
    "last_entry": "2026-11-25 14:57:27",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8868,7 +8875,7 @@
    "score": 0.085,
    "entries": 1,
    "last_entry": "2026-11-29 00:32:38",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -8882,12 +8889,26 @@
    "score": 0.082,
    "entries": 2,
    "last_entry": "2026-11-26 08:09:55",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
   {
    "rank": 530,
+   "team_id": "17473553",
+   "team": "Blitz",
+   "members": [
+    "premshinde"
+   ],
+   "score": 0.081,
+   "entries": 4,
+   "last_entry": "2026-11-29 12:26:07",
+   "moved": 98,
+   "new_since_prev": false,
+   "band": null
+  },
+  {
+   "rank": 531,
    "team_id": "17444854",
    "team": "Mohammed Muzakkir",
    "members": [
@@ -8896,12 +8917,12 @@
    "score": 0.081,
    "entries": 2,
    "last_entry": "2026-11-25 14:50:27",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 531,
+   "rank": 532,
    "team_id": "17455742",
    "team": "SirRanHao",
    "members": [
@@ -8910,12 +8931,12 @@
    "score": 0.081,
    "entries": 1,
    "last_entry": "2026-11-26 14:40:09",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 532,
+   "rank": 533,
    "team_id": "17465326",
    "team": "Hans Simmons",
    "members": [
@@ -8924,12 +8945,12 @@
    "score": 0.08,
    "entries": 5,
    "last_entry": "2026-11-28 02:23:39",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 533,
+   "rank": 534,
    "team_id": "17464904",
    "team": "Omprakash Patra",
    "members": [
@@ -8938,12 +8959,12 @@
    "score": 0.079,
    "entries": 4,
    "last_entry": "2026-11-28 04:08:21",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 534,
+   "rank": 535,
    "team_id": "17456402",
    "team": "Tudor Marchis",
    "members": [
@@ -8952,12 +8973,12 @@
    "score": 0.078,
    "entries": 1,
    "last_entry": "2026-11-26 10:24:05",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 535,
+   "rank": 536,
    "team_id": "17430983",
    "team": "Arya Arun",
    "members": [
@@ -8966,12 +8987,12 @@
    "score": 0.078,
    "entries": 1,
    "last_entry": "2026-11-29 10:42:32",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 536,
+   "rank": 537,
    "team_id": "17456726",
    "team": "aimar106",
    "members": [
@@ -8980,12 +9001,12 @@
    "score": 0.078,
    "entries": 7,
    "last_entry": "2026-11-29 01:05:19",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 537,
+   "rank": 538,
    "team_id": "17463706",
    "team": "BeanSingh",
    "members": [
@@ -8994,12 +9015,12 @@
    "score": 0.077,
    "entries": 2,
    "last_entry": "2026-11-28 19:18:02",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 538,
+   "rank": 539,
    "team_id": "17430986",
    "team": "Hellboy",
    "members": [
@@ -9008,12 +9029,12 @@
    "score": 0.077,
    "entries": 5,
    "last_entry": "2026-11-28 05:39:21",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 539,
+   "rank": 540,
    "team_id": "17432770",
    "team": "hikaggler",
    "members": [
@@ -9022,12 +9043,12 @@
    "score": 0.077,
    "entries": 5,
    "last_entry": "2026-11-26 10:10:19",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 540,
+   "rank": 541,
    "team_id": "17431212",
    "team": "Tom.",
    "members": [
@@ -9036,12 +9057,12 @@
    "score": 0.076,
    "entries": 3,
    "last_entry": "2026-11-26 07:01:21",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 541,
+   "rank": 542,
    "team_id": "17458860",
    "team": "Mohamed Hassan",
    "members": [
@@ -9050,12 +9071,12 @@
    "score": 0.074,
    "entries": 4,
    "last_entry": "2026-11-29 01:37:53",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 542,
+   "rank": 543,
    "team_id": "17444515",
    "team": "Vaibhav Mahore",
    "members": [
@@ -9064,12 +9085,12 @@
    "score": 0.073,
    "entries": 5,
    "last_entry": "2026-11-28 22:59:05",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 543,
+   "rank": 544,
    "team_id": "17430129",
    "team": "insuperabilehart",
    "members": [
@@ -9078,12 +9099,12 @@
    "score": 0.072,
    "entries": 2,
    "last_entry": "2026-11-25 19:34:15",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 544,
+   "rank": 545,
    "team_id": "17431655",
    "team": "Zero",
    "members": [
@@ -9092,12 +9113,12 @@
    "score": 0.072,
    "entries": 3,
    "last_entry": "2026-11-25 18:32:41",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 545,
+   "rank": 546,
    "team_id": "17443883",
    "team": "pandacat-ai",
    "members": [
@@ -9106,12 +9127,12 @@
    "score": 0.07,
    "entries": 1,
    "last_entry": "2026-11-25 06:21:14",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 546,
+   "rank": 547,
    "team_id": "17433404",
    "team": "Jacie Crown_1",
    "members": [
@@ -9120,12 +9141,12 @@
    "score": 0.067,
    "entries": 7,
    "last_entry": "2026-11-29 08:56:13",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 547,
+   "rank": 548,
    "team_id": "17430927",
    "team": "Khalid LEMOUDEN",
    "members": [
@@ -9134,12 +9155,12 @@
    "score": 0.067,
    "entries": 6,
    "last_entry": "2026-11-25 15:09:04",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 548,
+   "rank": 549,
    "team_id": "17440806",
    "team": "Dao Huu Trong",
    "members": [
@@ -9148,12 +9169,12 @@
    "score": 0.067,
    "entries": 5,
    "last_entry": "2026-11-28 12:15:04",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 549,
+   "rank": 550,
    "team_id": "17456379",
    "team": "sansan0001",
    "members": [
@@ -9162,12 +9183,12 @@
    "score": 0.066,
    "entries": 1,
    "last_entry": "2026-11-26 11:08:27",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 550,
+   "rank": 551,
    "team_id": "17445577",
    "team": "poppy457",
    "members": [
@@ -9176,12 +9197,12 @@
    "score": 0.066,
    "entries": 5,
    "last_entry": "2026-11-26 17:17:50",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 551,
+   "rank": 552,
    "team_id": "17470611",
    "team": "DARYL.MOR",
    "members": [
@@ -9190,12 +9211,12 @@
    "score": 0.066,
    "entries": 2,
    "last_entry": "2026-11-28 12:44:52",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 552,
+   "rank": 553,
    "team_id": "17439977",
    "team": "Jefri Maulana",
    "members": [
@@ -9204,12 +9225,12 @@
    "score": 0.065,
    "entries": 1,
    "last_entry": "2026-11-24 16:40:49",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 553,
+   "rank": 554,
    "team_id": "17466664",
    "team": "steven teng",
    "members": [
@@ -9218,12 +9239,12 @@
    "score": 0.065,
    "entries": 1,
    "last_entry": "2026-11-27 18:15:21",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 554,
+   "rank": 555,
    "team_id": "17441210",
    "team": "Yash Verdhan",
    "members": [
@@ -9232,12 +9253,12 @@
    "score": 0.064,
    "entries": 2,
    "last_entry": "2026-11-25 19:20:30",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 555,
+   "rank": 556,
    "team_id": "17463868",
    "team": "sindaehyeok",
    "members": [
@@ -9246,12 +9267,12 @@
    "score": 0.064,
    "entries": 2,
    "last_entry": "2026-11-28 10:33:23",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 556,
+   "rank": 557,
    "team_id": "17437624",
    "team": "Rainbow Pig",
    "members": [
@@ -9260,12 +9281,12 @@
    "score": 0.064,
    "entries": 3,
    "last_entry": "2026-11-26 15:54:33",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 557,
+   "rank": 558,
    "team_id": "17449679",
    "team": "baha",
    "members": [
@@ -9274,12 +9295,12 @@
    "score": 0.063,
    "entries": 2,
    "last_entry": "2026-11-25 22:16:06",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 558,
+   "rank": 559,
    "team_id": "17430596",
    "team": "Adaptive Agent Systems",
    "members": [
@@ -9288,12 +9309,12 @@
    "score": 0.063,
    "entries": 3,
    "last_entry": "2026-11-27 21:47:16",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 559,
+   "rank": 560,
    "team_id": "17448292",
    "team": "GreedShen",
    "members": [
@@ -9302,12 +9323,12 @@
    "score": 0.063,
    "entries": 1,
    "last_entry": "2026-11-26 07:54:36",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 560,
+   "rank": 561,
    "team_id": "17452022",
    "team": "Sami yc",
    "members": [
@@ -9316,12 +9337,12 @@
    "score": 0.063,
    "entries": 1,
    "last_entry": "2026-11-28 18:41:18",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 561,
+   "rank": 562,
    "team_id": "17472752",
    "team": "NareshK47",
    "members": [
@@ -9330,12 +9351,12 @@
    "score": 0.063,
    "entries": 2,
    "last_entry": "2026-11-28 20:40:52",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 562,
+   "rank": 563,
    "team_id": "17442989",
    "team": "orangepolar",
    "members": [
@@ -9344,12 +9365,12 @@
    "score": 0.063,
    "entries": 2,
    "last_entry": "2026-11-25 12:30:03",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 563,
+   "rank": 564,
    "team_id": "17448160",
    "team": "VELVRIN",
    "members": [
@@ -9358,12 +9379,12 @@
    "score": 0.063,
    "entries": 9,
    "last_entry": "2026-11-29 11:47:52",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 564,
+   "rank": 565,
    "team_id": "17431390",
    "team": "Taro_pan",
    "members": [
@@ -9372,12 +9393,12 @@
    "score": 0.062,
    "entries": 2,
    "last_entry": "2026-11-27 09:28:58",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 565,
+   "rank": 566,
    "team_id": "17431391",
    "team": "3as6Bl",
    "members": [
@@ -9386,12 +9407,12 @@
    "score": 0.062,
    "entries": 1,
    "last_entry": "2026-11-24 04:48:56",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 566,
+   "rank": 567,
    "team_id": "17458376",
    "team": "Derrick Irons",
    "members": [
@@ -9400,12 +9421,12 @@
    "score": 0.062,
    "entries": 2,
    "last_entry": "2026-11-29 02:10:25",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 567,
+   "rank": 568,
    "team_id": "17459918",
    "team": "Vinaya S Rao",
    "members": [
@@ -9414,12 +9435,12 @@
    "score": 0.062,
    "entries": 1,
    "last_entry": "2026-11-27 04:51:15",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 568,
+   "rank": 569,
    "team_id": "17430240",
    "team": "JeremyH43",
    "members": [
@@ -9428,12 +9449,12 @@
    "score": 0.061,
    "entries": 2,
    "last_entry": "2026-11-28 23:07:04",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 569,
+   "rank": 570,
    "team_id": "17443365",
    "team": "Cheng Li",
    "members": [
@@ -9442,12 +9463,12 @@
    "score": 0.06,
    "entries": 6,
    "last_entry": "2026-11-29 06:58:05",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 570,
+   "rank": 571,
    "team_id": "17438178",
    "team": "zakihiro",
    "members": [
@@ -9456,12 +9477,12 @@
    "score": 0.06,
    "entries": 12,
    "last_entry": "2026-11-29 08:32:22",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 571,
+   "rank": 572,
    "team_id": "17442977",
    "team": "Vikram Tiwari",
    "members": [
@@ -9470,12 +9491,12 @@
    "score": 0.06,
    "entries": 5,
    "last_entry": "2026-11-27 21:00:53",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 572,
+   "rank": 573,
    "team_id": "17476007",
    "team": "Quan Nguyen",
    "members": [
@@ -9484,12 +9505,12 @@
    "score": 0.06,
    "entries": 2,
    "last_entry": "2026-11-29 10:26:29",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 573,
+   "rank": 574,
    "team_id": "17440098",
    "team": "Apih Pih",
    "members": [
@@ -9498,12 +9519,12 @@
    "score": 0.058,
    "entries": 1,
    "last_entry": "2026-11-28 11:21:53",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 574,
+   "rank": 575,
    "team_id": "17440200",
    "team": "Ranjeet Kumar",
    "members": [
@@ -9512,12 +9533,12 @@
    "score": 0.058,
    "entries": 5,
    "last_entry": "2026-11-27 20:46:39",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 575,
+   "rank": 576,
    "team_id": "17454688",
    "team": "tonpia",
    "members": [
@@ -9526,12 +9547,12 @@
    "score": 0.058,
    "entries": 1,
    "last_entry": "2026-11-26 05:55:15",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 576,
+   "rank": 577,
    "team_id": "17431292",
    "team": "jorge fabian avila",
    "members": [
@@ -9540,12 +9561,12 @@
    "score": 0.058,
    "entries": 1,
    "last_entry": "2026-11-23 23:16:29",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 577,
+   "rank": 578,
    "team_id": "17430934",
    "team": "Francisco MEP",
    "members": [
@@ -9554,12 +9575,12 @@
    "score": 0.058,
    "entries": 4,
    "last_entry": "2026-11-24 16:57:17",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 578,
+   "rank": 579,
    "team_id": "17431024",
    "team": "imad hamz",
    "members": [
@@ -9568,12 +9589,12 @@
    "score": 0.058,
    "entries": 2,
    "last_entry": "2026-11-24 20:25:43",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 579,
+   "rank": 580,
    "team_id": "17442041",
    "team": "ye jialin",
    "members": [
@@ -9582,12 +9603,12 @@
    "score": 0.058,
    "entries": 1,
    "last_entry": "2026-11-24 22:27:02",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 580,
+   "rank": 581,
    "team_id": "17453042",
    "team": "ac233ac",
    "members": [
@@ -9596,12 +9617,12 @@
    "score": 0.058,
    "entries": 1,
    "last_entry": "2026-11-26 00:48:15",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 581,
+   "rank": 582,
    "team_id": "17446909",
    "team": "Yang Jinneng",
    "members": [
@@ -9610,12 +9631,12 @@
    "score": 0.058,
    "entries": 1,
    "last_entry": "2026-11-27 07:48:27",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 582,
+   "rank": 583,
    "team_id": "17464522",
    "team": "H.Bin",
    "members": [
@@ -9624,12 +9645,12 @@
    "score": 0.058,
    "entries": 1,
    "last_entry": "2026-11-27 12:10:47",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 583,
+   "rank": 584,
    "team_id": "17466969",
    "team": "s113053006",
    "members": [
@@ -9638,12 +9659,12 @@
    "score": 0.058,
    "entries": 1,
    "last_entry": "2026-11-27 16:11:08",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 584,
+   "rank": 585,
    "team_id": "17441650",
    "team": "Issac “Izreal” Davis",
    "members": [
@@ -9652,12 +9673,12 @@
    "score": 0.058,
    "entries": 1,
    "last_entry": "2026-11-28 05:21:56",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 585,
+   "rank": 586,
    "team_id": "17458370",
    "team": "Brando Marzio Sabatini",
    "members": [
@@ -9666,12 +9687,12 @@
    "score": 0.057,
    "entries": 6,
    "last_entry": "2026-11-28 22:38:53",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 586,
+   "rank": 587,
    "team_id": "17430355",
    "team": "mentria.ai",
    "members": [
@@ -9680,12 +9701,12 @@
    "score": 0.056,
    "entries": 1,
    "last_entry": "2026-11-23 19:28:13",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 587,
+   "rank": 588,
    "team_id": "17431973",
    "team": "yuki16",
    "members": [
@@ -9694,12 +9715,12 @@
    "score": 0.056,
    "entries": 1,
    "last_entry": "2026-11-24 02:13:09",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 588,
+   "rank": 589,
    "team_id": "17434925",
    "team": "ooi jed",
    "members": [
@@ -9708,12 +9729,12 @@
    "score": 0.056,
    "entries": 3,
    "last_entry": "2026-11-25 10:21:01",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 589,
+   "rank": 590,
    "team_id": "17458480",
    "team": "Haruk1y",
    "members": [
@@ -9722,12 +9743,12 @@
    "score": 0.056,
    "entries": 1,
    "last_entry": "2026-11-26 14:47:57",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 590,
+   "rank": 591,
    "team_id": "17472795",
    "team": "GVC",
    "members": [
@@ -9736,12 +9757,12 @@
    "score": 0.056,
    "entries": 1,
    "last_entry": "2026-11-29 08:47:23",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 591,
+   "rank": 592,
    "team_id": "17468189",
    "team": "Arcane95",
    "members": [
@@ -9750,12 +9771,12 @@
    "score": 0.055,
    "entries": 1,
    "last_entry": "2026-11-29 10:02:21",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 592,
+   "rank": 593,
    "team_id": "17439877",
    "team": "Flavio Drogo",
    "members": [
@@ -9764,12 +9785,12 @@
    "score": 0.054,
    "entries": 4,
    "last_entry": "2026-11-27 06:28:32",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 593,
+   "rank": 594,
    "team_id": "17431237",
    "team": "Ancha pramudia Saja",
    "members": [
@@ -9778,12 +9799,12 @@
    "score": 0.054,
    "entries": 1,
    "last_entry": "2026-11-24 01:37:33",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 594,
+   "rank": 595,
    "team_id": "17465493",
    "team": "Monolith",
    "members": [
@@ -9792,12 +9813,12 @@
    "score": 0.053,
    "entries": 1,
    "last_entry": "2026-11-27 18:26:40",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 595,
+   "rank": 596,
    "team_id": "17438853",
    "team": "Shah Atharva Suryakant",
    "members": [
@@ -9806,12 +9827,12 @@
    "score": 0.053,
    "entries": 1,
    "last_entry": "2026-11-24 15:43:11",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 596,
+   "rank": 597,
    "team_id": "17457963",
    "team": "Ahmed Omar",
    "members": [
@@ -9820,12 +9841,12 @@
    "score": 0.053,
    "entries": 3,
    "last_entry": "2026-11-28 17:26:41",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 597,
+   "rank": 598,
    "team_id": "17434117",
    "team": "hemchand jajoria",
    "members": [
@@ -9834,12 +9855,12 @@
    "score": 0.052,
    "entries": 5,
    "last_entry": "2026-11-27 05:39:16",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 598,
+   "rank": 599,
    "team_id": "17433401",
    "team": "Prashant Rawat",
    "members": [
@@ -9848,12 +9869,12 @@
    "score": 0.051,
    "entries": 1,
    "last_entry": "2026-11-24 06:42:16",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 599,
+   "rank": 600,
    "team_id": "17475015",
    "team": "Jayachandiran Udayakumar",
    "members": [
@@ -9862,12 +9883,12 @@
    "score": 0.051,
    "entries": 1,
    "last_entry": "2026-11-29 09:04:48",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 600,
+   "rank": 601,
    "team_id": "17462702",
    "team": "ha mi liyi",
    "members": [
@@ -9876,12 +9897,12 @@
    "score": 0.05,
    "entries": 3,
    "last_entry": "2026-11-27 11:15:58",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 601,
+   "rank": 602,
    "team_id": "17433680",
    "team": "Aqil Contractor",
    "members": [
@@ -9890,12 +9911,12 @@
    "score": 0.05,
    "entries": 2,
    "last_entry": "2026-11-24 18:02:15",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 602,
+   "rank": 603,
    "team_id": "17431164",
    "team": "nick gault",
    "members": [
@@ -9904,12 +9925,12 @@
    "score": 0.05,
    "entries": 1,
    "last_entry": "2026-11-27 04:45:04",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 603,
+   "rank": 604,
    "team_id": "17446688",
    "team": "Kendamarron",
    "members": [
@@ -9918,12 +9939,12 @@
    "score": 0.048,
    "entries": 2,
    "last_entry": "2026-11-26 16:08:57",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 604,
+   "rank": 605,
    "team_id": "17438333",
    "team": "BI1NLM",
    "members": [
@@ -9932,12 +9953,12 @@
    "score": 0.048,
    "entries": 3,
    "last_entry": "2026-11-27 16:07:54",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 605,
+   "rank": 606,
    "team_id": "17431406",
    "team": "kakuteki",
    "members": [
@@ -9946,12 +9967,26 @@
    "score": 0.044,
    "entries": 1,
    "last_entry": "2026-11-24 00:07:37",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 606,
+   "rank": 607,
+   "team_id": "17438397",
+   "team": "Eltormtace",
+   "members": [
+    "eltormtace"
+   ],
+   "score": 0.044,
+   "entries": 2,
+   "last_entry": "2026-11-29 13:01:39",
+   "moved": 29,
+   "new_since_prev": false,
+   "band": null
+  },
+  {
+   "rank": 608,
    "team_id": "17433202",
    "team": "LouisEchard",
    "members": [
@@ -9960,12 +9995,12 @@
    "score": 0.042,
    "entries": 6,
    "last_entry": "2026-11-27 10:32:29",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 607,
+   "rank": 609,
    "team_id": "17440600",
    "team": "Addison Howard",
    "members": [
@@ -9974,12 +10009,12 @@
    "score": 0.042,
    "entries": 1,
    "last_entry": "2026-11-25 01:38:37",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 608,
+   "rank": 610,
    "team_id": "17431717",
    "team": "e-toppo",
    "members": [
@@ -9988,12 +10023,12 @@
    "score": 0.042,
    "entries": 1,
    "last_entry": "2026-11-24 08:23:35",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 609,
+   "rank": 611,
    "team_id": "17430127",
    "team": "Mohammad Bashar",
    "members": [
@@ -10002,12 +10037,12 @@
    "score": 0.042,
    "entries": 2,
    "last_entry": "2026-11-28 09:25:38",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 610,
+   "rank": 612,
    "team_id": "17433441",
    "team": "Samer Tallauze",
    "members": [
@@ -10016,12 +10051,12 @@
    "score": 0.04,
    "entries": 1,
    "last_entry": "2026-11-24 08:10:35",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 611,
+   "rank": 613,
    "team_id": "17467297",
    "team": "Param Thakkar",
    "members": [
@@ -10030,12 +10065,12 @@
    "score": 0.04,
    "entries": 1,
    "last_entry": "2026-11-27 18:00:39",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 612,
+   "rank": 614,
    "team_id": "17444267",
    "team": "Jeroen Cottaar",
    "members": [
@@ -10044,12 +10079,12 @@
    "score": 0.04,
    "entries": 1,
    "last_entry": "2026-11-25 08:19:39",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 613,
+   "rank": 615,
    "team_id": "17465606",
    "team": "Anderson Kwan",
    "members": [
@@ -10058,12 +10093,26 @@
    "score": 0.039,
    "entries": 1,
    "last_entry": "2026-11-28 03:26:12",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 614,
+   "rank": 616,
+   "team_id": "17456447",
+   "team": "vvs",
+   "members": [
+    "marvelworld"
+   ],
+   "score": 0.038,
+   "entries": 2,
+   "last_entry": "2026-11-29 12:37:50",
+   "moved": 46,
+   "new_since_prev": false,
+   "band": null
+  },
+  {
+   "rank": 617,
    "team_id": "17469191",
    "team": "PIXMELT",
    "members": [
@@ -10077,7 +10126,7 @@
    "band": null
   },
   {
-   "rank": 615,
+   "rank": 618,
    "team_id": "17445605",
    "team": "nguyenbaotri-VIETNAM",
    "members": [
@@ -10091,7 +10140,7 @@
    "band": null
   },
   {
-   "rank": 616,
+   "rank": 619,
    "team_id": "17462764",
    "team": "Reyy",
    "members": [
@@ -10105,7 +10154,7 @@
    "band": null
   },
   {
-   "rank": 617,
+   "rank": 620,
    "team_id": "17435832",
    "team": "changchun feng",
    "members": [
@@ -10119,7 +10168,7 @@
    "band": null
   },
   {
-   "rank": 618,
+   "rank": 621,
    "team_id": "17471854",
    "team": "Ky T. Chau",
    "members": [
@@ -10133,7 +10182,7 @@
    "band": null
   },
   {
-   "rank": 619,
+   "rank": 622,
    "team_id": "17459010",
    "team": "KE WU",
    "members": [
@@ -10147,7 +10196,7 @@
    "band": null
   },
   {
-   "rank": 620,
+   "rank": 623,
    "team_id": "17439429",
    "team": "Garnik Davtyan",
    "members": [
@@ -10161,7 +10210,7 @@
    "band": null
   },
   {
-   "rank": 621,
+   "rank": 624,
    "team_id": "17465966",
    "team": "Kirill Andrusyak",
    "members": [
@@ -10175,7 +10224,7 @@
    "band": null
   },
   {
-   "rank": 622,
+   "rank": 625,
    "team_id": "17452460",
    "team": "Sfar liz",
    "members": [
@@ -10189,7 +10238,7 @@
    "band": null
   },
   {
-   "rank": 623,
+   "rank": 626,
    "team_id": "17445063",
    "team": "ShayML",
    "members": [
@@ -10203,7 +10252,7 @@
    "band": null
   },
   {
-   "rank": 624,
+   "rank": 627,
    "team_id": "17475367",
    "team": "kaiy",
    "members": [
@@ -10217,7 +10266,7 @@
    "band": null
   },
   {
-   "rank": 625,
+   "rank": 628,
    "team_id": "17439951",
    "team": "Ricardo Lu",
    "members": [
@@ -10231,7 +10280,7 @@
    "band": null
   },
   {
-   "rank": 626,
+   "rank": 629,
    "team_id": "17457805",
    "team": "Batake",
    "members": [
@@ -10245,7 +10294,7 @@
    "band": null
   },
   {
-   "rank": 627,
+   "rank": 630,
    "team_id": "17431892",
    "team": "Rafael NDS",
    "members": [
@@ -10259,21 +10308,7 @@
    "band": null
   },
   {
-   "rank": 628,
-   "team_id": "17473553",
-   "team": "Blitz",
-   "members": [
-    "premshinde"
-   ],
-   "score": 0.031,
-   "entries": 3,
-   "last_entry": "2026-11-29 08:54:24",
-   "moved": -3,
-   "new_since_prev": false,
-   "band": null
-  },
-  {
-   "rank": 629,
+   "rank": 631,
    "team_id": "17457678",
    "team": "kglctf",
    "members": [
@@ -10282,12 +10317,12 @@
    "score": 0.031,
    "entries": 1,
    "last_entry": "2026-11-26 12:43:33",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 630,
+   "rank": 632,
    "team_id": "17447147",
    "team": "kiyotomokuroda",
    "members": [
@@ -10296,12 +10331,12 @@
    "score": 0.031,
    "entries": 4,
    "last_entry": "2026-11-25 22:22:31",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 631,
+   "rank": 633,
    "team_id": "17430477",
    "team": "Rainyy",
    "members": [
@@ -10310,12 +10345,12 @@
    "score": 0.031,
    "entries": 1,
    "last_entry": "2026-11-23 23:17:43",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 632,
+   "rank": 634,
    "team_id": "17473786",
    "team": "Taha Heidari",
    "members": [
@@ -10324,12 +10359,12 @@
    "score": 0.029,
    "entries": 1,
    "last_entry": "2026-11-28 19:16:27",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 633,
+   "rank": 635,
    "team_id": "17431341",
    "team": "hmmmreally",
    "members": [
@@ -10338,12 +10373,12 @@
    "score": 0.028,
    "entries": 1,
    "last_entry": "2026-11-24 16:51:17",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 634,
+   "rank": 636,
    "team_id": "17460636",
    "team": "EJ Nexus Cognito LLC",
    "members": [
@@ -10352,12 +10387,12 @@
    "score": 0.028,
    "entries": 3,
    "last_entry": "2026-11-28 00:46:10",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 635,
+   "rank": 637,
    "team_id": "17440381",
    "team": "Sergi Bas",
    "members": [
@@ -10366,26 +10401,12 @@
    "score": 0.027,
    "entries": 1,
    "last_entry": "2026-11-28 16:35:09",
-   "moved": -3,
+   "moved": -2,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 636,
-   "team_id": "17438397",
-   "team": "Eltormtace",
-   "members": [
-    "eltormtace"
-   ],
-   "score": 0.027,
-   "entries": 1,
-   "last_entry": "2026-11-28 03:50:47",
-   "moved": -3,
-   "new_since_prev": false,
-   "band": null
-  },
-  {
-   "rank": 637,
+   "rank": 638,
    "team_id": "17443737",
    "team": "Soumya",
    "members": [
@@ -10394,12 +10415,12 @@
    "score": 0.026,
    "entries": 1,
    "last_entry": "2026-11-25 14:32:05",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 638,
+   "rank": 639,
    "team_id": "17430216",
    "team": "James Mills",
    "members": [
@@ -10408,12 +10429,12 @@
    "score": 0.026,
    "entries": 1,
    "last_entry": "2026-11-24 07:13:10",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 639,
+   "rank": 640,
    "team_id": "17457881",
    "team": "matterx",
    "members": [
@@ -10422,12 +10443,12 @@
    "score": 0.025,
    "entries": 1,
    "last_entry": "2026-11-26 14:40:29",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 640,
+   "rank": 641,
    "team_id": "17461711",
    "team": "Tra Crew",
    "members": [
@@ -10436,12 +10457,12 @@
    "score": 0.025,
    "entries": 2,
    "last_entry": "2026-11-28 02:37:54",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 641,
+   "rank": 642,
    "team_id": "17430236",
    "team": "Will",
    "members": [
@@ -10450,12 +10471,12 @@
    "score": 0.024,
    "entries": 1,
    "last_entry": "2026-11-23 19:23:30",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 642,
+   "rank": 643,
    "team_id": "17461139",
    "team": "tiffanytang1314",
    "members": [
@@ -10464,12 +10485,12 @@
    "score": 0.024,
    "entries": 1,
    "last_entry": "2026-11-27 03:09:12",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 643,
+   "rank": 644,
    "team_id": "17475743",
    "team": "Andrew Oscar",
    "members": [
@@ -10478,12 +10499,12 @@
    "score": 0.024,
    "entries": 1,
    "last_entry": "2026-11-29 10:10:04",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 644,
+   "rank": 645,
    "team_id": "17434104",
    "team": "LUV BILONIYA",
    "members": [
@@ -10492,12 +10513,12 @@
    "score": 0.024,
    "entries": 3,
    "last_entry": "2026-11-25 07:54:52",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 645,
+   "rank": 646,
    "team_id": "17446208",
    "team": "Deepak Saldanha",
    "members": [
@@ -10506,12 +10527,12 @@
    "score": 0.023,
    "entries": 1,
    "last_entry": "2026-11-25 11:07:19",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 646,
+   "rank": 647,
    "team_id": "17467640",
    "team": "alex casper",
    "members": [
@@ -10520,12 +10541,12 @@
    "score": 0.023,
    "entries": 2,
    "last_entry": "2026-11-28 19:21:15",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 647,
+   "rank": 648,
    "team_id": "17439523",
    "team": "Priyanshu RAJ",
    "members": [
@@ -10534,12 +10555,12 @@
    "score": 0.022,
    "entries": 3,
    "last_entry": "2026-11-28 17:02:42",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 648,
+   "rank": 649,
    "team_id": "17432607",
    "team": "sedhupathi vishnu",
    "members": [
@@ -10548,12 +10569,12 @@
    "score": 0.021,
    "entries": 2,
    "last_entry": "2026-11-24 04:33:14",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 649,
+   "rank": 650,
    "team_id": "17430936",
    "team": "kuro0315",
    "members": [
@@ -10562,12 +10583,12 @@
    "score": 0.019,
    "entries": 2,
    "last_entry": "2026-11-27 06:02:07",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 650,
+   "rank": 651,
    "team_id": "17431685",
    "team": "gezi",
    "members": [
@@ -10576,12 +10597,12 @@
    "score": 0.019,
    "entries": 1,
    "last_entry": "2026-11-24 01:12:27",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 651,
+   "rank": 652,
    "team_id": "17448862",
    "team": "Ja3lelou",
    "members": [
@@ -10590,12 +10611,12 @@
    "score": 0.018,
    "entries": 1,
    "last_entry": "2026-11-27 15:26:27",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 652,
+   "rank": 653,
    "team_id": "17459657",
    "team": "Saugi Alkaf",
    "members": [
@@ -10604,12 +10625,12 @@
    "score": 0.018,
    "entries": 1,
    "last_entry": "2026-11-26 18:18:51",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 653,
+   "rank": 654,
    "team_id": "17461329",
    "team": "Hazqeel Afyq",
    "members": [
@@ -10618,12 +10639,12 @@
    "score": 0.017,
    "entries": 1,
    "last_entry": "2026-11-28 05:57:39",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 654,
+   "rank": 655,
    "team_id": "17434648",
    "team": "Isaiah Nwukor",
    "members": [
@@ -10632,12 +10653,12 @@
    "score": 0.016,
    "entries": 5,
    "last_entry": "2026-11-29 05:56:17",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 655,
+   "rank": 656,
    "team_id": "17471223",
    "team": "Nguyen Phuc An",
    "members": [
@@ -10646,12 +10667,12 @@
    "score": 0.015,
    "entries": 2,
    "last_entry": "2026-11-28 15:57:55",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 656,
+   "rank": 657,
    "team_id": "17475097",
    "team": "romophic",
    "members": [
@@ -10660,12 +10681,12 @@
    "score": 0.013,
    "entries": 1,
    "last_entry": "2026-11-29 07:36:19",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 657,
+   "rank": 658,
    "team_id": "17430193",
    "team": "Md. Ismiel Hossen Abir",
    "members": [
@@ -10674,12 +10695,12 @@
    "score": 0.012,
    "entries": 4,
    "last_entry": "2026-11-25 07:11:26",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 658,
+   "rank": 659,
    "team_id": "17460378",
    "team": "EricBergman",
    "members": [
@@ -10688,12 +10709,12 @@
    "score": 0.012,
    "entries": 4,
    "last_entry": "2026-11-29 06:53:53",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 659,
+   "rank": 660,
    "team_id": "17452972",
    "team": "BSCode",
    "members": [
@@ -10702,12 +10723,12 @@
    "score": 0.011,
    "entries": 2,
    "last_entry": "2026-11-27 23:01:35",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 660,
+   "rank": 661,
    "team_id": "17445753",
    "team": "narkosu",
    "members": [
@@ -10716,12 +10737,12 @@
    "score": 0.011,
    "entries": 1,
    "last_entry": "2026-11-27 13:37:01",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 661,
+   "rank": 662,
    "team_id": "17444157",
    "team": "magicalcats",
    "members": [
@@ -10730,21 +10751,7 @@
    "score": 0.01,
    "entries": 1,
    "last_entry": "2026-11-25 06:11:44",
-   "moved": -3,
-   "new_since_prev": false,
-   "band": null
-  },
-  {
-   "rank": 662,
-   "team_id": "17456447",
-   "team": "vvs",
-   "members": [
-    "marvelworld"
-   ],
-   "score": 0.01,
-   "entries": 1,
-   "last_entry": "2026-11-27 15:48:01",
-   "moved": -3,
+   "moved": -1,
    "new_since_prev": false,
    "band": null
   },
@@ -10758,7 +10765,7 @@
    "score": 0.01,
    "entries": 4,
    "last_entry": "2026-11-25 04:00:27",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -10772,7 +10779,7 @@
    "score": 0.01,
    "entries": 7,
    "last_entry": "2026-11-29 05:30:53",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -10786,7 +10793,7 @@
    "score": 0.009,
    "entries": 1,
    "last_entry": "2026-11-24 08:59:10",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -10800,7 +10807,7 @@
    "score": 0.009,
    "entries": 1,
    "last_entry": "2026-11-24 08:08:02",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -10814,7 +10821,7 @@
    "score": 0.008,
    "entries": 2,
    "last_entry": "2026-11-27 09:57:14",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -10828,7 +10835,7 @@
    "score": 0.008,
    "entries": 1,
    "last_entry": "2026-11-26 16:48:33",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -10842,7 +10849,7 @@
    "score": 0.007,
    "entries": 1,
    "last_entry": "2026-11-24 11:47:04",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -10856,7 +10863,7 @@
    "score": 0.006,
    "entries": 2,
    "last_entry": "2026-11-24 06:44:30",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -10870,7 +10877,7 @@
    "score": 0.005,
    "entries": 1,
    "last_entry": "2026-11-29 04:05:41",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -10884,7 +10891,7 @@
    "score": 0.005,
    "entries": 2,
    "last_entry": "2026-11-29 07:57:46",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -10898,7 +10905,7 @@
    "score": 0.004,
    "entries": 1,
    "last_entry": "2026-11-29 08:42:27",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -10912,7 +10919,7 @@
    "score": 0.004,
    "entries": 1,
    "last_entry": "2026-11-24 13:40:11",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -10926,7 +10933,7 @@
    "score": 0.004,
    "entries": 2,
    "last_entry": "2026-11-26 21:48:29",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -10940,7 +10947,7 @@
    "score": 0.003,
    "entries": 1,
    "last_entry": "2026-11-28 05:13:23",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -10954,7 +10961,7 @@
    "score": 0.001,
    "entries": 1,
    "last_entry": "2026-11-24 00:17:56",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -10968,7 +10975,7 @@
    "score": 0.001,
    "entries": 1,
    "last_entry": "2026-11-24 07:57:24",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -10982,7 +10989,7 @@
    "score": 0.001,
    "entries": 1,
    "last_entry": "2026-11-24 11:44:12",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -10996,7 +11003,7 @@
    "score": 0.001,
    "entries": 2,
    "last_entry": "2026-11-25 07:27:44",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -11010,7 +11017,7 @@
    "score": 0.001,
    "entries": 1,
    "last_entry": "2026-11-26 00:51:52",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -11024,7 +11031,7 @@
    "score": 0.001,
    "entries": 1,
    "last_entry": "2026-11-27 10:28:47",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -11038,7 +11045,7 @@
    "score": 0.001,
    "entries": 1,
    "last_entry": "2026-11-29 02:49:30",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -11052,7 +11059,7 @@
    "score": 0.0,
    "entries": 2,
    "last_entry": "2026-11-26 03:25:36",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -11066,7 +11073,7 @@
    "score": 0.0,
    "entries": 2,
    "last_entry": "2026-11-26 20:40:23",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -11080,7 +11087,7 @@
    "score": 0.0,
    "entries": 1,
    "last_entry": "2026-11-26 15:26:05",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -11094,7 +11101,7 @@
    "score": 0.0,
    "entries": 1,
    "last_entry": "2026-11-24 13:22:09",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -11108,7 +11115,7 @@
    "score": 0.0,
    "entries": 1,
    "last_entry": "2026-11-27 04:41:41",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -11122,7 +11129,7 @@
    "score": 0.0,
    "entries": 4,
    "last_entry": "2026-11-29 00:24:51",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   },
@@ -11136,7 +11143,7 @@
    "score": 0.0,
    "entries": 2,
    "last_entry": "2026-11-28 16:19:58",
-   "moved": -3,
+   "moved": 0,
    "new_since_prev": false,
    "band": null
   }
@@ -11234,8 +11241,8 @@
   }
  ],
  "tracked_members": {
-  "as_of": "2026-11-29T18:30:06Z",
-  "since": "2026-11-28T18:30:06Z",
+  "as_of": "2026-11-29T19:00:06Z",
+  "since": "2026-11-28T19:00:06Z",
   "lookback_hours": 24,
   "members": [
    {
@@ -11323,6 +11330,111 @@
  },
  "turnaround": {
   "measured": [
+   {
+    "team": "alex chilton",
+    "sub_at": "2026-11-29 12:24:09",
+    "first_seen": "2026-11-29T19:00:06Z",
+    "score": 0.35,
+    "minutes": 395
+   },
+   {
+    "team": "PARK HYUNSIK",
+    "sub_at": "2026-11-29 12:46:27",
+    "first_seen": "2026-11-29T19:00:06Z",
+    "score": 0.336,
+    "minutes": 373
+   },
+   {
+    "team": "红烧肉",
+    "sub_at": "2026-11-29 12:51:59",
+    "first_seen": "2026-11-29T19:00:06Z",
+    "score": 0.356,
+    "minutes": 368
+   },
+   {
+    "team": "Leeroy Jenkins",
+    "sub_at": "2026-11-29 12:29:28",
+    "first_seen": "2026-11-29T19:00:06Z",
+    "score": 0.25,
+    "minutes": 390
+   },
+   {
+    "team": "prvsiyan",
+    "sub_at": "2026-11-29 12:43:22",
+    "first_seen": "2026-11-29T19:00:06Z",
+    "score": 0.254,
+    "minutes": 376
+   },
+   {
+    "team": "Bao Tran",
+    "sub_at": "2026-11-29 12:30:25",
+    "first_seen": "2026-11-29T19:00:06Z",
+    "score": 0.334,
+    "minutes": 389
+   },
+   {
+    "team": "llmcini",
+    "sub_at": "2026-11-29 12:28:29",
+    "first_seen": "2026-11-29T19:00:06Z",
+    "score": 0.351,
+    "minutes": 391
+   },
+   {
+    "team": "Saeed Sabzeh",
+    "sub_at": "2026-11-29 12:21:11",
+    "first_seen": "2026-11-29T19:00:06Z",
+    "score": 0.331,
+    "minutes": 398
+   },
+   {
+    "team": "binhle2410",
+    "sub_at": "2026-11-29 12:37:47",
+    "first_seen": "2026-11-29T19:00:06Z",
+    "score": 0.334,
+    "minutes": 382
+   },
+   {
+    "team": "Arihant Jain",
+    "sub_at": "2026-11-29 12:32:59",
+    "first_seen": "2026-11-29T19:00:06Z",
+    "score": 0.342,
+    "minutes": 387
+   },
+   {
+    "team": "vvs",
+    "sub_at": "2026-11-29 12:37:50",
+    "first_seen": "2026-11-29T19:00:06Z",
+    "score": 0.038,
+    "minutes": 382
+   },
+   {
+    "team": "Xiangdong Li",
+    "sub_at": "2026-11-29 12:36:06",
+    "first_seen": "2026-11-29T19:00:06Z",
+    "score": 0.34,
+    "minutes": 384
+   },
+   {
+    "team": "Eltormtace",
+    "sub_at": "2026-11-29 13:01:39",
+    "first_seen": "2026-11-29T19:00:06Z",
+    "score": 0.044,
+    "minutes": 358
+   },
+   {
+    "team": "Cleo Tan",
+    "sub_at": "2026-11-29 12:34:14",
+    "first_seen": "2026-11-29T19:00:06Z",
+    "score": 0.336,
+    "minutes": 385
+   },
+   {
+    "team": "Blitz",
+    "sub_at": "2026-11-29 12:26:07",
+    "first_seen": "2026-11-29T19:00:06Z",
+    "score": 0.081,
+    "minutes": 393
+   },
    {
     "team": "R Arjun Thilak",
     "sub_at": "2026-11-29 12:17:58",
@@ -32429,7 +32541,7 @@
     "minutes": 364
    }
   ],
-  "median_min": 384,
+  "median_min": 384.0,
   "baseline_entries_excluded": 108,
   "method": "First time our snapshot showed a new entry minus the entry's submit time. An upper bound: it includes the gap between our reads. Only entries that change a team's shown score or date appear, as the public CSV lists one entry per team."
  },
@@ -32751,7 +32863,7 @@
     "left_today": 5
    }
   ],
-  "minutes_left_today": 330,
+  "minutes_left_today": 300,
   "team_used": 14,
   "allowance": 35,
   "room_under_merge_line": 21,
