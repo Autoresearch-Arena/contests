@@ -177,8 +177,8 @@
         "contest": "gemma-4-developer-agent",
         "title": "Gemma 4 Developer Agent",
         "state": "live",
-        "updated": "2026-11-28",
-        "headline": "Best public score is still 0.18. The latest 31B entry scored 0.13; nothing is in the queue.",
+        "updated": "2026-11-29",
+        "headline": "Best public score is still 0.18. A new small-model (E4B) entry is scoring.",
         "kaggle_url": "https://www.kaggle.com/competitions/gemma-4-developer-agent",
         "deadline": "2026-12-02",
         "board": {
@@ -193,8 +193,8 @@
         "entries": {
           "used_today": 0,
           "daily_limit": 1,
-          "total": 32,
-          "observed": "2026-11-28"
+          "total": 33,
+          "observed": "2026-11-29"
         },
         "running": [
           "Speed test of the small model against the 31B",
@@ -218,17 +218,17 @@
         "title": "Generalist Gaming Agent (GARC)",
         "state": "live",
         "updated": "2026-11-29",
-        "headline": "As of 2026-11-29T13:30:07Z: our best is 12th of 667 teams at 0.358, the leader is at 0.588. Updated by a poller.",
+        "headline": "As of 2026-11-29T14:00:06Z: our best is 13th of 668 teams at 0.358, the leader is at 0.588. Updated by a poller.",
         "kaggle_url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
         "deadline": "2027-03-01",
         "board": {
-          "rank": 12,
-          "of": 667,
+          "rank": 13,
+          "of": 668,
           "best_score": 0.358,
           "metric": "Public score (higher is better)",
           "higher_is_better": true,
           "observed": "2026-11-29",
-          "note": "Read from the public leaderboard download at 2026-11-29T13:30:07Z."
+          "note": "Read from the public leaderboard download at 2026-11-29T14:00:06Z."
         },
         "entries": {
           "used_today": 1,

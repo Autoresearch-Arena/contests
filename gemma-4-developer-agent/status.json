@@ -3,8 +3,8 @@
   "contest": "gemma-4-developer-agent",
   "title": "Gemma 4 Developer Agent",
   "state": "live",
-  "updated": "2026-11-28",
-  "headline": "Best public score is still 0.18. The latest 31B entry scored 0.13; nothing is in the queue.",
+  "updated": "2026-11-29",
+  "headline": "Best public score is still 0.18. A new small-model (E4B) entry is scoring.",
   "kaggle_url": "https://www.kaggle.com/competitions/gemma-4-developer-agent",
   "deadline": "2026-12-02",
   "board": {
@@ -19,8 +19,8 @@
   "entries": {
     "used_today": 0,
     "daily_limit": 1,
-    "total": 32,
-    "observed": "2026-11-28"
+    "total": 33,
+    "observed": "2026-11-29"
   },
   "running": [
     "Speed test of the small model against the 31B",
