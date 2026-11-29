@@ -13,23 +13,23 @@
         "contest": "name-that-llm",
         "title": "Name That LLM",
         "state": "live",
-        "updated": "2026-11-28",
-        "headline": "New best 0.725 from our GLM batch in the pattern head; rank 835 of 7360 at 2026-11-28 18:01 EST as the field bunches near 0.73. Five-model and Claude passages hurt (0.720). Two bold entries pending. About $0.15 new data spend; rentals cached.",
+        "updated": "2026-11-29",
+        "headline": "Seven entries scored on 29 Nov and none beat 0.725: stack 0.715, stack+coverage 0.707, gate 0.721, full-weight GLM 0.722, large reader 0.716. Rank 963 of 7442 at 2026-11-29 18:01 EST. About $10.13 new data spend; OpenRouter credit is spent; rentals cached.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
-          "rank": 835,
-          "of": 7360,
+          "rank": 963,
+          "of": 7442,
           "best_score": 0.725,
           "metric": "balanced accuracy",
           "higher_is_better": true,
-          "observed": "2026-11-28"
+          "observed": "2026-11-29"
         },
         "entries": {
           "used_today": null,
           "daily_limit": null,
-          "total": 59,
-          "observed": "2026-11-28",
+          "total": 66,
+          "observed": "2026-11-29",
           "note": "today's count and the daily limit are not recorded in the scorecard feeds; total is the Kaggle submission count on the last board read"
         },
         "spend": {
@@ -38,14 +38,14 @@
           "currency": "USD",
           "kind": "provisional",
           "observed": "2026-11-10",
-          "note": "Selected rental subtotal only; Rentals cached (Qwen 11 Nov, GLM 10 Nov), no fresh bill. Data $57.87 provisional (call receipts 26 and 28 Nov); about $0.15 new on 28 Nov for a 350-call Z.AI control batch, everything else free Kaggle quota, Jethro and CPU. Rentals: Qwen cached 11 Nov 08:58 EST; GLM cached 10 Nov 14:25 EST; no fresh billing receipt, later charges and settlement unknown. Synthetic data on OpenRouter is provisional, summed from each run's own per-call usage receipts at 2026-11-26 18:00 EST, not an invoice: five-model pair-fill $36.395 (GLM pair $1.921, Kimi/Qwen/Gemini $34.474), GLM five-thousand $20.520 over three runs, a small bilingual test $0.799. Free Claude passages came through the subscription; Jethro GPU time is our own machine. Separate caps: Qwen rental cap 18.961 of 24; GLM rental cap 0.538 of 10; Creative usage + reserve exposure 8.953572 of 10; Matched pilot usage (separate cap) 6.4604236554 of 8; Matched release usage (includes reused pilot) 7.1901436959 of 10; Pair-fill GLM pair usage 1.921 of 6; Pair-fill Kimi, Qwen, Gemini usage 34.474 of 36; GLM five-thousand usage (three runs) 20.52 of 26; Bilingual test usage 0.799 of 3; Same-settings GLM control usage (Flash $0.45 + GLM $0.65 ceilings) 0.153 of 1.1. Creative wave one usage $6.051409 plus reserve $0.175014 cached 10 Nov; combined waves usage-or-reserve $8.953572 under $10 cap, not settled or itemized for wave two. Historical API separate."
+          "note": "Selected rental subtotal only; Rentals cached (Qwen 11 Nov, GLM 10 Nov), no fresh bill. Data $68.00 provisional (call receipts 26, 28 and 29 Nov); about $10.13 new on 29 Nov: host-setting GLM batch $4.30 and host-setting Gemini batch $5.83 (cut short when OpenRouter credit ran out), everything else free Kaggle quota, Jethro and CPU. Rentals: Qwen cached 11 Nov 08:58 EST; GLM cached 10 Nov 14:25 EST; no fresh billing receipt, later charges and settlement unknown. Synthetic data on OpenRouter is provisional, summed from each run's own per-call usage receipts at 2026-11-26 18:00 EST, not an invoice: five-model pair-fill $36.395 (GLM pair $1.921, Kimi/Qwen/Gemini $34.474), GLM five-thousand $20.520 over three runs, a small bilingual test $0.799. Free Claude passages came through the subscription; Jethro GPU time is our own machine. Separate caps: Qwen rental cap 18.961 of 24; GLM rental cap 0.538 of 10; Creative usage + reserve exposure 8.953572 of 10; Matched pilot usage (separate cap) 6.4604236554 of 8; Matched release usage (includes reused pilot) 7.1901436959 of 10; Pair-fill GLM pair usage 1.921 of 6; Pair-fill Kimi, Qwen, Gemini usage 34.474 of 36; GLM five-thousand usage (three runs) 20.52 of 26; Bilingual test usage 0.799 of 3; Same-settings GLM control usage (Flash $0.45 + GLM $0.65 ceilings) 0.153 of 1.1; Host-setting GLM batch usage 4.295 of 8; Host-setting Gemini batch usage (incl. trial) 5.834 of 10. Creative wave one usage $6.051409 plus reserve $0.175014 cached 10 Nov; combined waves usage-or-reserve $8.953572 under $10 cap, not settled or itemized for wave two. Historical API separate."
         },
         "running": [],
         "next": [
-          "Testing next: the two pending scores. If the full Ramp stack with WeMM beats 0.725 it becomes the base and gets the 2% WeMM cap and our GLM pattern head; if full GLM coverage wins, it becomes the base and the work moves to queue order.",
-          "Then build the 0.725 line with GLM data only in the pattern head; five-model and Claude passages stay out of it after two board losses.",
-          "Resource constraint: no submissions left on 28 Nov and the weekly GPU allowance is the bottleneck for full-notebook entries; the strongest replays stay validation-only until they run on T4.",
-          "Request for the Boss: the 26 Nov decisions, making dataset version 2 public and buying about 2,000 more Gemini 3.7 Flash answers (about $21), still have no recorded answer. Staff confirmed the 3.7 Flash contest text predates the 3.8 rerouting, so that route is the right one."
+          "Testing next (30 Nov reset): a native Kimi reader in the 0.725 notebook, a GLM/Kimi family gate, the host-setting Gemini batch in the pattern head, the large reader replacing the DeBERTa reader, and the public 0.730 line's GLM share pushed from 0.50 to 0.70.",
+          "Lesson from 29 Nov: offline stand-in gains (stack, gate) did not transfer; only data in the pattern head has moved the board, so the Gemini batch is the most informative score.",
+          "Resource constraint: the shared OpenRouter account is out of credit (about $0.49 left), which cut the Gemini batch short; OpenAI refuses our OpenRouter account, so no GPT batch. About 23 weekly GPU hours left, refreshing 5 Dec.",
+          "Request for the Boss: add OpenRouter credit if the Gemini batch scores up, and look at OpenAI's block on our OpenRouter account. The 26 Nov dataset-release decision is still open."
         ]
       },
       "note": null

@@ -228,6 +228,17 @@
    "rank": 835,
    "teams": 7360,
    "evidence": "reports/scorecard/board/2026-11-28.json"
+  },
+  {
+   "when": "2026-11-29 18:01",
+   "leader": 0.82,
+   "leader_team": "NguyenThanhNhan",
+   "top10": 0.79,
+   "top1pct": 0.735,
+   "top10pct": 0.728,
+   "rank": 963,
+   "teams": 7442,
+   "evidence": "reports/scorecard/board/2026-11-29.json"
   }
  ]
 }
