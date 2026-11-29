@@ -62,7 +62,7 @@
         "title": "CASMI 2026: Molecule ID From Mass Spectra",
         "state": "live",
         "updated": "2026-11-28",
-        "headline": "FRIGID Rank 5 is validating on Kaggle. A second model found one additional structure locally, and a separate test found a regression from early promotion.",
+        "headline": "A CPU challenger is running on Kaggle. Its strongest local candidates produced four new first-place answers across two panels.",
         "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
         "deadline": "2026-12-14",
         "board": {
@@ -80,13 +80,12 @@
           "observed": "2026-11-28"
         },
         "running": [
-          "Three challengers are awaiting Kaggle scores, with two submission slots left",
-          "FRIGID Rank 5 version 2 is running its Kaggle validation",
-          "A separate 32-molecule holdout is running locally"
+          "The CPU fingerprint challenger is running its Kaggle validation",
+          "Three submissions await Kaggle scores, with two daily slots left"
         ],
         "next": [
-          "Submit FRIGID Rank 5 once Kaggle validates the notebook",
-          "Measure whether first-place promotion helps on the separate holdout"
+          "Submit the CPU challenger once Kaggle validates its predictions",
+          "Compare the three pending Kaggle scores with our 0.509 best"
         ]
       },
       "note": null
