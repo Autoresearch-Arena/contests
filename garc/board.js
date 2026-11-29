@@ -4,6 +4,8 @@ Date: 24-November-2026
 PURPOSE: Draws the GARC leaderboard board from data/board.json (built by tools/leaderboard/board.py): team panel,
   standings with medal lines and movers, best-score-over-time step chart, and the turnaround table. All text is
   inserted with textContent so a team name can never inject markup. Shows plainly when a thing cannot be measured yet.
+Edited 29-November-2026 by Claude Opus 5.5 (Bubba): a "Members we track" table from board.json tracked_members (team,
+  place, score and the move since about a day earlier), and "ours" now means tracked members marked ours.
 SRP/DRY check: Pass - no data logic beyond formatting; every number is computed in board.py.
 */
 (function () {
@@ -71,6 +73,33 @@ SRP/DRY check: Pass - no data logic beyond formatting; every number is computed 
       const tr = el("tr");
       tr.append(cell(r.person), cell(sub(r.submitted_at)), cell(r.kaggle_status || "not read"), cell(r.kaggle_score ?? r.ledger_score ?? "-", "n"),
         cell(r.rank ?? "-", "n"), cell(tt, "wrap"), cell(r.note, "wrap"));
+      t.appendChild(tr);
+    });
+    body.appendChild(el("div", null, "scroll")).appendChild(t);
+  }
+
+  function drawTracked(b) {
+    const body = $("tracked-body");
+    const tm = b.tracked_members;
+    if (!tm || !tm.members || !tm.members.length) {
+      body.appendChild(el("p", "No tracked members in this snapshot yet.", "note"));
+      return;
+    }
+    body.appendChild(el("p", tm.since ? `Movement is against the snapshot of ${utc(tm.since)}. ${tm.method}` :
+      "Less than a day of snapshots so far, so movement is not shown yet.", "note"));
+    const t = el("table");
+    head(t, [["Member"], ["Kaggle team"], ["Place", "n"], ["Score", "n"], ["Entries", "n"], ["Move since a day ago", "n"], ["Then", "n"]]);
+    tm.members.forEach((m) => {
+      const tr = el("tr");
+      if (m.ours) tr.className = "ours";
+      const who = m.name + (m.confirmed ? "" : " (account unconfirmed)");
+      let mv = "-", mcls = "";
+      if (!m.on_board) mv = "not on the board";
+      else if (m.was_on_board === false) mv = "new";
+      else if (m.moved !== null) [mv, mcls] = moved({ moved: m.moved, new_since_prev: false });
+      const then = m.then_rank ? `${m.then_rank} at ${m.then_score}` : "-";
+      tr.append(cell(who), cell(m.team ?? "-"), cell(m.rank ?? "-", "n"), cell(m.score ?? "-", "n"), cell(m.entries ?? "-", "n"),
+        cell(mv, "n " + mcls), cell(then, "n"));
       t.appendChild(tr);
     });
     body.appendChild(el("div", null, "scroll")).appendChild(t);
@@ -153,11 +182,13 @@ SRP/DRY check: Pass - no data logic beyond formatting; every number is computed 
   }
 
   fetch("data/board.json").then((r) => { if (!r.ok) throw new Error("board.json " + r.status); return r.json(); }).then((b) => {
-    const ours = new Set(b.team_panel.people.map((p) => p.person));
+    const tracked = (b.tracked_members && b.tracked_members.members) || [];
+    const ours = new Set(tracked.length ? tracked.filter((m) => m.ours).map((m) => m.username)
+      : b.team_panel.people.filter((p) => p.ours !== false).map((p) => p.person));
     b.standings.forEach((s) => { s.ours = s.members.some((m) => ours.has(m)); });
     $("stamp").textContent = `Snapshot taken ${utc(b.built_for)}. ${b.snapshots.length} snapshot${b.snapshots.length === 1 ? "" : "s"} so far.`;
     $("live-note").textContent = b.live_note;
-    drawTeam(b); drawStandings(b); drawFrontier(b); drawTurnaround(b);
+    drawTracked(b); drawTeam(b); drawStandings(b); drawFrontier(b); drawTurnaround(b);
     $("footer").textContent = `Competition: ${b.kaggle_url}. Times are UTC. Data: public leaderboard download plus our own submission ledger.`;
   }).catch((e) => { $("stamp").textContent = "Could not load data/board.json: " + e.message; });
 })();

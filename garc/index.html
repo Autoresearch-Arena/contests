@@ -3,6 +3,7 @@
 Author: Claude Sonnet 5.5
 Date: 24-November-2026
 PURPOSE: Static shell for the GARC leaderboard and turnaround board. board.js fills every section from data/board.json.
+Edited 29-November-2026 by Claude Opus 5.5 (Bubba): "Members we track" section (filled from board.json tracked_members).
 SRP/DRY check: Pass - markup only; data comes from tools/leaderboard/board.py, drawing from board.js, look from board.css.
 -->
 <html lang="en">
@@ -19,6 +20,7 @@ SRP/DRY check: Pass - markup only; data comes from tools/leaderboard/board.py, d
   <p id="live-note" class="note"></p>
 </header>
 <main>
+  <section id="tracked"><h2>Members we track</h2><div id="tracked-body"></div></section>
   <section id="team"><h2>Our team</h2><div id="team-body"></div></section>
   <section id="standings"><h2>Standings</h2>
     <p id="medal-note" class="note"></p>
