@@ -13,23 +13,23 @@
         "contest": "name-that-llm",
         "title": "Name That LLM",
         "state": "live",
-        "updated": "2026-11-29",
-        "headline": "Seven entries scored on 29 Nov and none beat 0.725: stack 0.715, stack+coverage 0.707, gate 0.721, full-weight GLM 0.722, large reader 0.716. Rank 963 of 7442 at 2026-11-29 18:01 EST. About $10.13 new data spend; OpenRouter credit is spent; rentals cached.",
+        "updated": "2026-11-30",
+        "headline": "Five entries scored on 30 Nov: GLM share 0.70 made a new best of 0.726; the other four lost to their parents. The five 1 Dec slots are held, none submitted. Rank 965 of 7543 at 2026-11-30 18:00 EST. No new spend receipts.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
-          "rank": 963,
-          "of": 7442,
-          "best_score": 0.725,
+          "rank": 965,
+          "of": 7543,
+          "best_score": 0.726,
           "metric": "balanced accuracy",
           "higher_is_better": true,
-          "observed": "2026-11-29"
+          "observed": "2026-11-30"
         },
         "entries": {
           "used_today": null,
           "daily_limit": null,
-          "total": 66,
-          "observed": "2026-11-29",
+          "total": 71,
+          "observed": "2026-11-30",
           "note": "today's count and the daily limit are not recorded in the scorecard feeds; total is the Kaggle submission count on the last board read"
         },
         "spend": {
@@ -42,10 +42,10 @@
         },
         "running": [],
         "next": [
-          "Testing next (30 Nov reset): a native Kimi reader in the 0.725 notebook, a GLM/Kimi family gate, the host-setting Gemini batch in the pattern head, the large reader replacing the DeBERTa reader, and the public 0.730 line's GLM share pushed from 0.50 to 0.70.",
-          "Lesson from 29 Nov: offline stand-in gains (stack, gate) did not transfer; only data in the pattern head has moved the board, so the Gemini batch is the most informative score.",
-          "Resource constraint: the shared OpenRouter account is out of credit (about $0.49 left), which cut the Gemini batch short; OpenAI refuses our OpenRouter account, so no GPT batch. About 23 weekly GPU hours left, refreshing 5 Dec.",
-          "Request for the Boss: add OpenRouter credit if the Gemini batch scores up, and look at OpenAI's block on our OpenRouter account. The 26 Nov dataset-release decision is still open."
+          "Testing next: finish the Kimi INT3 recovery (version 5 running, 1,480 passages) and see if its lift on the two-reader blend holds in a full head; Cletus and Jethro Mistral and Qwen folds against the shipped svc4 vote.",
+          "Held for the owner's call: the five 1 Dec slots (class offsets on the svc4 head at half strength, Sinkhorn on or off, on two lines). Held-out gain was about 0.007 to 0.008; every 30 Nov entry without held-out evidence lost.",
+          "Resource constraint: OpenRouter credit is spent (about $0.49 left), OpenAI refuses our OpenRouter account, private Kaggle storage ran out during input copies, and about 23 weekly GPU hours remain until the 5 Dec refresh.",
+          "Request for the Boss: release or keep the hold on the five 1 Dec slots, and add OpenRouter credit if more host-setting batches are wanted. The 26 Nov dataset-release decision is still open."
         ]
       },
       "note": null

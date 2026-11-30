@@ -1,7 +1,7 @@
 {
   "title": "The research notebook, at a glance",
-  "date": "2026-11-29",
-  "snapshot_utc": "2026-11-29T23:01:03Z",
+  "date": "2026-11-30",
+  "snapshot_utc": "2026-11-30T23:01:00Z",
   "scope": "Selected current rental campaigns and research results \u2014 not an all-time account reconciliation.",
   "spending": {
     "observed_rental_usd": 19.499,
@@ -53,11 +53,11 @@
     "observed_date": "2026-11-10"
   },
   "leaderboard": {
-    "score": 0.725,
-    "rank": 963,
-    "teams": 7442,
+    "score": 0.726,
+    "rank": 965,
+    "teams": 7543,
     "leader": 0.82,
-    "asof": "2026-11-29 18:01 EST",
+    "asof": "2026-11-30 18:00 EST",
     "history": [
       {
         "label": "Previous public ensemble",
@@ -88,6 +88,12 @@
         "score": 0.725,
         "date": "28 Nov",
         "evidence": "SUBMISSIONS.md"
+      },
+      {
+        "label": "GLM share 0.70 on public line",
+        "score": 0.726,
+        "date": "30 Nov",
+        "evidence": "reports/2026-11-30-slot1-stack-every-winner.md"
       }
     ],
     "comparisons": [
@@ -180,10 +186,35 @@
         "label": "Large reader extra vote",
         "score": 0.716,
         "delta": -0.009
+      },
+      {
+        "label": "GLM share 0.70 (public line)",
+        "score": 0.726,
+        "delta": -0.004
+      },
+      {
+        "label": "Native Kimi reader",
+        "score": 0.723,
+        "delta": -0.002
+      },
+      {
+        "label": "GLM/Kimi family gate",
+        "score": 0.722,
+        "delta": -0.003
+      },
+      {
+        "label": "ModernBERT-large reader swap",
+        "score": 0.718,
+        "delta": -0.007
+      },
+      {
+        "label": "Gemini host batch in head",
+        "score": 0.721,
+        "delta": -0.004
       }
     ],
-    "pending": "Team board 0.725 with 66 submissions (was 59), rank 963 of 7442 (was 835 of 7360), leader 0.820, at 2026-11-29 18:01 EST. Top-10 cutoff 0.790, top-1% 0.735, top-5% 0.729, top-10% 0.728. Best still 0.725 (entries 59043182, 59069319, 59075798). Five 30 Nov entries wait for the 00:00 UTC reset (SUBMISSIONS.md).",
-    "asof_short": "2026-11-29 18:01 EST"
+    "pending": "Team board 0.726 with 71 submissions (was 66), rank 965 of 7543 (was 963 of 7442), leader 0.820, at 2026-11-30 18:00 EST. Top-10 cutoff 0.792, top-1% 0.736, top-5% 0.730, top-10% 0.728. New best 0.726 is submission 59130066 (GLM share 0.70 on the public 0.730 line). The five 1 Dec slots are held; none submitted.",
+    "asof_short": "2026-11-30 18:00 EST"
   },
   "results": [
     {
@@ -287,11 +318,10 @@
     }
   ],
   "next_bets": [
-    "Testing next (30 Nov reset): a native Kimi reader in the 0.725 notebook, a GLM/Kimi family gate, the host-setting Gemini batch in the pattern head, the large reader replacing the DeBERTa reader, and the public 0.730 line's GLM share pushed from 0.50 to 0.70.",
-    "Lesson from 29 Nov: offline stand-in gains (stack, gate) did not transfer; only data in the pattern head has moved the board, so the Gemini batch is the most informative score.",
-    "Resource constraint: the shared OpenRouter account is out of credit (about $0.49 left), which cut the Gemini batch short; OpenAI refuses our OpenRouter account, so no GPT batch. About 23 weekly GPU hours left, refreshing 5 Dec.",
-    "Request for the Boss: add OpenRouter credit if the Gemini batch scores up, and look at OpenAI's block on our OpenRouter account. The 26 Nov dataset-release decision is still open.",
-    "Forum 761507 (29 Nov): honest grouped OOF finds reweighting worthless and top-20% GLM coverage equal to full; matches our board results."
+    "Testing next: finish the Kimi INT3 recovery (version 5 running, 1,480 passages) and see if its lift on the two-reader blend holds in a full head; Cletus and Jethro Mistral and Qwen folds against the shipped svc4 vote.",
+    "Held for the owner's call: the five 1 Dec slots (class offsets on the svc4 head at half strength, Sinkhorn on or off, on two lines). Held-out gain was about 0.007 to 0.008; every 30 Nov entry without held-out evidence lost.",
+    "Resource constraint: OpenRouter credit is spent (about $0.49 left), OpenAI refuses our OpenRouter account, private Kaggle storage ran out during input copies, and about 23 weekly GPU hours remain until the 5 Dec refresh.",
+    "Request for the Boss: release or keep the hold on the five 1 Dec slots, and add OpenRouter credit if more host-setting batches are wanted. The 26 Nov dataset-release decision is still open."
   ],
   "notes": [
     "Percentage-point validation gains use different named baselines. Never add them or compare them with leaderboard gains.",
@@ -326,7 +356,7 @@
     "qwen_cost": "research/comparison-2026-11-03/full-pool-e3-shutdown-20261111.json",
     "creative_wave2": "research/comparison-2026-11-03/creative-wave2-summary-20261110.json"
   },
-  "status_line": "Seven entries scored on 29 Nov and none beat 0.725: stack 0.715, stack+coverage 0.707, gate 0.721, full-weight GLM 0.722, large reader 0.716. Rank 963 of 7442 at 2026-11-29 18:01 EST. About $10.13 new data spend; OpenRouter credit is spent; rentals cached.",
+  "status_line": "Five entries scored on 30 Nov: GLM share 0.70 made a new best of 0.726; the other four lost to their parents. The five 1 Dec slots are held, none submitted. Rank 965 of 7543 at 2026-11-30 18:00 EST. No new spend receipts.",
   "history_intro": "Every day of the project, from the first Kaggle try on 26 October to today: what we tried, what happened, and what it cost.",
   "spending_line": "Cached posted rental charges; data usage is separate and provisional",
   "spend_log": [
