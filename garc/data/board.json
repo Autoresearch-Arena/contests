@@ -2,7 +2,7 @@
  "schema": "garc-leaderboard-board/1",
  "competition": "generalist-gaming-agent",
  "kaggle_url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
- "built_for": "2026-11-30T09:00:05Z",
+ "built_for": "2026-11-30T10:00:06Z",
  "snapshots": [
   {
    "taken_at": "2026-11-24T16:12:46Z",
@@ -1613,6 +1613,13 @@
    "top_score": 0.588,
    "median_score": 0.2495,
    "baseline": false
+  },
+  {
+   "taken_at": "2026-11-30T10:00:06Z",
+   "teams": 736,
+   "top_score": 0.588,
+   "median_score": 0.2515,
+   "baseline": false
   }
  ],
  "live": true,
@@ -1620,10 +1627,10 @@
  "medals": {
   "bands": {
    "gold": 10,
-   "silver": 147,
-   "bronze": 293
+   "silver": 148,
+   "bronze": 295
   },
-  "teams": 732,
+  "teams": 736,
   "verified": false,
   "note": "Assumed from Kaggle's usual medal rule for 100 to 249 teams (gold top 10, silver top 20%, bronze top 40%, rounded up). The competition's own rules were not read for medals and may award none; treat these lines as a guide only."
  },
@@ -2013,6 +2020,20 @@
   },
   {
    "rank": 28,
+   "team_id": "17431668",
+   "team": "Jack Cole",
+   "members": [
+    "jcole75"
+   ],
+   "score": 0.349,
+   "entries": 29,
+   "last_entry": "2026-11-30 03:01:17",
+   "moved": 49,
+   "new_since_prev": false,
+   "band": "silver"
+  },
+  {
+   "rank": 29,
    "team_id": "17466422",
    "team": "Sunny",
    "members": [
@@ -2021,12 +2042,12 @@
    "score": 0.348,
    "entries": 4,
    "last_entry": "2026-11-29 13:21:20",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 29,
+   "rank": 30,
    "team_id": "17466919",
    "team": "Areeb Ali",
    "members": [
@@ -2035,12 +2056,12 @@
    "score": 0.348,
    "entries": 10,
    "last_entry": "2026-11-29 20:31:14",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 30,
+   "rank": 31,
    "team_id": "17433303",
    "team": "Deepak Thanam",
    "members": [
@@ -2049,12 +2070,12 @@
    "score": 0.347,
    "entries": 8,
    "last_entry": "2026-11-29 22:07:41",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 31,
+   "rank": 32,
    "team_id": "17447452",
    "team": "Junliang Ye",
    "members": [
@@ -2063,12 +2084,12 @@
    "score": 0.346,
    "entries": 3,
    "last_entry": "2026-11-30 00:58:15",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 32,
+   "rank": 33,
    "team_id": "17451831",
    "team": "Kalrav Agrawal",
    "members": [
@@ -2077,12 +2098,12 @@
    "score": 0.346,
    "entries": 15,
    "last_entry": "2026-11-29 06:31:01",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 33,
+   "rank": 34,
    "team_id": "17459744",
    "team": "Kazama Yusuke",
    "members": [
@@ -2091,12 +2112,12 @@
    "score": 0.345,
    "entries": 12,
    "last_entry": "2026-11-30 00:00:18",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 34,
+   "rank": 35,
    "team_id": "17447331",
    "team": "Lovlace、",
    "members": [
@@ -2105,12 +2126,12 @@
    "score": 0.345,
    "entries": 19,
    "last_entry": "2026-11-29 01:24:30",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 35,
+   "rank": 36,
    "team_id": "17466909",
    "team": "MD Jahid Hasan Jim",
    "members": [
@@ -2119,12 +2140,12 @@
    "score": 0.345,
    "entries": 10,
    "last_entry": "2026-11-30 02:40:11",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 36,
+   "rank": 37,
    "team_id": "17466448",
    "team": "Mohameds727",
    "members": [
@@ -2133,12 +2154,12 @@
    "score": 0.345,
    "entries": 12,
    "last_entry": "2026-11-30 00:37:04",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 37,
+   "rank": 38,
    "team_id": "17450634",
    "team": "SergeyDemchenko",
    "members": [
@@ -2147,12 +2168,12 @@
    "score": 0.345,
    "entries": 21,
    "last_entry": "2026-11-29 13:51:53",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 38,
+   "rank": 39,
    "team_id": "17471867",
    "team": "y.y.y.1024",
    "members": [
@@ -2161,12 +2182,12 @@
    "score": 0.345,
    "entries": 4,
    "last_entry": "2026-11-29 10:56:21",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 39,
+   "rank": 40,
    "team_id": "17476601",
    "team": "Lumusen0305",
    "members": [
@@ -2175,12 +2196,12 @@
    "score": 0.345,
    "entries": 4,
    "last_entry": "2026-11-29 23:59:11",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 40,
+   "rank": 41,
    "team_id": "17456177",
    "team": "Kitgoo",
    "members": [
@@ -2189,12 +2210,12 @@
    "score": 0.345,
    "entries": 1,
    "last_entry": "2026-11-29 13:37:49",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 41,
+   "rank": 42,
    "team_id": "17456469",
    "team": "jjdsukk",
    "members": [
@@ -2203,12 +2224,12 @@
    "score": 0.344,
    "entries": 11,
    "last_entry": "2026-11-29 13:02:30",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 42,
+   "rank": 43,
    "team_id": "17467065",
    "team": "Bahadir Selim Bakla ",
    "members": [
@@ -2217,12 +2238,12 @@
    "score": 0.344,
    "entries": 11,
    "last_entry": "2026-11-29 22:28:56",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 43,
+   "rank": 44,
    "team_id": "17437665",
    "team": "Manuel Muñoz Plá",
    "members": [
@@ -2231,12 +2252,12 @@
    "score": 0.344,
    "entries": 19,
    "last_entry": "2026-11-30 02:36:25",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 44,
+   "rank": 45,
    "team_id": "17432314",
    "team": "Jet",
    "members": [
@@ -2245,12 +2266,12 @@
    "score": 0.344,
    "entries": 2,
    "last_entry": "2026-11-29 06:28:23",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 45,
+   "rank": 46,
    "team_id": "17435059",
    "team": "Hiroyasu Okuno",
    "members": [
@@ -2259,12 +2280,12 @@
    "score": 0.344,
    "entries": 9,
    "last_entry": "2026-11-29 14:32:09",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 46,
+   "rank": 47,
    "team_id": "17440897",
    "team": "susuky",
    "members": [
@@ -2273,12 +2294,12 @@
    "score": 0.343,
    "entries": 17,
    "last_entry": "2026-11-29 07:14:02",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 47,
+   "rank": 48,
    "team_id": "17439466",
    "team": "Jordi Corbilla",
    "members": [
@@ -2287,12 +2308,12 @@
    "score": 0.343,
    "entries": 5,
    "last_entry": "2026-11-29 15:09:51",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 48,
+   "rank": 49,
    "team_id": "17430354",
    "team": "john",
    "members": [
@@ -2301,12 +2322,12 @@
    "score": 0.343,
    "entries": 9,
    "last_entry": "2026-11-29 21:22:24",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 49,
+   "rank": 50,
    "team_id": "17433193",
    "team": "R Arjun Thilak",
    "members": [
@@ -2315,12 +2336,12 @@
    "score": 0.343,
    "entries": 29,
    "last_entry": "2026-11-29 18:00:30",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 50,
+   "rank": 51,
    "team_id": "17463192",
    "team": "Arihant Jain",
    "members": [
@@ -2329,12 +2350,12 @@
    "score": 0.342,
    "entries": 16,
    "last_entry": "2026-11-30 00:07:46",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 51,
+   "rank": 52,
    "team_id": "17467631",
    "team": "Rodrigo Stachlewski Palma",
    "members": [
@@ -2343,12 +2364,12 @@
    "score": 0.342,
    "entries": 4,
    "last_entry": "2026-11-29 12:16:31",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 52,
+   "rank": 53,
    "team_id": "17441593",
    "team": "Aiden Wang",
    "members": [
@@ -2357,12 +2378,12 @@
    "score": 0.342,
    "entries": 28,
    "last_entry": "2026-11-30 02:42:02",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 53,
+   "rank": 54,
    "team_id": "17445925",
    "team": "Van-Phuc Huynh",
    "members": [
@@ -2371,12 +2392,12 @@
    "score": 0.342,
    "entries": 18,
    "last_entry": "2026-11-30 00:02:51",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 54,
+   "rank": 55,
    "team_id": "17460749",
    "team": "ickma2311",
    "members": [
@@ -2385,12 +2406,12 @@
    "score": 0.342,
    "entries": 8,
    "last_entry": "2026-11-30 01:21:13",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 55,
+   "rank": 56,
    "team_id": "17449736",
    "team": "Samet Coşkun",
    "members": [
@@ -2399,12 +2420,12 @@
    "score": 0.341,
    "entries": 13,
    "last_entry": "2026-11-29 15:34:16",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 56,
+   "rank": 57,
    "team_id": "17464496",
    "team": "奶龙",
    "members": [
@@ -2413,12 +2434,12 @@
    "score": 0.341,
    "entries": 12,
    "last_entry": "2026-11-29 16:07:06",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 57,
+   "rank": 58,
    "team_id": "17465785",
    "team": "Pratham Jain",
    "members": [
@@ -2427,12 +2448,12 @@
    "score": 0.34,
    "entries": 13,
    "last_entry": "2026-11-29 15:29:59",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 58,
+   "rank": 59,
    "team_id": "17477570",
    "team": "neoistheone",
    "members": [
@@ -2441,12 +2462,12 @@
    "score": 0.34,
    "entries": 1,
    "last_entry": "2026-11-29 15:13:45",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 59,
+   "rank": 60,
    "team_id": "17433609",
    "team": "Minghao Xia",
    "members": [
@@ -2455,12 +2476,12 @@
    "score": 0.34,
    "entries": 7,
    "last_entry": "2026-11-29 11:27:32",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 60,
+   "rank": 61,
    "team_id": "17443320",
    "team": "Seok, Jeongeum",
    "members": [
@@ -2469,12 +2490,12 @@
    "score": 0.34,
    "entries": 10,
    "last_entry": "2026-11-30 01:25:47",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 61,
+   "rank": 62,
    "team_id": "17439601",
    "team": "Shinwonryuuuu",
    "members": [
@@ -2483,12 +2504,12 @@
    "score": 0.34,
    "entries": 8,
    "last_entry": "2026-11-29 15:04:20",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 62,
+   "rank": 63,
    "team_id": "17444097",
    "team": "Marlubie",
    "members": [
@@ -2497,12 +2518,12 @@
    "score": 0.34,
    "entries": 10,
    "last_entry": "2026-11-29 12:09:38",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 63,
+   "rank": 64,
    "team_id": "17443886",
    "team": "Shubhi Dixit",
    "members": [
@@ -2511,12 +2532,12 @@
    "score": 0.34,
    "entries": 3,
    "last_entry": "2026-11-26 13:58:02",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 64,
+   "rank": 65,
    "team_id": "17434623",
    "team": "THIRUPATHI KANNAN K",
    "members": [
@@ -2525,12 +2546,12 @@
    "score": 0.34,
    "entries": 10,
    "last_entry": "2026-11-28 08:47:40",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 65,
+   "rank": 66,
    "team_id": "17443002",
    "team": "kyuringo0312",
    "members": [
@@ -2539,12 +2560,12 @@
    "score": 0.34,
    "entries": 9,
    "last_entry": "2026-11-29 13:25:47",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 66,
+   "rank": 67,
    "team_id": "17455751",
    "team": "Xiangdong Li",
    "members": [
@@ -2553,12 +2574,12 @@
    "score": 0.34,
    "entries": 12,
    "last_entry": "2026-11-30 00:03:30",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 67,
+   "rank": 68,
    "team_id": "17448296",
    "team": "Naji",
    "members": [
@@ -2568,12 +2589,12 @@
    "score": 0.34,
    "entries": 8,
    "last_entry": "2026-11-27 23:52:10",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 68,
+   "rank": 69,
    "team_id": "17465323",
    "team": "Niranjan Nakkala",
    "members": [
@@ -2582,12 +2603,12 @@
    "score": 0.34,
    "entries": 1,
    "last_entry": "2026-11-27 11:13:19",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 69,
+   "rank": 70,
    "team_id": "17441707",
    "team": "kay.liechtenstein",
    "members": [
@@ -2596,12 +2617,12 @@
    "score": 0.339,
    "entries": 10,
    "last_entry": "2026-11-26 17:30:26",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 70,
+   "rank": 71,
    "team_id": "17467042",
    "team": "Kylie Wen",
    "members": [
@@ -2610,12 +2631,12 @@
    "score": 0.339,
    "entries": 4,
    "last_entry": "2026-11-29 12:14:30",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 71,
+   "rank": 72,
    "team_id": "17438099",
    "team": "handsomeyangz",
    "members": [
@@ -2624,12 +2645,12 @@
    "score": 0.339,
    "entries": 18,
    "last_entry": "2026-11-27 06:19:25",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 72,
+   "rank": 73,
    "team_id": "17430811",
    "team": "Salah Ibrahiemu",
    "members": [
@@ -2638,12 +2659,12 @@
    "score": 0.339,
    "entries": 12,
    "last_entry": "2026-11-29 14:57:55",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 73,
+   "rank": 74,
    "team_id": "17439332",
    "team": "babybuffalo",
    "members": [
@@ -2652,12 +2673,12 @@
    "score": 0.339,
    "entries": 7,
    "last_entry": "2026-11-28 09:06:08",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 74,
+   "rank": 75,
    "team_id": "17431873",
    "team": "Lonnie",
    "members": [
@@ -2666,12 +2687,12 @@
    "score": 0.339,
    "entries": 25,
    "last_entry": "2026-11-29 14:39:10",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 75,
+   "rank": 76,
    "team_id": "17455540",
    "team": "IGpig1226",
    "members": [
@@ -2681,12 +2702,12 @@
    "score": 0.338,
    "entries": 5,
    "last_entry": "2026-11-28 15:12:46",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 76,
+   "rank": 77,
    "team_id": "17467670",
    "team": "⸻AgentZZ ⸻",
    "members": [
@@ -2695,21 +2716,7 @@
    "score": 0.338,
    "entries": 4,
    "last_entry": "2026-11-29 22:29:05",
-   "moved": 0,
-   "new_since_prev": false,
-   "band": "silver"
-  },
-  {
-   "rank": 77,
-   "team_id": "17431668",
-   "team": "Jack Cole",
-   "members": [
-    "jcole75"
-   ],
-   "score": 0.338,
-   "entries": 28,
-   "last_entry": "2026-11-29 20:51:47",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
@@ -2785,6 +2792,20 @@
   },
   {
    "rank": 83,
+   "team_id": "17434146",
+   "team": "Youssef Nader",
+   "members": [
+    "gamingconceited"
+   ],
+   "score": 0.338,
+   "entries": 20,
+   "last_entry": "2026-11-30 03:22:43",
+   "moved": 179,
+   "new_since_prev": false,
+   "band": "silver"
+  },
+  {
+   "rank": 84,
    "team_id": "17430273",
    "team": "parthenos",
    "members": [
@@ -2793,12 +2814,12 @@
    "score": 0.338,
    "entries": 13,
    "last_entry": "2026-11-27 23:55:22",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 84,
+   "rank": 85,
    "team_id": "17456528",
    "team": "Umair Zia",
    "members": [
@@ -2807,12 +2828,12 @@
    "score": 0.338,
    "entries": 13,
    "last_entry": "2026-11-29 11:09:40",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 85,
+   "rank": 86,
    "team_id": "17443121",
    "team": "吃白饭的大肥鱼",
    "members": [
@@ -2825,12 +2846,12 @@
    "score": 0.338,
    "entries": 7,
    "last_entry": "2026-11-28 09:43:52",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 86,
+   "rank": 87,
    "team_id": "17432000",
    "team": "Md. Hamid Hosen",
    "members": [
@@ -2839,12 +2860,12 @@
    "score": 0.338,
    "entries": 4,
    "last_entry": "2026-11-29 08:37:26",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 87,
+   "rank": 88,
    "team_id": "17452110",
    "team": "Santiago Maniches",
    "members": [
@@ -2853,12 +2874,12 @@
    "score": 0.338,
    "entries": 16,
    "last_entry": "2026-11-29 20:39:34",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 88,
+   "rank": 89,
    "team_id": "17430594",
    "team": "SWARNA SEKHAR DHAR",
    "members": [
@@ -2867,12 +2888,12 @@
    "score": 0.338,
    "entries": 7,
    "last_entry": "2026-11-27 19:13:42",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 89,
+   "rank": 90,
    "team_id": "17443954",
    "team": "bill123987",
    "members": [
@@ -2881,12 +2902,12 @@
    "score": 0.337,
    "entries": 11,
    "last_entry": "2026-11-29 09:01:09",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 90,
+   "rank": 91,
    "team_id": "17440534",
    "team": "mraz1006",
    "members": [
@@ -2895,12 +2916,26 @@
    "score": 0.337,
    "entries": 16,
    "last_entry": "2026-11-29 21:02:11",
-   "moved": 0,
+   "moved": -1,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 91,
+   "rank": 92,
+   "team_id": "17456663",
+   "team": "aimeigaoshou",
+   "members": [
+    "sasdasdasdad"
+   ],
+   "score": 0.337,
+   "entries": 16,
+   "last_entry": "2026-11-30 03:29:12",
+   "moved": 86,
+   "new_since_prev": false,
+   "band": "silver"
+  },
+  {
+   "rank": 93,
    "team_id": "17475010",
    "team": "Boopathi Raja",
    "members": [
@@ -2909,12 +2944,12 @@
    "score": 0.337,
    "entries": 1,
    "last_entry": "2026-11-29 12:00:35",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 92,
+   "rank": 94,
    "team_id": "17434233",
    "team": "Meet Mendapara",
    "members": [
@@ -2923,12 +2958,12 @@
    "score": 0.337,
    "entries": 5,
    "last_entry": "2026-11-28 08:03:51",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 93,
+   "rank": 95,
    "team_id": "17438339",
    "team": "Hella",
    "members": [
@@ -2938,12 +2973,12 @@
    "score": 0.337,
    "entries": 16,
    "last_entry": "2026-11-30 02:37:10",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 94,
+   "rank": 96,
    "team_id": "17439892",
    "team": "Alen Sheriyazdanov",
    "members": [
@@ -2952,12 +2987,12 @@
    "score": 0.337,
    "entries": 4,
    "last_entry": "2026-11-27 07:13:25",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 95,
+   "rank": 97,
    "team_id": "17458053",
    "team": "aarav maheshwari1",
    "members": [
@@ -2966,12 +3001,12 @@
    "score": 0.337,
    "entries": 8,
    "last_entry": "2026-11-29 17:11:48",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 96,
+   "rank": 98,
    "team_id": "17450384",
    "team": "Roland Luethy",
    "members": [
@@ -2980,12 +3015,12 @@
    "score": 0.337,
    "entries": 14,
    "last_entry": "2026-11-29 22:56:50",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 97,
+   "rank": 99,
    "team_id": "17432357",
    "team": "AbhilashVJ",
    "members": [
@@ -2994,12 +3029,12 @@
    "score": 0.337,
    "entries": 4,
    "last_entry": "2026-11-26 07:01:35",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 98,
+   "rank": 100,
    "team_id": "17471887",
    "team": "Masum Huq",
    "members": [
@@ -3008,12 +3043,12 @@
    "score": 0.337,
    "entries": 4,
    "last_entry": "2026-11-29 15:06:45",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 99,
+   "rank": 101,
    "team_id": "17431308",
    "team": "Sargis Khachatryan",
    "members": [
@@ -3022,12 +3057,12 @@
    "score": 0.337,
    "entries": 12,
    "last_entry": "2026-11-29 22:18:11",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 100,
+   "rank": 102,
    "team_id": "17475864",
    "team": "yenanfei",
    "members": [
@@ -3036,12 +3071,12 @@
    "score": 0.337,
    "entries": 3,
    "last_entry": "2026-11-29 19:50:53",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 101,
+   "rank": 103,
    "team_id": "17436506",
    "team": "Akmal Azzam o'g'li",
    "members": [
@@ -3050,12 +3085,12 @@
    "score": 0.337,
    "entries": 5,
    "last_entry": "2026-11-26 10:47:43",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 102,
+   "rank": 104,
    "team_id": "17431121",
    "team": "tammamalasha",
    "members": [
@@ -3064,12 +3099,12 @@
    "score": 0.336,
    "entries": 18,
    "last_entry": "2026-11-29 21:45:01",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 103,
+   "rank": 105,
    "team_id": "17448502",
    "team": "OzanM.",
    "members": [
@@ -3078,12 +3113,12 @@
    "score": 0.336,
    "entries": 9,
    "last_entry": "2026-11-29 08:48:52",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 104,
+   "rank": 106,
    "team_id": "17474000",
    "team": "Tahsin Arafat",
    "members": [
@@ -3092,12 +3127,12 @@
    "score": 0.336,
    "entries": 2,
    "last_entry": "2026-11-28 22:57:03",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 105,
+   "rank": 107,
    "team_id": "17439259",
    "team": "Aditya Murugesh",
    "members": [
@@ -3106,12 +3141,12 @@
    "score": 0.336,
    "entries": 18,
    "last_entry": "2026-11-30 01:13:42",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 106,
+   "rank": 108,
    "team_id": "17466939",
    "team": "Cleo Tan",
    "members": [
@@ -3120,12 +3155,12 @@
    "score": 0.336,
    "entries": 3,
    "last_entry": "2026-11-29 16:51:18",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 107,
+   "rank": 109,
    "team_id": "17446310",
    "team": "aboii",
    "members": [
@@ -3134,12 +3169,12 @@
    "score": 0.336,
    "entries": 6,
    "last_entry": "2026-11-29 13:28:38",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 108,
+   "rank": 110,
    "team_id": "17449856",
    "team": "Berat Egemen Gök",
    "members": [
@@ -3148,12 +3183,12 @@
    "score": 0.336,
    "entries": 4,
    "last_entry": "2026-11-29 17:04:20",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 109,
+   "rank": 111,
    "team_id": "17455246",
    "team": "Sahil Yadav",
    "members": [
@@ -3162,12 +3197,12 @@
    "score": 0.336,
    "entries": 3,
    "last_entry": "2026-11-29 14:01:37",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 110,
+   "rank": 112,
    "team_id": "17431754",
    "team": "PARK HYUNSIK",
    "members": [
@@ -3176,12 +3211,12 @@
    "score": 0.336,
    "entries": 32,
    "last_entry": "2026-11-30 00:12:22",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 111,
+   "rank": 113,
    "team_id": "17431182",
    "team": "re",
    "members": [
@@ -3190,12 +3225,12 @@
    "score": 0.336,
    "entries": 5,
    "last_entry": "2026-11-29 23:40:02",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 112,
+   "rank": 114,
    "team_id": "17475676",
    "team": "Justin Thomas",
    "members": [
@@ -3204,12 +3239,12 @@
    "score": 0.336,
    "entries": 1,
    "last_entry": "2026-11-29 11:19:53",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 113,
+   "rank": 115,
    "team_id": "17448923",
    "team": "Rajan Nagarajan",
    "members": [
@@ -3218,12 +3253,12 @@
    "score": 0.336,
    "entries": 4,
    "last_entry": "2026-11-28 20:59:31",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 114,
+   "rank": 116,
    "team_id": "17441731",
    "team": "Sofrony",
    "members": [
@@ -3232,12 +3267,12 @@
    "score": 0.335,
    "entries": 4,
    "last_entry": "2026-11-29 14:27:13",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 115,
+   "rank": 117,
    "team_id": "17431424",
    "team": "Kunal Aarse",
    "members": [
@@ -3246,12 +3281,12 @@
    "score": 0.335,
    "entries": 12,
    "last_entry": "2026-11-28 05:29:27",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 116,
+   "rank": 118,
    "team_id": "17439842",
    "team": "hotaq",
    "members": [
@@ -3260,12 +3295,12 @@
    "score": 0.335,
    "entries": 10,
    "last_entry": "2026-11-28 10:54:10",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 117,
+   "rank": 119,
    "team_id": "17438825",
    "team": "SUJAL DWIVEDI",
    "members": [
@@ -3274,12 +3309,12 @@
    "score": 0.335,
    "entries": 10,
    "last_entry": "2026-11-29 13:18:45",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 118,
+   "rank": 120,
    "team_id": "17458570",
    "team": "GUOHAOYANG",
    "members": [
@@ -3288,12 +3323,12 @@
    "score": 0.335,
    "entries": 9,
    "last_entry": "2026-11-30 02:42:00",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 119,
+   "rank": 121,
    "team_id": "17442587",
    "team": "Weiqi Zhang q-Lab",
    "members": [
@@ -3302,12 +3337,12 @@
    "score": 0.335,
    "entries": 13,
    "last_entry": "2026-11-29 06:14:37",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 120,
+   "rank": 122,
    "team_id": "17442766",
    "team": "Ronit Agarwal",
    "members": [
@@ -3316,12 +3351,12 @@
    "score": 0.335,
    "entries": 8,
    "last_entry": "2026-11-29 19:46:45",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 121,
+   "rank": 123,
    "team_id": "17464522",
    "team": "H.Bin",
    "members": [
@@ -3330,12 +3365,12 @@
    "score": 0.335,
    "entries": 2,
    "last_entry": "2026-11-30 01:25:09",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 122,
+   "rank": 124,
    "team_id": "17430906",
    "team": "(ノ◡ <)",
    "members": [
@@ -3344,12 +3379,12 @@
    "score": 0.334,
    "entries": 7,
    "last_entry": "2026-11-27 19:46:22",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 123,
+   "rank": 125,
    "team_id": "17468177",
    "team": "Mohit",
    "members": [
@@ -3358,12 +3393,12 @@
    "score": 0.334,
    "entries": 3,
    "last_entry": "2026-11-29 07:13:48",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 124,
+   "rank": 126,
    "team_id": "17449404",
    "team": "yphacker",
    "members": [
@@ -3372,12 +3407,12 @@
    "score": 0.334,
    "entries": 5,
    "last_entry": "2026-11-29 06:41:56",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 125,
+   "rank": 127,
    "team_id": "17453109",
    "team": "MustafaA",
    "members": [
@@ -3386,12 +3421,12 @@
    "score": 0.334,
    "entries": 1,
    "last_entry": "2026-11-26 13:35:17",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 126,
+   "rank": 128,
    "team_id": "17455668",
    "team": "binhle2410",
    "members": [
@@ -3400,12 +3435,12 @@
    "score": 0.334,
    "entries": 19,
    "last_entry": "2026-11-30 00:41:20",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 127,
+   "rank": 129,
    "team_id": "17472204",
    "team": "永雏塔菲",
    "members": [
@@ -3414,12 +3449,12 @@
    "score": 0.334,
    "entries": 8,
    "last_entry": "2026-11-30 01:45:06",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 128,
+   "rank": 130,
    "team_id": "17461744",
    "team": "jasy",
    "members": [
@@ -3428,12 +3463,12 @@
    "score": 0.334,
    "entries": 7,
    "last_entry": "2026-11-29 03:23:45",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 129,
+   "rank": 131,
    "team_id": "17445249",
    "team": "feng chen202",
    "members": [
@@ -3442,12 +3477,12 @@
    "score": 0.334,
    "entries": 5,
    "last_entry": "2026-11-27 02:26:09",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 130,
+   "rank": 132,
    "team_id": "17467224",
    "team": "Harijs Ceriņš",
    "members": [
@@ -3456,12 +3491,12 @@
    "score": 0.334,
    "entries": 10,
    "last_entry": "2026-11-30 00:26:35",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 131,
+   "rank": 133,
    "team_id": "17433538",
    "team": "Giridharan R",
    "members": [
@@ -3470,12 +3505,12 @@
    "score": 0.334,
    "entries": 13,
    "last_entry": "2026-11-28 04:47:48",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 132,
+   "rank": 134,
    "team_id": "17440352",
    "team": "Bohdan Somriakov",
    "members": [
@@ -3484,12 +3519,12 @@
    "score": 0.334,
    "entries": 5,
    "last_entry": "2026-11-27 07:32:22",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 133,
+   "rank": 135,
    "team_id": "17434298",
    "team": "sanyul",
    "members": [
@@ -3498,12 +3533,12 @@
    "score": 0.334,
    "entries": 8,
    "last_entry": "2026-11-28 01:33:45",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 134,
+   "rank": 136,
    "team_id": "17446721",
    "team": "Prince AJ CUYOS",
    "members": [
@@ -3512,12 +3547,12 @@
    "score": 0.334,
    "entries": 4,
    "last_entry": "2026-11-26 12:04:08",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 135,
+   "rank": 137,
    "team_id": "17434181",
    "team": "Bao Tran",
    "members": [
@@ -3526,12 +3561,12 @@
    "score": 0.334,
    "entries": 5,
    "last_entry": "2026-11-29 12:30:25",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 136,
+   "rank": 138,
    "team_id": "17461968",
    "team": "Sung Heo",
    "members": [
@@ -3540,12 +3575,12 @@
    "score": 0.334,
    "entries": 4,
    "last_entry": "2026-11-28 12:32:42",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 137,
+   "rank": 139,
    "team_id": "17458870",
    "team": "jiangnanxn",
    "members": [
@@ -3554,12 +3589,12 @@
    "score": 0.334,
    "entries": 13,
    "last_entry": "2026-11-29 13:27:08",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 138,
+   "rank": 140,
    "team_id": "17433636",
    "team": "Saiprakash Nayak",
    "members": [
@@ -3568,12 +3603,12 @@
    "score": 0.334,
    "entries": 19,
    "last_entry": "2026-11-29 13:31:18",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 139,
+   "rank": 141,
    "team_id": "17439768",
    "team": "Staratnyte",
    "members": [
@@ -3582,26 +3617,26 @@
    "score": 0.334,
    "entries": 8,
    "last_entry": "2026-11-29 07:27:29",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 140,
+   "rank": 142,
    "team_id": "17444924",
    "team": "Yin Ma",
    "members": [
     "yinma0902"
    ],
    "score": 0.334,
-   "entries": 19,
-   "last_entry": "2026-11-30 01:48:12",
-   "moved": 0,
+   "entries": 20,
+   "last_entry": "2026-11-30 03:04:13",
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 141,
+   "rank": 143,
    "team_id": "17474820",
    "team": "Mazka Buana Hidayat",
    "members": [
@@ -3610,12 +3645,12 @@
    "score": 0.334,
    "entries": 6,
    "last_entry": "2026-11-30 00:43:10",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 142,
+   "rank": 144,
    "team_id": "17445978",
    "team": "Adaluvu",
    "members": [
@@ -3624,12 +3659,12 @@
    "score": 0.333,
    "entries": 7,
    "last_entry": "2026-11-29 16:50:43",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 143,
+   "rank": 145,
    "team_id": "17431348",
    "team": "today",
    "members": [
@@ -3638,12 +3673,12 @@
    "score": 0.333,
    "entries": 1,
    "last_entry": "2026-11-26 22:04:00",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 144,
+   "rank": 146,
    "team_id": "17437708",
    "team": "Junior_ak",
    "members": [
@@ -3652,12 +3687,12 @@
    "score": 0.333,
    "entries": 17,
    "last_entry": "2026-11-29 14:34:10",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 145,
+   "rank": 147,
    "team_id": "17430159",
    "team": "Vladislav Kartashov",
    "members": [
@@ -3666,12 +3701,12 @@
    "score": 0.333,
    "entries": 2,
    "last_entry": "2026-11-28 22:05:42",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 146,
+   "rank": 148,
    "team_id": "17430217",
    "team": "SeshuRaju 🧘‍♂️",
    "members": [
@@ -3680,12 +3715,12 @@
    "score": 0.333,
    "entries": 24,
    "last_entry": "2026-11-29 20:14:11",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "silver"
   },
   {
-   "rank": 147,
+   "rank": 149,
    "team_id": "17464361",
    "team": "lucky syt",
    "members": [
@@ -3694,12 +3729,12 @@
    "score": 0.333,
    "entries": 9,
    "last_entry": "2026-11-29 15:24:12",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
-   "band": "silver"
+   "band": "bronze"
   },
   {
-   "rank": 148,
+   "rank": 150,
    "team_id": "17441448",
    "team": "Ralf",
    "members": [
@@ -3708,26 +3743,26 @@
    "score": 0.333,
    "entries": 11,
    "last_entry": "2026-11-27 13:43:48",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 149,
+   "rank": 151,
    "team_id": "17431628",
    "team": "Nicholas Hui",
    "members": [
     "nicholashuihk"
    ],
    "score": 0.333,
-   "entries": 17,
-   "last_entry": "2026-11-29 21:53:20",
-   "moved": 0,
+   "entries": 18,
+   "last_entry": "2026-11-30 03:04:51",
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 150,
+   "rank": 152,
    "team_id": "17449812",
    "team": "YangYanXue",
    "members": [
@@ -3736,12 +3771,12 @@
    "score": 0.333,
    "entries": 11,
    "last_entry": "2026-11-29 22:39:30",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 151,
+   "rank": 153,
    "team_id": "17476116",
    "team": "Chaos",
    "members": [
@@ -3750,12 +3785,26 @@
    "score": 0.332,
    "entries": 4,
    "last_entry": "2026-11-30 01:40:26",
-   "moved": 0,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 152,
+   "rank": 154,
+   "team_id": "17480469",
+   "team": "QQQXXX123",
+   "members": [
+    "qqqxxx123"
+   ],
+   "score": 0.332,
+   "entries": 1,
+   "last_entry": "2026-11-30 02:56:41",
+   "moved": null,
+   "new_since_prev": true,
+   "band": "bronze"
+  },
+  {
+   "rank": 155,
    "team_id": "17468385",
    "team": "kwon yong deuk",
    "members": [
@@ -3764,12 +3813,12 @@
    "score": 0.332,
    "entries": 2,
    "last_entry": "2026-11-27 23:07:49",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 153,
+   "rank": 156,
    "team_id": "17438629",
    "team": "cm391",
    "members": [
@@ -3778,12 +3827,12 @@
    "score": 0.332,
    "entries": 1,
    "last_entry": "2026-11-25 12:38:25",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 154,
+   "rank": 157,
    "team_id": "17433390",
    "team": "Yuxiao Wang",
    "members": [
@@ -3792,12 +3841,12 @@
    "score": 0.332,
    "entries": 3,
    "last_entry": "2026-11-25 11:19:53",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 155,
+   "rank": 158,
    "team_id": "17462792",
    "team": "mahmoued nemer",
    "members": [
@@ -3806,12 +3855,12 @@
    "score": 0.332,
    "entries": 5,
    "last_entry": "2026-11-29 00:25:36",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 156,
+   "rank": 159,
    "team_id": "17471611",
    "team": "MJVinay",
    "members": [
@@ -3820,12 +3869,12 @@
    "score": 0.332,
    "entries": 7,
    "last_entry": "2026-11-29 19:52:30",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 157,
+   "rank": 160,
    "team_id": "17469261",
    "team": "mrkunkun",
    "members": [
@@ -3834,12 +3883,12 @@
    "score": 0.332,
    "entries": 3,
    "last_entry": "2026-11-29 05:17:26",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 158,
+   "rank": 161,
    "team_id": "17445583",
    "team": "KAMITOcxy",
    "members": [
@@ -3848,12 +3897,12 @@
    "score": 0.332,
    "entries": 6,
    "last_entry": "2026-11-29 13:10:27",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 159,
+   "rank": 162,
    "team_id": "17440877",
    "team": "Elie",
    "members": [
@@ -3862,12 +3911,12 @@
    "score": 0.332,
    "entries": 11,
    "last_entry": "2026-11-29 18:18:33",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 160,
+   "rank": 163,
    "team_id": "17461110",
    "team": "mubbum52",
    "members": [
@@ -3876,12 +3925,12 @@
    "score": 0.332,
    "entries": 13,
    "last_entry": "2026-11-29 23:22:12",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 161,
+   "rank": 164,
    "team_id": "17447300",
    "team": "taopy2",
    "members": [
@@ -3890,12 +3939,12 @@
    "score": 0.332,
    "entries": 11,
    "last_entry": "2026-11-30 00:13:00",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 162,
+   "rank": 165,
    "team_id": "17433735",
    "team": "Mathurin Ache",
    "members": [
@@ -3904,12 +3953,12 @@
    "score": 0.332,
    "entries": 1,
    "last_entry": "2026-11-28 22:05:16",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 163,
+   "rank": 166,
    "team_id": "17446624",
    "team": "Jules",
    "members": [
@@ -3918,12 +3967,12 @@
    "score": 0.332,
    "entries": 5,
    "last_entry": "2026-11-28 09:15:16",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 164,
+   "rank": 167,
    "team_id": "17447728",
    "team": "xiao-xiao",
    "members": [
@@ -3932,12 +3981,12 @@
    "score": 0.332,
    "entries": 4,
    "last_entry": "2026-11-27 19:00:51",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 165,
+   "rank": 168,
    "team_id": "17437614",
    "team": "Etxfdc",
    "members": [
@@ -3946,12 +3995,12 @@
    "score": 0.332,
    "entries": 6,
    "last_entry": "2026-11-27 12:52:00",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 166,
+   "rank": 169,
    "team_id": "17479780",
    "team": "acd",
    "members": [
@@ -3960,12 +4009,12 @@
    "score": 0.332,
    "entries": 1,
    "last_entry": "2026-11-29 22:56:41",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 167,
+   "rank": 170,
    "team_id": "17450206",
    "team": "Diaa aldeen Naser",
    "members": [
@@ -3974,12 +4023,12 @@
    "score": 0.331,
    "entries": 1,
    "last_entry": "2026-11-29 07:17:48",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 168,
+   "rank": 171,
    "team_id": "17459290",
    "team": "Cleo",
    "members": [
@@ -3988,12 +4037,12 @@
    "score": 0.331,
    "entries": 3,
    "last_entry": "2026-11-27 00:16:34",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 169,
+   "rank": 172,
    "team_id": "17452799",
    "team": "Saeed Sabzeh",
    "members": [
@@ -4002,12 +4051,26 @@
    "score": 0.331,
    "entries": 20,
    "last_entry": "2026-11-29 12:21:11",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 170,
+   "rank": 173,
+   "team_id": "17457106",
+   "team": "TsingyuL",
+   "members": [
+    "tsingyul"
+   ],
+   "score": 0.331,
+   "entries": 4,
+   "last_entry": "2026-11-30 02:58:59",
+   "moved": 62,
+   "new_since_prev": false,
+   "band": "bronze"
+  },
+  {
+   "rank": 174,
    "team_id": "17477101",
    "team": "daoviet",
    "members": [
@@ -4016,12 +4079,12 @@
    "score": 0.331,
    "entries": 4,
    "last_entry": "2026-11-30 01:08:49",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 171,
+   "rank": 175,
    "team_id": "17474635",
    "team": "Abu Kayyisah Basyid",
    "members": [
@@ -4030,12 +4093,12 @@
    "score": 0.331,
    "entries": 1,
    "last_entry": "2026-11-29 04:15:12",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 172,
+   "rank": 176,
    "team_id": "17474587",
    "team": "cyberia",
    "members": [
@@ -4044,12 +4107,12 @@
    "score": 0.331,
    "entries": 1,
    "last_entry": "2026-11-29 08:33:47",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 173,
+   "rank": 177,
    "team_id": "17454974",
    "team": "門脇陽七詩",
    "members": [
@@ -4058,12 +4121,12 @@
    "score": 0.331,
    "entries": 3,
    "last_entry": "2026-11-27 23:46:14",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 174,
+   "rank": 178,
    "team_id": "17438726",
    "team": "okkoj bjj",
    "members": [
@@ -4072,12 +4135,12 @@
    "score": 0.331,
    "entries": 4,
    "last_entry": "2026-11-27 10:47:17",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 175,
+   "rank": 179,
    "team_id": "17432807",
    "team": "Tanaka Ai24",
    "members": [
@@ -4086,12 +4149,12 @@
    "score": 0.331,
    "entries": 27,
    "last_entry": "2026-11-30 02:00:03",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 176,
+   "rank": 180,
    "team_id": "17441469",
    "team": "Blind Playthrough",
    "members": [
@@ -4100,12 +4163,12 @@
    "score": 0.331,
    "entries": 4,
    "last_entry": "2026-11-29 01:37:01",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 177,
+   "rank": 181,
    "team_id": "17470921",
    "team": "Yukai Liu",
    "members": [
@@ -4114,26 +4177,12 @@
    "score": 0.331,
    "entries": 3,
    "last_entry": "2026-11-28 16:16:33",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 178,
-   "team_id": "17456663",
-   "team": "aimeigaoshou",
-   "members": [
-    "sasdasdasdad"
-   ],
-   "score": 0.33,
-   "entries": 14,
-   "last_entry": "2026-11-29 19:34:06",
-   "moved": 0,
-   "new_since_prev": false,
-   "band": "bronze"
-  },
-  {
-   "rank": 179,
+   "rank": 182,
    "team_id": "17454145",
    "team": "ashark.0027",
    "members": [
@@ -4142,12 +4191,12 @@
    "score": 0.33,
    "entries": 6,
    "last_entry": "2026-11-29 15:57:10",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 180,
+   "rank": 183,
    "team_id": "17466769",
    "team": "QINGLAN LIU",
    "members": [
@@ -4156,12 +4205,12 @@
    "score": 0.33,
    "entries": 3,
    "last_entry": "2026-11-29 08:16:04",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 181,
+   "rank": 184,
    "team_id": "17472378",
    "team": "Borm22244",
    "members": [
@@ -4170,12 +4219,12 @@
    "score": 0.33,
    "entries": 5,
    "last_entry": "2026-11-30 01:42:25",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 182,
+   "rank": 185,
    "team_id": "17465563",
    "team": "Shotaro Takakura",
    "members": [
@@ -4184,12 +4233,12 @@
    "score": 0.33,
    "entries": 7,
    "last_entry": "2026-11-29 00:00:40",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 183,
+   "rank": 186,
    "team_id": "17447967",
    "team": "三天",
    "members": [
@@ -4198,12 +4247,12 @@
    "score": 0.33,
    "entries": 1,
    "last_entry": "2026-11-25 13:14:11",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 184,
+   "rank": 187,
    "team_id": "17438894",
    "team": "Gaurav Vyas",
    "members": [
@@ -4212,12 +4261,12 @@
    "score": 0.33,
    "entries": 18,
    "last_entry": "2026-11-29 15:53:04",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 185,
+   "rank": 188,
    "team_id": "17455904",
    "team": "Hào Nguyễn Quang",
    "members": [
@@ -4226,26 +4275,26 @@
    "score": 0.33,
    "entries": 8,
    "last_entry": "2026-11-29 15:33:07",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 186,
+   "rank": 189,
    "team_id": "17431775",
    "team": "Rishabh Bafna",
    "members": [
     "rishabhbafnaiiitd"
    ],
    "score": 0.33,
-   "entries": 6,
-   "last_entry": "2026-11-29 19:28:03",
-   "moved": 0,
+   "entries": 7,
+   "last_entry": "2026-11-30 03:05:49",
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 187,
+   "rank": 190,
    "team_id": "17433807",
    "team": "hackwall aimbot to win",
    "members": [
@@ -4254,12 +4303,12 @@
    "score": 0.33,
    "entries": 22,
    "last_entry": "2026-11-30 00:55:49",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 188,
+   "rank": 191,
    "team_id": "17463016",
    "team": "amanshaw101",
    "members": [
@@ -4268,12 +4317,12 @@
    "score": 0.33,
    "entries": 5,
    "last_entry": "2026-11-29 05:30:29",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 189,
+   "rank": 192,
    "team_id": "17468059",
    "team": "Shakthi Magenderan",
    "members": [
@@ -4282,12 +4331,26 @@
    "score": 0.33,
    "entries": 7,
    "last_entry": "2026-11-29 17:49:36",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 190,
+   "rank": 193,
+   "team_id": "17476166",
+   "team": "Litvin",
+   "members": [
+    "wodo888"
+   ],
+   "score": 0.329,
+   "entries": 2,
+   "last_entry": "2026-11-30 02:54:36",
+   "moved": 148,
+   "new_since_prev": false,
+   "band": "bronze"
+  },
+  {
+   "rank": 194,
    "team_id": "17435784",
    "team": "Generalistic RoyelBengalTiger",
    "members": [
@@ -4296,12 +4359,12 @@
    "score": 0.329,
    "entries": 1,
    "last_entry": "2026-11-26 15:26:32",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 191,
+   "rank": 195,
    "team_id": "17433207",
    "team": "Galaxy A55",
    "members": [
@@ -4310,12 +4373,12 @@
    "score": 0.329,
    "entries": 10,
    "last_entry": "2026-11-25 14:18:58",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 192,
+   "rank": 196,
    "team_id": "17475982",
    "team": "Valerii Tsaranov",
    "members": [
@@ -4324,12 +4387,12 @@
    "score": 0.329,
    "entries": 2,
    "last_entry": "2026-11-29 11:30:17",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 193,
+   "rank": 197,
    "team_id": "17431845",
    "team": "Howon Kang",
    "members": [
@@ -4338,12 +4401,12 @@
    "score": 0.329,
    "entries": 9,
    "last_entry": "2026-11-29 02:19:03",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 194,
+   "rank": 198,
    "team_id": "17448222",
    "team": "Nguyễn Trần Thanh Bình",
    "members": [
@@ -4352,12 +4415,12 @@
    "score": 0.329,
    "entries": 1,
    "last_entry": "2026-11-25 13:34:17",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 195,
+   "rank": 199,
    "team_id": "17455651",
    "team": "DocJlm",
    "members": [
@@ -4366,12 +4429,12 @@
    "score": 0.329,
    "entries": 3,
    "last_entry": "2026-11-27 08:26:01",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 196,
+   "rank": 200,
    "team_id": "17430337",
    "team": "Faycal Zouine",
    "members": [
@@ -4380,12 +4443,12 @@
    "score": 0.329,
    "entries": 5,
    "last_entry": "2026-11-28 17:24:49",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 197,
+   "rank": 201,
    "team_id": "17439158",
    "team": "Eric",
    "members": [
@@ -4394,12 +4457,12 @@
    "score": 0.329,
    "entries": 12,
    "last_entry": "2026-11-29 08:10:54",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 198,
+   "rank": 202,
    "team_id": "17447578",
    "team": "add_oils",
    "members": [
@@ -4408,12 +4471,12 @@
    "score": 0.329,
    "entries": 1,
    "last_entry": "2026-11-25 12:25:04",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 199,
+   "rank": 203,
    "team_id": "17443085",
    "team": "vvki123",
    "members": [
@@ -4422,12 +4485,12 @@
    "score": 0.329,
    "entries": 6,
    "last_entry": "2026-11-28 11:14:59",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 200,
+   "rank": 204,
    "team_id": "17459514",
    "team": "Adele Yang",
    "members": [
@@ -4436,12 +4499,12 @@
    "score": 0.329,
    "entries": 3,
    "last_entry": "2026-11-28 19:20:25",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 201,
+   "rank": 205,
    "team_id": "17447460",
    "team": "wakaka",
    "members": [
@@ -4450,12 +4513,12 @@
    "score": 0.329,
    "entries": 14,
    "last_entry": "2026-11-28 22:23:10",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 202,
+   "rank": 206,
    "team_id": "17458373",
    "team": "Emre Çoban",
    "members": [
@@ -4464,12 +4527,12 @@
    "score": 0.329,
    "entries": 6,
    "last_entry": "2026-11-29 11:35:19",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 203,
+   "rank": 207,
    "team_id": "17459062",
    "team": "Ikeda0516",
    "members": [
@@ -4478,12 +4541,12 @@
    "score": 0.328,
    "entries": 1,
    "last_entry": "2026-11-26 16:16:31",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 204,
+   "rank": 208,
    "team_id": "17450204",
    "team": "Salem Ali",
    "members": [
@@ -4492,12 +4555,12 @@
    "score": 0.328,
    "entries": 7,
    "last_entry": "2026-11-29 21:31:12",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 205,
+   "rank": 209,
    "team_id": "17431730",
    "team": "Malyshev Danil",
    "members": [
@@ -4506,12 +4569,12 @@
    "score": 0.328,
    "entries": 10,
    "last_entry": "2026-11-26 02:07:02",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 206,
+   "rank": 210,
    "team_id": "17464949",
    "team": "NP",
    "members": [
@@ -4520,12 +4583,12 @@
    "score": 0.328,
    "entries": 3,
    "last_entry": "2026-11-28 15:24:25",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 207,
+   "rank": 211,
    "team_id": "17478628",
    "team": "Pavel Pavlov",
    "members": [
@@ -4534,12 +4597,12 @@
    "score": 0.328,
    "entries": 1,
    "last_entry": "2026-11-29 17:28:40",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 208,
+   "rank": 212,
    "team_id": "17475370",
    "team": "teacup553",
    "members": [
@@ -4548,12 +4611,12 @@
    "score": 0.328,
    "entries": 3,
    "last_entry": "2026-11-29 16:04:22",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 209,
+   "rank": 213,
    "team_id": "17434534",
    "team": "Nikhil",
    "members": [
@@ -4562,12 +4625,12 @@
    "score": 0.328,
    "entries": 5,
    "last_entry": "2026-11-28 13:02:11",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 210,
+   "rank": 214,
    "team_id": "17451666",
    "team": "气砖双雄",
    "members": [
@@ -4577,12 +4640,12 @@
    "score": 0.328,
    "entries": 7,
    "last_entry": "2026-11-29 07:31:00",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 211,
+   "rank": 215,
    "team_id": "17438091",
    "team": "Ravindra",
    "members": [
@@ -4591,12 +4654,12 @@
    "score": 0.328,
    "entries": 2,
    "last_entry": "2026-11-26 10:43:00",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 212,
+   "rank": 216,
    "team_id": "17430290",
    "team": "Tong Hui Kang",
    "members": [
@@ -4605,12 +4668,12 @@
    "score": 0.328,
    "entries": 16,
    "last_entry": "2026-11-28 09:51:58",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 213,
+   "rank": 217,
    "team_id": "17454689",
    "team": "sofiya maslennikova",
    "members": [
@@ -4619,12 +4682,12 @@
    "score": 0.328,
    "entries": 5,
    "last_entry": "2026-11-26 17:31:13",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 214,
+   "rank": 218,
    "team_id": "17443902",
    "team": "Ankiy",
    "members": [
@@ -4633,26 +4696,26 @@
    "score": 0.328,
    "entries": 4,
    "last_entry": "2026-11-28 05:37:12",
-   "moved": 0,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 215,
+   "rank": 219,
    "team_id": "17468403",
    "team": "almost almost cmon",
    "members": [
     "arizalfirdaus123"
    ],
    "score": 0.328,
-   "entries": 6,
+   "entries": 7,
    "last_entry": "2026-11-30 02:48:44",
-   "moved": 29,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 216,
+   "rank": 220,
    "team_id": "17460785",
    "team": "Daniel Kaligis",
    "members": [
@@ -4661,12 +4724,12 @@
    "score": 0.328,
    "entries": 4,
    "last_entry": "2026-11-29 10:12:46",
-   "moved": -1,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 217,
+   "rank": 221,
    "team_id": "17434004",
    "team": "Arturo Gutiérrez Aguilar",
    "members": [
@@ -4675,12 +4738,12 @@
    "score": 0.327,
    "entries": 1,
    "last_entry": "2026-11-26 21:50:21",
-   "moved": -1,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 218,
+   "rank": 222,
    "team_id": "17479384",
    "team": "Shilbii",
    "members": [
@@ -4689,12 +4752,12 @@
    "score": 0.327,
    "entries": 1,
    "last_entry": "2026-11-29 21:49:19",
-   "moved": -1,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 219,
+   "rank": 223,
    "team_id": "17469250",
    "team": "qminh211",
    "members": [
@@ -4703,12 +4766,12 @@
    "score": 0.327,
    "entries": 4,
    "last_entry": "2026-11-30 01:13:01",
-   "moved": -1,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 220,
+   "rank": 224,
    "team_id": "17466062",
    "team": "Joseph Adamski",
    "members": [
@@ -4717,12 +4780,12 @@
    "score": 0.327,
    "entries": 7,
    "last_entry": "2026-11-28 12:46:11",
-   "moved": -1,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 221,
+   "rank": 225,
    "team_id": "17439665",
    "team": "TheBlackCat",
    "members": [
@@ -4731,12 +4794,12 @@
    "score": 0.327,
    "entries": 11,
    "last_entry": "2026-11-28 19:08:23",
-   "moved": -1,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 222,
+   "rank": 226,
    "team_id": "17442884",
    "team": "huangbin",
    "members": [
@@ -4745,12 +4808,12 @@
    "score": 0.327,
    "entries": 9,
    "last_entry": "2026-11-29 21:40:10",
-   "moved": -1,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 223,
+   "rank": 227,
    "team_id": "17454557",
    "team": "Rohan5054",
    "members": [
@@ -4759,12 +4822,12 @@
    "score": 0.327,
    "entries": 6,
    "last_entry": "2026-11-29 09:30:14",
-   "moved": -1,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 224,
+   "rank": 228,
    "team_id": "17468658",
    "team": "Gaddam ShivaTeja",
    "members": [
@@ -4773,12 +4836,12 @@
    "score": 0.327,
    "entries": 1,
    "last_entry": "2026-11-28 02:03:01",
-   "moved": -1,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 225,
+   "rank": 229,
    "team_id": "17476279",
    "team": "kazuhiro3381",
    "members": [
@@ -4787,12 +4850,12 @@
    "score": 0.327,
    "entries": 2,
    "last_entry": "2026-11-29 16:08:30",
-   "moved": -1,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 226,
+   "rank": 230,
    "team_id": "17468160",
    "team": "Edward Glöckner",
    "members": [
@@ -4801,12 +4864,12 @@
    "score": 0.327,
    "entries": 1,
    "last_entry": "2026-11-27 22:01:53",
-   "moved": -1,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 227,
+   "rank": 231,
    "team_id": "17434667",
    "team": "Norwin Yu",
    "members": [
@@ -4815,12 +4878,12 @@
    "score": 0.327,
    "entries": 30,
    "last_entry": "2026-11-30 00:54:00",
-   "moved": -1,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 228,
+   "rank": 232,
    "team_id": "17442246",
    "team": "samanyu1808",
    "members": [
@@ -4829,12 +4892,12 @@
    "score": 0.326,
    "entries": 2,
    "last_entry": "2026-11-27 16:22:30",
-   "moved": -1,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 229,
+   "rank": 233,
    "team_id": "17446522",
    "team": "Bupz Nguyen",
    "members": [
@@ -4843,12 +4906,12 @@
    "score": 0.326,
    "entries": 8,
    "last_entry": "2026-11-27 13:21:36",
-   "moved": -1,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 230,
+   "rank": 234,
    "team_id": "17431041",
    "team": "CurveCowboy",
    "members": [
@@ -4857,12 +4920,12 @@
    "score": 0.326,
    "entries": 11,
    "last_entry": "2026-11-30 01:57:07",
-   "moved": -1,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 231,
+   "rank": 235,
    "team_id": "17431025",
    "team": "Asterios Panoras",
    "members": [
@@ -4871,12 +4934,12 @@
    "score": 0.326,
    "entries": 10,
    "last_entry": "2026-11-28 19:06:44",
-   "moved": -1,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 232,
+   "rank": 236,
    "team_id": "17443435",
    "team": "Forrest",
    "members": [
@@ -4885,12 +4948,12 @@
    "score": 0.326,
    "entries": 1,
    "last_entry": "2026-11-28 08:21:10",
-   "moved": -1,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 233,
+   "rank": 237,
    "team_id": "17457105",
    "team": "Mudit Chaturvedi",
    "members": [
@@ -4899,12 +4962,12 @@
    "score": 0.326,
    "entries": 2,
    "last_entry": "2026-11-26 13:27:31",
-   "moved": -1,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 234,
+   "rank": 238,
    "team_id": "17435073",
    "team": "Kirderf",
    "members": [
@@ -4913,26 +4976,12 @@
    "score": 0.326,
    "entries": 6,
    "last_entry": "2026-11-29 22:19:34",
-   "moved": -1,
+   "moved": -4,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 235,
-   "team_id": "17457106",
-   "team": "TsingyuL",
-   "members": [
-    "tsingyul"
-   ],
-   "score": 0.326,
-   "entries": 3,
-   "last_entry": "2026-11-27 05:00:46",
-   "moved": -1,
-   "new_since_prev": false,
-   "band": "bronze"
-  },
-  {
-   "rank": 236,
+   "rank": 239,
    "team_id": "17465835",
    "team": "JVVK",
    "members": [
@@ -4941,12 +4990,12 @@
    "score": 0.326,
    "entries": 2,
    "last_entry": "2026-11-27 20:16:31",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 237,
+   "rank": 240,
    "team_id": "17437862",
    "team": "baolong lin1",
    "members": [
@@ -4955,12 +5004,12 @@
    "score": 0.326,
    "entries": 7,
    "last_entry": "2026-11-26 23:33:20",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 238,
+   "rank": 241,
    "team_id": "17451779",
    "team": "None",
    "members": [
@@ -4969,12 +5018,12 @@
    "score": 0.326,
    "entries": 1,
    "last_entry": "2026-11-26 09:30:34",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 239,
+   "rank": 242,
    "team_id": "17430718",
    "team": "Ali",
    "members": [
@@ -4983,12 +5032,12 @@
    "score": 0.325,
    "entries": 18,
    "last_entry": "2026-11-29 17:08:47",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 240,
+   "rank": 243,
    "team_id": "17459648",
    "team": "Moltrax8",
    "members": [
@@ -4997,12 +5046,12 @@
    "score": 0.325,
    "entries": 1,
    "last_entry": "2026-11-27 09:25:45",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 241,
+   "rank": 244,
    "team_id": "17455879",
    "team": "Quit4LifeStreamV2&InternPipeli",
    "members": [
@@ -5011,12 +5060,12 @@
    "score": 0.325,
    "entries": 3,
    "last_entry": "2026-11-28 06:15:47",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 242,
+   "rank": 245,
    "team_id": "17469135",
    "team": "hwlee",
    "members": [
@@ -5025,12 +5074,12 @@
    "score": 0.325,
    "entries": 6,
    "last_entry": "2026-11-29 03:16:03",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 243,
+   "rank": 246,
    "team_id": "17451461",
    "team": "bsenst",
    "members": [
@@ -5039,12 +5088,12 @@
    "score": 0.325,
    "entries": 3,
    "last_entry": "2026-11-26 02:40:52",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 244,
+   "rank": 247,
    "team_id": "17455739",
    "team": "qingjainfeng666",
    "members": [
@@ -5053,12 +5102,12 @@
    "score": 0.325,
    "entries": 2,
    "last_entry": "2026-11-27 08:53:36",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 245,
+   "rank": 248,
    "team_id": "17479554",
    "team": "Esia Ghaisy",
    "members": [
@@ -5067,12 +5116,12 @@
    "score": 0.325,
    "entries": 1,
    "last_entry": "2026-11-30 01:53:34",
-   "moved": null,
-   "new_since_prev": true,
+   "moved": -3,
+   "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 246,
+   "rank": 249,
    "team_id": "17433474",
    "team": "Saheb",
    "members": [
@@ -5081,12 +5130,12 @@
    "score": 0.325,
    "entries": 11,
    "last_entry": "2026-11-28 00:08:57",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 247,
+   "rank": 250,
    "team_id": "17430942",
    "team": "Дворкин Евгений Владимирович",
    "members": [
@@ -5095,12 +5144,12 @@
    "score": 0.325,
    "entries": 8,
    "last_entry": "2026-11-29 21:25:14",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 248,
+   "rank": 251,
    "team_id": "17459489",
    "team": "SW/X7PPJ",
    "members": [
@@ -5109,12 +5158,12 @@
    "score": 0.325,
    "entries": 4,
    "last_entry": "2026-11-28 17:03:21",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 249,
+   "rank": 252,
    "team_id": "17454717",
    "team": "rupsa roy",
    "members": [
@@ -5123,12 +5172,12 @@
    "score": 0.325,
    "entries": 1,
    "last_entry": "2026-11-26 04:51:02",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 250,
+   "rank": 253,
    "team_id": "17453944",
    "team": "Peng Wang",
    "members": [
@@ -5137,12 +5186,12 @@
    "score": 0.325,
    "entries": 6,
    "last_entry": "2026-11-29 00:22:26",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 251,
+   "rank": 254,
    "team_id": "17431039",
    "team": "Pai",
    "members": [
@@ -5151,12 +5200,12 @@
    "score": 0.325,
    "entries": 12,
    "last_entry": "2026-11-28 21:36:59",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 252,
+   "rank": 255,
    "team_id": "17474205",
    "team": "Zbida Amine",
    "members": [
@@ -5165,12 +5214,12 @@
    "score": 0.325,
    "entries": 1,
    "last_entry": "2026-11-28 22:41:02",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 253,
+   "rank": 256,
    "team_id": "17474696",
    "team": "Akira Hirohashi",
    "members": [
@@ -5179,12 +5228,12 @@
    "score": 0.324,
    "entries": 2,
    "last_entry": "2026-11-29 14:03:54",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 254,
+   "rank": 257,
    "team_id": "17440247",
    "team": "ML_Orlov_Dmitry",
    "members": [
@@ -5193,12 +5242,12 @@
    "score": 0.324,
    "entries": 7,
    "last_entry": "2026-11-29 13:01:50",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 255,
+   "rank": 258,
    "team_id": "17439214",
    "team": "Aman Khanna",
    "members": [
@@ -5207,12 +5256,12 @@
    "score": 0.324,
    "entries": 4,
    "last_entry": "2026-11-28 04:22:52",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 256,
+   "rank": 259,
    "team_id": "17469663",
    "team": "Jajs",
    "members": [
@@ -5221,12 +5270,12 @@
    "score": 0.324,
    "entries": 1,
    "last_entry": "2026-11-28 06:35:00",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 257,
+   "rank": 260,
    "team_id": "17469368",
    "team": "linzch3",
    "members": [
@@ -5235,12 +5284,12 @@
    "score": 0.324,
    "entries": 2,
    "last_entry": "2026-11-29 00:45:19",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 258,
+   "rank": 261,
    "team_id": "17447951",
    "team": "Vibhanshu Singh",
    "members": [
@@ -5249,12 +5298,12 @@
    "score": 0.324,
    "entries": 3,
    "last_entry": "2026-11-29 20:31:24",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 259,
+   "rank": 262,
    "team_id": "17458844",
    "team": "shoto124",
    "members": [
@@ -5263,12 +5312,12 @@
    "score": 0.324,
    "entries": 2,
    "last_entry": "2026-11-28 16:38:08",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 260,
+   "rank": 263,
    "team_id": "17448520",
    "team": "karinkaito",
    "members": [
@@ -5277,12 +5326,12 @@
    "score": 0.324,
    "entries": 1,
    "last_entry": "2026-11-29 18:14:30",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 261,
+   "rank": 264,
    "team_id": "17479030",
    "team": "Mandavi Singh",
    "members": [
@@ -5291,26 +5340,12 @@
    "score": 0.324,
    "entries": 1,
    "last_entry": "2026-11-29 20:07:00",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 262,
-   "team_id": "17434146",
-   "team": "Youssef Nader",
-   "members": [
-    "gamingconceited"
-   ],
-   "score": 0.323,
-   "entries": 19,
-   "last_entry": "2026-11-30 02:21:55",
-   "moved": -1,
-   "new_since_prev": false,
-   "band": "bronze"
-  },
-  {
-   "rank": 263,
+   "rank": 265,
    "team_id": "17453265",
    "team": "Shaurya Sahdev2",
    "members": [
@@ -5320,12 +5355,12 @@
    "score": 0.323,
    "entries": 6,
    "last_entry": "2026-11-27 13:06:24",
-   "moved": -1,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 264,
+   "rank": 266,
    "team_id": "17431361",
    "team": "occhan",
    "members": [
@@ -5334,12 +5369,12 @@
    "score": 0.323,
    "entries": 11,
    "last_entry": "2026-11-27 13:34:17",
-   "moved": -1,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 265,
+   "rank": 267,
    "team_id": "17437649",
    "team": "可爱大肥鱼",
    "members": [
@@ -5349,12 +5384,12 @@
    "score": 0.323,
    "entries": 10,
    "last_entry": "2026-11-29 14:56:39",
-   "moved": -1,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 266,
+   "rank": 268,
    "team_id": "17479438",
    "team": "Sumber Isolasi Mandiri",
    "members": [
@@ -5363,12 +5398,12 @@
    "score": 0.323,
    "entries": 1,
    "last_entry": "2026-11-29 20:54:32",
-   "moved": -1,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 267,
+   "rank": 269,
    "team_id": "17469900",
    "team": "LZMLOVEHWL",
    "members": [
@@ -5377,12 +5412,12 @@
    "score": 0.323,
    "entries": 7,
    "last_entry": "2026-11-29 15:44:31",
-   "moved": -1,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 268,
+   "rank": 270,
    "team_id": "17437817",
    "team": "TanTai31124",
    "members": [
@@ -5391,12 +5426,12 @@
    "score": 0.323,
    "entries": 6,
    "last_entry": "2026-11-25 21:49:44",
-   "moved": -1,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 269,
+   "rank": 271,
    "team_id": "17454349",
    "team": "Jeki Wan Taufik",
    "members": [
@@ -5405,12 +5440,12 @@
    "score": 0.323,
    "entries": 1,
    "last_entry": "2026-11-26 03:41:08",
-   "moved": -1,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 270,
+   "rank": 272,
    "team_id": "17475218",
    "team": "xutao26",
    "members": [
@@ -5419,12 +5454,12 @@
    "score": 0.323,
    "entries": 1,
    "last_entry": "2026-11-29 07:06:11",
-   "moved": -1,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 271,
+   "rank": 273,
    "team_id": "17466026",
    "team": "Shamim Kabir Kazim",
    "members": [
@@ -5433,12 +5468,26 @@
    "score": 0.323,
    "entries": 5,
    "last_entry": "2026-11-29 18:53:59",
-   "moved": -1,
+   "moved": -2,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 272,
+   "rank": 274,
+   "team_id": "17456151",
+   "team": "AC",
+   "members": [
+    "acturesun"
+   ],
+   "score": 0.323,
+   "entries": 1,
+   "last_entry": "2026-11-30 02:59:01",
+   "moved": null,
+   "new_since_prev": true,
+   "band": "bronze"
+  },
+  {
+   "rank": 275,
    "team_id": "17458524",
    "team": "Timo Nagel",
    "members": [
@@ -5447,12 +5496,12 @@
    "score": 0.323,
    "entries": 3,
    "last_entry": "2026-11-29 18:59:48",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 273,
+   "rank": 276,
    "team_id": "17475264",
    "team": "Mowriss Mg",
    "members": [
@@ -5461,12 +5510,12 @@
    "score": 0.323,
    "entries": 1,
    "last_entry": "2026-11-29 06:08:41",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 274,
+   "rank": 277,
    "team_id": "17475464",
    "team": "khj1222",
    "members": [
@@ -5475,12 +5524,12 @@
    "score": 0.322,
    "entries": 2,
    "last_entry": "2026-11-29 07:22:52",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 275,
+   "rank": 278,
    "team_id": "17450015",
    "team": "Крутые перцы (болваны)",
    "members": [
@@ -5490,12 +5539,12 @@
    "score": 0.322,
    "entries": 13,
    "last_entry": "2026-11-28 21:08:32",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 276,
+   "rank": 279,
    "team_id": "17456677",
    "team": "Prashant Kikani",
    "members": [
@@ -5504,12 +5553,12 @@
    "score": 0.322,
    "entries": 1,
    "last_entry": "2026-11-26 13:15:14",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 277,
+   "rank": 280,
    "team_id": "17433712",
    "team": "Octavi Grau",
    "members": [
@@ -5518,12 +5567,12 @@
    "score": 0.322,
    "entries": 4,
    "last_entry": "2026-11-26 09:56:27",
-   "moved": -1,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 278,
+   "rank": 281,
    "team_id": "17475783",
    "team": "Jordan Low Jun Yi",
    "members": [
@@ -5532,12 +5581,12 @@
    "score": 0.322,
    "entries": 1,
    "last_entry": "2026-11-30 01:58:03",
-   "moved": null,
-   "new_since_prev": true,
+   "moved": -3,
+   "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 279,
+   "rank": 282,
    "team_id": "17460898",
    "team": "Bart Woz",
    "members": [
@@ -5546,12 +5595,12 @@
    "score": 0.322,
    "entries": 6,
    "last_entry": "2026-11-28 15:57:17",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 280,
+   "rank": 283,
    "team_id": "17463170",
    "team": "Koushik Rudra",
    "members": [
@@ -5560,12 +5609,12 @@
    "score": 0.322,
    "entries": 1,
    "last_entry": "2026-11-27 05:14:58",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 281,
+   "rank": 284,
    "team_id": "17478144",
    "team": "urashima",
    "members": [
@@ -5574,12 +5623,12 @@
    "score": 0.321,
    "entries": 1,
    "last_entry": "2026-11-29 18:05:26",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 282,
+   "rank": 285,
    "team_id": "17441610",
    "team": "Gazz P",
    "members": [
@@ -5588,12 +5637,12 @@
    "score": 0.321,
    "entries": 1,
    "last_entry": "2026-11-26 02:10:33",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 283,
+   "rank": 286,
    "team_id": "17431128",
    "team": "Andreas Bisiadis",
    "members": [
@@ -5602,12 +5651,12 @@
    "score": 0.321,
    "entries": 1,
    "last_entry": "2026-11-25 11:37:40",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 284,
+   "rank": 287,
    "team_id": "17441080",
    "team": "Chew Kok Wah",
    "members": [
@@ -5616,12 +5665,12 @@
    "score": 0.321,
    "entries": 2,
    "last_entry": "2026-11-29 23:46:32",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 285,
+   "rank": 288,
    "team_id": "17469860",
    "team": "Kavin K",
    "members": [
@@ -5630,12 +5679,12 @@
    "score": 0.321,
    "entries": 1,
    "last_entry": "2026-11-29 03:18:07",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 286,
+   "rank": 289,
    "team_id": "17469521",
    "team": "Kamal Das",
    "members": [
@@ -5644,12 +5693,12 @@
    "score": 0.321,
    "entries": 1,
    "last_entry": "2026-11-28 05:59:28",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 287,
+   "rank": 290,
    "team_id": "17476030",
    "team": "Faravells",
    "members": [
@@ -5658,12 +5707,12 @@
    "score": 0.32,
    "entries": 1,
    "last_entry": "2026-11-29 09:45:47",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 288,
+   "rank": 291,
    "team_id": "17431471",
    "team": "Tony Li",
    "members": [
@@ -5672,12 +5721,12 @@
    "score": 0.32,
    "entries": 10,
    "last_entry": "2026-11-28 03:02:18",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 289,
+   "rank": 292,
    "team_id": "17477331",
    "team": "starfallhour",
    "members": [
@@ -5686,12 +5735,12 @@
    "score": 0.32,
    "entries": 2,
    "last_entry": "2026-11-30 00:50:35",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 290,
+   "rank": 293,
    "team_id": "17438829",
    "team": "Anuj Saini",
    "members": [
@@ -5700,12 +5749,12 @@
    "score": 0.32,
    "entries": 5,
    "last_entry": "2026-11-26 17:56:34",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 291,
+   "rank": 294,
    "team_id": "17456080",
    "team": "Qingdi Meng",
    "members": [
@@ -5714,12 +5763,12 @@
    "score": 0.32,
    "entries": 4,
    "last_entry": "2026-11-27 03:58:19",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 292,
+   "rank": 295,
    "team_id": "17474354",
    "team": "Albert Wang",
    "members": [
@@ -5728,12 +5777,12 @@
    "score": 0.32,
    "entries": 1,
    "last_entry": "2026-11-28 22:48:59",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": "bronze"
   },
   {
-   "rank": 293,
+   "rank": 296,
    "team_id": "17472581",
    "team": "Seyominaoto",
    "members": [
@@ -5742,12 +5791,12 @@
    "score": 0.319,
    "entries": 7,
    "last_entry": "2026-11-29 20:56:46",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
-   "band": "bronze"
+   "band": null
   },
   {
-   "rank": 294,
+   "rank": 297,
    "team_id": "17433068",
    "team": "huifaliu",
    "members": [
@@ -5756,12 +5805,12 @@
    "score": 0.319,
    "entries": 10,
    "last_entry": "2026-11-28 05:30:01",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 295,
+   "rank": 298,
    "team_id": "17458701",
    "team": "Karthikeya Thatipamula",
    "members": [
@@ -5770,12 +5819,12 @@
    "score": 0.319,
    "entries": 1,
    "last_entry": "2026-11-26 15:24:57",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 296,
+   "rank": 299,
    "team_id": "17474790",
    "team": "haiy_qq",
    "members": [
@@ -5784,12 +5833,12 @@
    "score": 0.319,
    "entries": 1,
    "last_entry": "2026-11-29 02:52:08",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 297,
+   "rank": 300,
    "team_id": "17452878",
    "team": "Abinash Selvarajah",
    "members": [
@@ -5798,12 +5847,12 @@
    "score": 0.319,
    "entries": 1,
    "last_entry": "2026-11-26 21:06:26",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 298,
+   "rank": 301,
    "team_id": "17436427",
    "team": "Maniceet Sahay",
    "members": [
@@ -5812,12 +5861,12 @@
    "score": 0.319,
    "entries": 23,
    "last_entry": "2026-11-30 01:15:11",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 299,
+   "rank": 302,
    "team_id": "17454606",
    "team": "Raj0123",
    "members": [
@@ -5826,12 +5875,12 @@
    "score": 0.318,
    "entries": 1,
    "last_entry": "2026-11-27 22:20:14",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 300,
+   "rank": 303,
    "team_id": "17472438",
    "team": "HY",
    "members": [
@@ -5840,12 +5889,12 @@
    "score": 0.318,
    "entries": 2,
    "last_entry": "2026-11-28 14:57:14",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 301,
+   "rank": 304,
    "team_id": "17448956",
    "team": "WEXHICY",
    "members": [
@@ -5854,12 +5903,12 @@
    "score": 0.318,
    "entries": 1,
    "last_entry": "2026-11-28 18:35:08",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 302,
+   "rank": 305,
    "team_id": "17458852",
    "team": "Shahrul Hafiz",
    "members": [
@@ -5868,12 +5917,26 @@
    "score": 0.318,
    "entries": 10,
    "last_entry": "2026-11-29 04:32:24",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 303,
+   "rank": 306,
+   "team_id": "17480949",
+   "team": "Aarav Ankola",
+   "members": [
+    "aaravankola"
+   ],
+   "score": 0.318,
+   "entries": 1,
+   "last_entry": "2026-11-30 03:20:21",
+   "moved": null,
+   "new_since_prev": true,
+   "band": null
+  },
+  {
+   "rank": 307,
    "team_id": "17443403",
    "team": "trustai",
    "members": [
@@ -5882,12 +5945,12 @@
    "score": 0.318,
    "entries": 1,
    "last_entry": "2026-11-25 16:19:50",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 304,
+   "rank": 308,
    "team_id": "17432400",
    "team": "OsakanaTeishoku",
    "members": [
@@ -5896,26 +5959,26 @@
    "score": 0.318,
    "entries": 2,
    "last_entry": "2026-11-25 10:57:38",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 305,
+   "rank": 309,
    "team_id": "17474487",
    "team": "yonsei_belhyun",
    "members": [
     "devjhbelhyun"
    ],
    "score": 0.318,
-   "entries": 3,
-   "last_entry": "2026-11-29 06:35:28",
-   "moved": -2,
+   "entries": 4,
+   "last_entry": "2026-11-30 03:05:05",
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 306,
+   "rank": 310,
    "team_id": "17433008",
    "team": "tanadai",
    "members": [
@@ -5924,12 +5987,12 @@
    "score": 0.317,
    "entries": 3,
    "last_entry": "2026-11-25 14:05:29",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 307,
+   "rank": 311,
    "team_id": "17451568",
    "team": "Majkel",
    "members": [
@@ -5938,12 +6001,12 @@
    "score": 0.317,
    "entries": 4,
    "last_entry": "2026-11-29 16:43:27",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 308,
+   "rank": 312,
    "team_id": "17475994",
    "team": "AnurichIMP",
    "members": [
@@ -5952,12 +6015,12 @@
    "score": 0.317,
    "entries": 2,
    "last_entry": "2026-11-29 10:35:37",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 309,
+   "rank": 313,
    "team_id": "17432149",
    "team": "ryos",
    "members": [
@@ -5966,12 +6029,12 @@
    "score": 0.317,
    "entries": 16,
    "last_entry": "2026-11-29 10:29:56",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 310,
+   "rank": 314,
    "team_id": "17456208",
    "team": "MY",
    "members": [
@@ -5980,12 +6043,12 @@
    "score": 0.317,
    "entries": 12,
    "last_entry": "2026-11-30 02:08:45",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 311,
+   "rank": 315,
    "team_id": "17431582",
    "team": "BobtheBot369",
    "members": [
@@ -5994,12 +6057,12 @@
    "score": 0.317,
    "entries": 4,
    "last_entry": "2026-11-28 00:14:52",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 312,
+   "rank": 316,
    "team_id": "17442685",
    "team": "Skskj Sskm",
    "members": [
@@ -6008,12 +6071,12 @@
    "score": 0.316,
    "entries": 5,
    "last_entry": "2026-11-26 13:55:13",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 313,
+   "rank": 317,
    "team_id": "17474318",
    "team": "Saquib Hassan",
    "members": [
@@ -6022,12 +6085,12 @@
    "score": 0.316,
    "entries": 1,
    "last_entry": "2026-11-28 23:00:34",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 314,
+   "rank": 318,
    "team_id": "17454615",
    "team": "Duc Nguyen",
    "members": [
@@ -6036,12 +6099,12 @@
    "score": 0.316,
    "entries": 14,
    "last_entry": "2026-11-29 22:11:06",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 315,
+   "rank": 319,
    "team_id": "17453276",
    "team": "kriptmwan",
    "members": [
@@ -6050,12 +6113,12 @@
    "score": 0.316,
    "entries": 4,
    "last_entry": "2026-11-28 00:36:20",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 316,
+   "rank": 320,
    "team_id": "17462829",
    "team": "Cam-Luan Truong",
    "members": [
@@ -6064,12 +6127,12 @@
    "score": 0.316,
    "entries": 1,
    "last_entry": "2026-11-27 04:39:34",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 317,
+   "rank": 321,
    "team_id": "17463975",
    "team": "juzhenxingqiu",
    "members": [
@@ -6078,12 +6141,12 @@
    "score": 0.316,
    "entries": 2,
    "last_entry": "2026-11-28 08:21:31",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 318,
+   "rank": 322,
    "team_id": "17461673",
    "team": "SunChengYuu",
    "members": [
@@ -6092,12 +6155,12 @@
    "score": 0.316,
    "entries": 1,
    "last_entry": "2026-11-27 02:06:03",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 319,
+   "rank": 323,
    "team_id": "17438762",
    "team": "Sourab Ghosh",
    "members": [
@@ -6106,12 +6169,12 @@
    "score": 0.316,
    "entries": 1,
    "last_entry": "2026-11-26 16:21:14",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 320,
+   "rank": 324,
    "team_id": "17433675",
    "team": "Aditya Goyal",
    "members": [
@@ -6120,12 +6183,12 @@
    "score": 0.315,
    "entries": 4,
    "last_entry": "2026-11-28 03:25:56",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 321,
+   "rank": 325,
    "team_id": "17433655",
    "team": "Darshan Makwana",
    "members": [
@@ -6134,12 +6197,12 @@
    "score": 0.315,
    "entries": 6,
    "last_entry": "2026-11-28 17:43:06",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 322,
+   "rank": 326,
    "team_id": "17479063",
    "team": "Walid Karbal",
    "members": [
@@ -6148,12 +6211,12 @@
    "score": 0.315,
    "entries": 2,
    "last_entry": "2026-11-29 20:01:48",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 323,
+   "rank": 327,
    "team_id": "17464863",
    "team": "Prithvi",
    "members": [
@@ -6162,12 +6225,12 @@
    "score": 0.315,
    "entries": 1,
    "last_entry": "2026-11-27 09:59:46",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 324,
+   "rank": 328,
    "team_id": "17459305",
    "team": "tiom4eg",
    "members": [
@@ -6176,12 +6239,12 @@
    "score": 0.315,
    "entries": 1,
    "last_entry": "2026-11-26 17:29:20",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 325,
+   "rank": 329,
    "team_id": "17440301",
    "team": "Kellas0102",
    "members": [
@@ -6190,12 +6253,12 @@
    "score": 0.315,
    "entries": 6,
    "last_entry": "2026-11-26 03:18:12",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 326,
+   "rank": 330,
    "team_id": "17430292",
    "team": "xz",
    "members": [
@@ -6204,12 +6267,12 @@
    "score": 0.314,
    "entries": 1,
    "last_entry": "2026-11-25 03:54:21",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 327,
+   "rank": 331,
    "team_id": "17437897",
    "team": "saadhana",
    "members": [
@@ -6218,12 +6281,12 @@
    "score": 0.314,
    "entries": 2,
    "last_entry": "2026-11-25 09:55:04",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 328,
+   "rank": 332,
    "team_id": "17434244",
    "team": "William",
    "members": [
@@ -6232,12 +6295,12 @@
    "score": 0.314,
    "entries": 1,
    "last_entry": "2026-11-25 12:17:44",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 329,
+   "rank": 333,
    "team_id": "17445061",
    "team": "shadow-boxing",
    "members": [
@@ -6246,12 +6309,12 @@
    "score": 0.314,
    "entries": 1,
    "last_entry": "2026-11-27 03:44:12",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 330,
+   "rank": 334,
    "team_id": "17448341",
    "team": "Anurag Pandey",
    "members": [
@@ -6260,12 +6323,12 @@
    "score": 0.314,
    "entries": 2,
    "last_entry": "2026-11-26 11:53:27",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 331,
+   "rank": 335,
    "team_id": "17458081",
    "team": "deng66",
    "members": [
@@ -6274,12 +6337,12 @@
    "score": 0.313,
    "entries": 1,
    "last_entry": "2026-11-26 14:04:02",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 332,
+   "rank": 336,
    "team_id": "17456110",
    "team": "the99galaxy",
    "members": [
@@ -6288,12 +6351,12 @@
    "score": 0.313,
    "entries": 3,
    "last_entry": "2026-11-27 14:13:00",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 333,
+   "rank": 337,
    "team_id": "17440209",
    "team": "Spynel KOUTON",
    "members": [
@@ -6302,12 +6365,12 @@
    "score": 0.312,
    "entries": 2,
    "last_entry": "2026-11-28 11:20:01",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 334,
+   "rank": 338,
    "team_id": "17442026",
    "team": "keeaitec",
    "members": [
@@ -6316,12 +6379,12 @@
    "score": 0.312,
    "entries": 5,
    "last_entry": "2026-11-25 22:52:19",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 335,
+   "rank": 339,
    "team_id": "17473294",
    "team": "Raviksh Singh Dikola",
    "members": [
@@ -6330,12 +6393,12 @@
    "score": 0.312,
    "entries": 5,
    "last_entry": "2026-11-30 08:06:33",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 336,
+   "rank": 340,
    "team_id": "17451936",
    "team": "oncrix",
    "members": [
@@ -6344,12 +6407,12 @@
    "score": 0.312,
    "entries": 1,
    "last_entry": "2026-11-25 21:18:40",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 337,
+   "rank": 341,
    "team_id": "17446235",
    "team": "haodou092",
    "members": [
@@ -6358,12 +6421,12 @@
    "score": 0.312,
    "entries": 1,
    "last_entry": "2026-11-25 12:45:31",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 338,
+   "rank": 342,
    "team_id": "17440332",
    "team": "折扇戏美人",
    "members": [
@@ -6372,12 +6435,12 @@
    "score": 0.312,
    "entries": 1,
    "last_entry": "2026-11-26 16:38:40",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 339,
+   "rank": 343,
    "team_id": "17432748",
    "team": "SIDHAARTH SHREE",
    "members": [
@@ -6386,12 +6449,12 @@
    "score": 0.312,
    "entries": 24,
    "last_entry": "2026-11-30 02:03:20",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 340,
+   "rank": 344,
    "team_id": "17479122",
    "team": "Kaliden Aiarys",
    "members": [
@@ -6400,26 +6463,12 @@
    "score": 0.311,
    "entries": 1,
    "last_entry": "2026-11-29 19:53:30",
-   "moved": -2,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 341,
-   "team_id": "17476166",
-   "team": "Litvin",
-   "members": [
-    "wodo888"
-   ],
-   "score": 0.311,
-   "entries": 1,
-   "last_entry": "2026-11-29 15:04:32",
-   "moved": -2,
-   "new_since_prev": false,
-   "band": null
-  },
-  {
-   "rank": 342,
+   "rank": 345,
    "team_id": "17433689",
    "team": "muyouqian4",
    "members": [
@@ -6428,12 +6477,12 @@
    "score": 0.31,
    "entries": 20,
    "last_entry": "2026-11-29 13:40:21",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 343,
+   "rank": 346,
    "team_id": "17446247",
    "team": "APS Team",
    "members": [
@@ -6442,12 +6491,12 @@
    "score": 0.308,
    "entries": 1,
    "last_entry": "2026-11-25 12:59:56",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 344,
+   "rank": 347,
    "team_id": "17444786",
    "team": "Ruijie Zhao666",
    "members": [
@@ -6456,12 +6505,12 @@
    "score": 0.307,
    "entries": 8,
    "last_entry": "2026-11-26 07:11:41",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 345,
+   "rank": 348,
    "team_id": "17473587",
    "team": "Victor Wahome",
    "members": [
@@ -6470,12 +6519,12 @@
    "score": 0.306,
    "entries": 1,
    "last_entry": "2026-11-28 21:42:28",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 346,
+   "rank": 349,
    "team_id": "17430346",
    "team": "alekh",
    "members": [
@@ -6484,12 +6533,12 @@
    "score": 0.306,
    "entries": 5,
    "last_entry": "2026-11-28 21:26:40",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 347,
+   "rank": 350,
    "team_id": "17444068",
    "team": "Oleg Sher",
    "members": [
@@ -6498,12 +6547,12 @@
    "score": 0.304,
    "entries": 2,
    "last_entry": "2026-11-25 07:07:21",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 348,
+   "rank": 351,
    "team_id": "17433454",
    "team": "B304",
    "members": [
@@ -6512,12 +6561,12 @@
    "score": 0.304,
    "entries": 6,
    "last_entry": "2026-11-30 01:28:38",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 349,
+   "rank": 352,
    "team_id": "17431663",
    "team": "Anyanwu Promise",
    "members": [
@@ -6526,12 +6575,12 @@
    "score": 0.303,
    "entries": 2,
    "last_entry": "2026-11-25 12:39:00",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 350,
+   "rank": 353,
    "team_id": "17439569",
    "team": "rodolfo fonseca acuña",
    "members": [
@@ -6540,12 +6589,12 @@
    "score": 0.302,
    "entries": 6,
    "last_entry": "2026-11-25 18:03:09",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 351,
+   "rank": 354,
    "team_id": "17433109",
    "team": "waterrbq",
    "members": [
@@ -6554,12 +6603,12 @@
    "score": 0.3,
    "entries": 2,
    "last_entry": "2026-11-25 14:18:43",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 352,
+   "rank": 355,
    "team_id": "17450364",
    "team": "GK",
    "members": [
@@ -6568,12 +6617,12 @@
    "score": 0.298,
    "entries": 14,
    "last_entry": "2026-11-30 00:12:34",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 353,
+   "rank": 356,
    "team_id": "17431214",
    "team": "Arsen Zakaryan",
    "members": [
@@ -6582,12 +6631,12 @@
    "score": 0.296,
    "entries": 6,
    "last_entry": "2026-11-25 09:24:37",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 354,
+   "rank": 357,
    "team_id": "17431327",
    "team": "Vladislav Lavrentev",
    "members": [
@@ -6596,12 +6645,12 @@
    "score": 0.294,
    "entries": 14,
    "last_entry": "2026-11-26 07:13:14",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 355,
+   "rank": 358,
    "team_id": "17439906",
    "team": "James Y",
    "members": [
@@ -6610,12 +6659,12 @@
    "score": 0.294,
    "entries": 4,
    "last_entry": "2026-11-29 21:12:09",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 356,
+   "rank": 359,
    "team_id": "17432653",
    "team": "Abdul Wahab Khan",
    "members": [
@@ -6624,12 +6673,12 @@
    "score": 0.292,
    "entries": 1,
    "last_entry": "2026-11-25 06:49:52",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 357,
+   "rank": 360,
    "team_id": "17432339",
    "team": "DECEM",
    "members": [
@@ -6638,12 +6687,12 @@
    "score": 0.291,
    "entries": 10,
    "last_entry": "2026-11-29 06:54:01",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 358,
+   "rank": 361,
    "team_id": "17431190",
    "team": "Rishad S",
    "members": [
@@ -6652,12 +6701,12 @@
    "score": 0.286,
    "entries": 2,
    "last_entry": "2026-11-25 01:53:55",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 359,
+   "rank": 362,
    "team_id": "17454278",
    "team": "Tuấn Nguyễn Mạnh",
    "members": [
@@ -6666,12 +6715,12 @@
    "score": 0.281,
    "entries": 1,
    "last_entry": "2026-11-26 04:44:57",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 360,
+   "rank": 363,
    "team_id": "17453546",
    "team": "VarnithChordia",
    "members": [
@@ -6680,12 +6729,12 @@
    "score": 0.275,
    "entries": 5,
    "last_entry": "2026-11-29 13:49:04",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 361,
+   "rank": 364,
    "team_id": "17437913",
    "team": "Cổ Nguyệt Phương Nguyên",
    "members": [
@@ -6694,12 +6743,12 @@
    "score": 0.258,
    "entries": 2,
    "last_entry": "2026-11-25 07:19:54",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 362,
+   "rank": 365,
    "team_id": "17432126",
    "team": "matsu997",
    "members": [
@@ -6708,12 +6757,12 @@
    "score": 0.258,
    "entries": 17,
    "last_entry": "2026-11-29 04:22:47",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 363,
+   "rank": 366,
    "team_id": "17435016",
    "team": "prvsiyan",
    "members": [
@@ -6722,12 +6771,12 @@
    "score": 0.254,
    "entries": 8,
    "last_entry": "2026-11-29 12:43:22",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 364,
+   "rank": 367,
    "team_id": "17472731",
    "team": "Benadict Infant A",
    "members": [
@@ -6736,12 +6785,12 @@
    "score": 0.253,
    "entries": 1,
    "last_entry": "2026-11-28 17:14:09",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 365,
+   "rank": 368,
    "team_id": "17464368",
    "team": "mengmj",
    "members": [
@@ -6750,12 +6799,12 @@
    "score": 0.253,
    "entries": 3,
    "last_entry": "2026-11-29 02:28:36",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 366,
+   "rank": 369,
    "team_id": "17434278",
    "team": "Leeroy Jenkins",
    "members": [
@@ -6764,12 +6813,12 @@
    "score": 0.25,
    "entries": 9,
    "last_entry": "2026-11-29 12:29:28",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 367,
+   "rank": 370,
    "team_id": "17431031",
    "team": "hengck23",
    "members": [
@@ -6778,12 +6827,12 @@
    "score": 0.249,
    "entries": 8,
    "last_entry": "2026-11-28 11:33:10",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 368,
+   "rank": 371,
    "team_id": "17431897",
    "team": "Clark Kitchen",
    "members": [
@@ -6792,12 +6841,12 @@
    "score": 0.249,
    "entries": 23,
    "last_entry": "2026-11-28 16:23:05",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 369,
+   "rank": 372,
    "team_id": "17431000",
    "team": "Taylor S. Amarel",
    "members": [
@@ -6806,12 +6855,12 @@
    "score": 0.242,
    "entries": 10,
    "last_entry": "2026-11-27 17:29:53",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 370,
+   "rank": 373,
    "team_id": "17431393",
    "team": "hwe owe",
    "members": [
@@ -6820,12 +6869,12 @@
    "score": 0.238,
    "entries": 7,
    "last_entry": "2026-11-25 08:04:07",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 371,
+   "rank": 374,
    "team_id": "17434914",
    "team": "windrise",
    "members": [
@@ -6834,12 +6883,12 @@
    "score": 0.23,
    "entries": 8,
    "last_entry": "2026-11-28 08:50:53",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 372,
+   "rank": 375,
    "team_id": "17475481",
    "team": "lishaoduo",
    "members": [
@@ -6848,12 +6897,12 @@
    "score": 0.216,
    "entries": 1,
    "last_entry": "2026-11-29 07:09:07",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 373,
+   "rank": 376,
    "team_id": "17465815",
    "team": "zzzc18",
    "members": [
@@ -6862,12 +6911,12 @@
    "score": 0.216,
    "entries": 1,
    "last_entry": "2026-11-28 11:44:08",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 374,
+   "rank": 377,
    "team_id": "17448791",
    "team": "da_pond",
    "members": [
@@ -6876,12 +6925,12 @@
    "score": 0.215,
    "entries": 3,
    "last_entry": "2026-11-25 22:11:32",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 375,
+   "rank": 378,
    "team_id": "17451275",
    "team": "LifeSuck",
    "members": [
@@ -6890,26 +6939,26 @@
    "score": 0.21,
    "entries": 10,
    "last_entry": "2026-11-29 17:44:32",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 376,
+   "rank": 379,
    "team_id": "17463300",
    "team": "Asyhar asyhar",
    "members": [
     "asyharasyhar"
    ],
    "score": 0.209,
-   "entries": 7,
-   "last_entry": "2026-11-29 23:01:57",
-   "moved": -2,
+   "entries": 8,
+   "last_entry": "2026-11-30 02:36:14",
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 377,
+   "rank": 380,
    "team_id": "17432755",
    "team": "M.J.",
    "members": [
@@ -6919,12 +6968,12 @@
    "score": 0.208,
    "entries": 6,
    "last_entry": "2026-11-26 00:02:05",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 378,
+   "rank": 381,
    "team_id": "17446581",
    "team": "mohamed saafan",
    "members": [
@@ -6933,12 +6982,12 @@
    "score": 0.201,
    "entries": 1,
    "last_entry": "2026-11-25 13:05:28",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 379,
+   "rank": 382,
    "team_id": "17432583",
    "team": "Orest Stadnik",
    "members": [
@@ -6947,12 +6996,12 @@
    "score": 0.2,
    "entries": 6,
    "last_entry": "2026-11-27 16:19:31",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 380,
+   "rank": 383,
    "team_id": "17460799",
    "team": "Dariush Afshar",
    "members": [
@@ -6961,12 +7010,12 @@
    "score": 0.198,
    "entries": 6,
    "last_entry": "2026-11-28 00:38:43",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 381,
+   "rank": 384,
    "team_id": "17436460",
    "team": "kaba777",
    "members": [
@@ -6975,12 +7024,12 @@
    "score": 0.193,
    "entries": 5,
    "last_entry": "2026-11-29 23:21:22",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 382,
+   "rank": 385,
    "team_id": "17431129",
    "team": "xiruij",
    "members": [
@@ -6989,12 +7038,12 @@
    "score": 0.188,
    "entries": 11,
    "last_entry": "2026-11-29 13:15:50",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 383,
+   "rank": 386,
    "team_id": "17459407",
    "team": "Grigoriy Zatravkin",
    "members": [
@@ -7003,12 +7052,12 @@
    "score": 0.187,
    "entries": 5,
    "last_entry": "2026-11-29 01:50:11",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 384,
+   "rank": 387,
    "team_id": "17444854",
    "team": "Mohammed Muzakkir",
    "members": [
@@ -7017,12 +7066,12 @@
    "score": 0.186,
    "entries": 3,
    "last_entry": "2026-11-29 17:09:57",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 385,
+   "rank": 388,
    "team_id": "17434064",
    "team": "theredbluepill",
    "members": [
@@ -7031,12 +7080,12 @@
    "score": 0.186,
    "entries": 13,
    "last_entry": "2026-11-27 07:56:35",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 386,
+   "rank": 389,
    "team_id": "17468020",
    "team": "SANARCEATE",
    "members": [
@@ -7045,12 +7094,12 @@
    "score": 0.183,
    "entries": 3,
    "last_entry": "2026-11-28 17:08:05",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 387,
+   "rank": 390,
    "team_id": "17448509",
    "team": "Elad Sarafian",
    "members": [
@@ -7059,12 +7108,12 @@
    "score": 0.182,
    "entries": 11,
    "last_entry": "2026-11-29 11:04:43",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 388,
+   "rank": 391,
    "team_id": "17442072",
    "team": "My Agent é bom",
    "members": [
@@ -7075,12 +7124,12 @@
    "score": 0.179,
    "entries": 7,
    "last_entry": "2026-11-26 16:17:42",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 389,
+   "rank": 392,
    "team_id": "17438785",
    "team": "Prathamesh Chavan",
    "members": [
@@ -7089,12 +7138,12 @@
    "score": 0.169,
    "entries": 14,
    "last_entry": "2026-11-28 14:24:48",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 390,
+   "rank": 393,
    "team_id": "17430600",
    "team": "Giba",
    "members": [
@@ -7103,12 +7152,12 @@
    "score": 0.167,
    "entries": 2,
    "last_entry": "2026-11-24 20:13:06",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 391,
+   "rank": 394,
    "team_id": "17454017",
    "team": "Kartik Dhunna",
    "members": [
@@ -7117,12 +7166,12 @@
    "score": 0.163,
    "entries": 7,
    "last_entry": "2026-11-29 15:59:54",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 392,
+   "rank": 395,
    "team_id": "17447040",
    "team": "Winry",
    "members": [
@@ -7131,12 +7180,12 @@
    "score": 0.161,
    "entries": 9,
    "last_entry": "2026-11-30 01:56:18",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 393,
+   "rank": 396,
    "team_id": "17469044",
    "team": "Balasubramani Hariharan",
    "members": [
@@ -7145,12 +7194,12 @@
    "score": 0.16,
    "entries": 6,
    "last_entry": "2026-11-30 02:02:23",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 394,
+   "rank": 397,
    "team_id": "17444111",
    "team": "Komil Parmar",
    "members": [
@@ -7159,12 +7208,12 @@
    "score": 0.159,
    "entries": 3,
    "last_entry": "2026-11-28 06:07:06",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 395,
+   "rank": 398,
    "team_id": "17463126",
    "team": "son min hyeok",
    "members": [
@@ -7173,12 +7222,12 @@
    "score": 0.158,
    "entries": 10,
    "last_entry": "2026-11-30 00:10:46",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 396,
+   "rank": 399,
    "team_id": "17432521",
    "team": "OBSTACLE DEVELOPER",
    "members": [
@@ -7187,12 +7236,12 @@
    "score": 0.158,
    "entries": 5,
    "last_entry": "2026-11-28 08:24:39",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 397,
+   "rank": 400,
    "team_id": "17434389",
    "team": "Marco Lodi",
    "members": [
@@ -7201,12 +7250,12 @@
    "score": 0.157,
    "entries": 4,
    "last_entry": "2026-11-28 12:16:48",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 398,
+   "rank": 401,
    "team_id": "17438183",
    "team": "ProKope",
    "members": [
@@ -7215,12 +7264,12 @@
    "score": 0.157,
    "entries": 13,
    "last_entry": "2026-11-30 02:07:39",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 399,
+   "rank": 402,
    "team_id": "17434350",
    "team": "Duong Y Nhi",
    "members": [
@@ -7229,12 +7278,12 @@
    "score": 0.157,
    "entries": 8,
    "last_entry": "2026-11-28 20:05:34",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 400,
+   "rank": 403,
    "team_id": "17465285",
    "team": "Lord Han Solo",
    "members": [
@@ -7243,12 +7292,12 @@
    "score": 0.157,
    "entries": 5,
    "last_entry": "2026-11-29 19:38:31",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 401,
+   "rank": 404,
    "team_id": "17445035",
    "team": "Preechanon Chatthai",
    "members": [
@@ -7257,12 +7306,12 @@
    "score": 0.153,
    "entries": 8,
    "last_entry": "2026-11-29 17:47:33",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 402,
+   "rank": 405,
    "team_id": "17458534",
    "team": "Jan Disselhoff",
    "members": [
@@ -7271,12 +7320,12 @@
    "score": 0.152,
    "entries": 3,
    "last_entry": "2026-11-29 23:01:40",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 403,
+   "rank": 406,
    "team_id": "17431711",
    "team": "Hengrui Guo",
    "members": [
@@ -7285,12 +7334,12 @@
    "score": 0.151,
    "entries": 20,
    "last_entry": "2026-11-30 01:52:37",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 404,
+   "rank": 407,
    "team_id": "17443774",
    "team": "Om Jadhav.",
    "members": [
@@ -7299,12 +7348,12 @@
    "score": 0.15,
    "entries": 6,
    "last_entry": "2026-11-30 00:34:31",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 405,
+   "rank": 408,
    "team_id": "17430258",
    "team": "GARC_Expert",
    "members": [
@@ -7313,12 +7362,12 @@
    "score": 0.149,
    "entries": 21,
    "last_entry": "2026-11-29 20:33:34",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 406,
+   "rank": 409,
    "team_id": "17441589",
    "team": "kerai",
    "members": [
@@ -7327,12 +7376,12 @@
    "score": 0.147,
    "entries": 3,
    "last_entry": "2026-11-25 17:08:43",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 407,
+   "rank": 410,
    "team_id": "17439455",
    "team": "Pravin Takpire",
    "members": [
@@ -7341,12 +7390,12 @@
    "score": 0.146,
    "entries": 2,
    "last_entry": "2026-11-25 14:39:52",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 408,
+   "rank": 411,
    "team_id": "17455040",
    "team": "Siro",
    "members": [
@@ -7355,12 +7404,12 @@
    "score": 0.145,
    "entries": 9,
    "last_entry": "2026-11-28 16:17:10",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 409,
+   "rank": 412,
    "team_id": "17432333",
    "team": "Yuki_Kaneko",
    "members": [
@@ -7369,12 +7418,12 @@
    "score": 0.144,
    "entries": 2,
    "last_entry": "2026-11-25 16:06:29",
-   "moved": -2,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 410,
+   "rank": 413,
    "team_id": "17464443",
    "team": "Ace Taffy0812",
    "members": [
@@ -7383,12 +7432,12 @@
    "score": 0.144,
    "entries": 9,
    "last_entry": "2026-11-30 01:51:38",
-   "moved": 73,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 411,
+   "rank": 414,
    "team_id": "17430441",
    "team": "Doraking",
    "members": [
@@ -7402,7 +7451,7 @@
    "band": null
   },
   {
-   "rank": 412,
+   "rank": 415,
    "team_id": "17452894",
    "team": "AnaiGuo",
    "members": [
@@ -7416,7 +7465,7 @@
    "band": null
   },
   {
-   "rank": 413,
+   "rank": 416,
    "team_id": "17455455",
    "team": "Jingjie Huang88",
    "members": [
@@ -7430,7 +7479,7 @@
    "band": null
   },
   {
-   "rank": 414,
+   "rank": 417,
    "team_id": "17442438",
    "team": "HIDEYO CHIBA",
    "members": [
@@ -7444,7 +7493,7 @@
    "band": null
   },
   {
-   "rank": 415,
+   "rank": 418,
    "team_id": "17434377",
    "team": "LAHOUCINE BOUSMENE",
    "members": [
@@ -7458,7 +7507,7 @@
    "band": null
   },
   {
-   "rank": 416,
+   "rank": 419,
    "team_id": "17430224",
    "team": "Josh Pirvu",
    "members": [
@@ -7472,7 +7521,7 @@
    "band": null
   },
   {
-   "rank": 417,
+   "rank": 420,
    "team_id": "17432387",
    "team": "mp",
    "members": [
@@ -7486,7 +7535,7 @@
    "band": null
   },
   {
-   "rank": 418,
+   "rank": 421,
    "team_id": "17477912",
    "team": "Phú Vinh",
    "members": [
@@ -7500,7 +7549,7 @@
    "band": null
   },
   {
-   "rank": 419,
+   "rank": 422,
    "team_id": "17446635",
    "team": "sylow",
    "members": [
@@ -7514,7 +7563,7 @@
    "band": null
   },
   {
-   "rank": 420,
+   "rank": 423,
    "team_id": "17464967",
    "team": "Arrtaa",
    "members": [
@@ -7528,7 +7577,7 @@
    "band": null
   },
   {
-   "rank": 421,
+   "rank": 424,
    "team_id": "17468240",
    "team": "Babag Mabag",
    "members": [
@@ -7543,7 +7592,7 @@
    "band": null
   },
   {
-   "rank": 422,
+   "rank": 425,
    "team_id": "17431285",
    "team": "Seong-Min Park",
    "members": [
@@ -7557,7 +7606,7 @@
    "band": null
   },
   {
-   "rank": 423,
+   "rank": 426,
    "team_id": "17452074",
    "team": "Yusaku Muroya",
    "members": [
@@ -7571,7 +7620,7 @@
    "band": null
   },
   {
-   "rank": 424,
+   "rank": 427,
    "team_id": "17440189",
    "team": "MrEvidentYew",
    "members": [
@@ -7585,7 +7634,7 @@
    "band": null
   },
   {
-   "rank": 425,
+   "rank": 428,
    "team_id": "17452473",
    "team": "zang",
    "members": [
@@ -7599,7 +7648,7 @@
    "band": null
   },
   {
-   "rank": 426,
+   "rank": 429,
    "team_id": "17434967",
    "team": "Loumi TRÉMAS",
    "members": [
@@ -7613,7 +7662,7 @@
    "band": null
   },
   {
-   "rank": 427,
+   "rank": 430,
    "team_id": "17441297",
    "team": "Pablo Diego Pereira",
    "members": [
@@ -7627,7 +7676,7 @@
    "band": null
   },
   {
-   "rank": 428,
+   "rank": 431,
    "team_id": "17434721",
    "team": "dustin liang",
    "members": [
@@ -7641,7 +7690,7 @@
    "band": null
   },
   {
-   "rank": 429,
+   "rank": 432,
    "team_id": "17436048",
    "team": "simmons1025",
    "members": [
@@ -7655,7 +7704,7 @@
    "band": null
   },
   {
-   "rank": 430,
+   "rank": 433,
    "team_id": "17433729",
    "team": "Jitendra_Badgoti",
    "members": [
@@ -7669,7 +7718,7 @@
    "band": null
   },
   {
-   "rank": 431,
+   "rank": 434,
    "team_id": "17442450",
    "team": "Jobless Students",
    "members": [
@@ -7684,7 +7733,7 @@
    "band": null
   },
   {
-   "rank": 432,
+   "rank": 435,
    "team_id": "17440600",
    "team": "Addison Howard",
    "members": [
@@ -7698,7 +7747,7 @@
    "band": null
   },
   {
-   "rank": 433,
+   "rank": 436,
    "team_id": "17439065",
    "team": "sdfaf jkjm",
    "members": [
@@ -7712,7 +7761,7 @@
    "band": null
   },
   {
-   "rank": 434,
+   "rank": 437,
    "team_id": "17449919",
    "team": "skiz Team",
    "members": [
@@ -7726,7 +7775,7 @@
    "band": null
   },
   {
-   "rank": 435,
+   "rank": 438,
    "team_id": "17439606",
    "team": "thang",
    "members": [
@@ -7740,7 +7789,7 @@
    "band": null
   },
   {
-   "rank": 436,
+   "rank": 439,
    "team_id": "17443786",
    "team": "zhangshuosc",
    "members": [
@@ -7754,7 +7803,7 @@
    "band": null
   },
   {
-   "rank": 437,
+   "rank": 440,
    "team_id": "17431788",
    "team": "Christian Kent Bayani",
    "members": [
@@ -7768,7 +7817,7 @@
    "band": null
   },
   {
-   "rank": 438,
+   "rank": 441,
    "team_id": "17460559",
    "team": "LuvDwivedi",
    "members": [
@@ -7782,7 +7831,7 @@
    "band": null
   },
   {
-   "rank": 439,
+   "rank": 442,
    "team_id": "17471725",
    "team": "RAHUL CHAUHAN",
    "members": [
@@ -7796,7 +7845,7 @@
    "band": null
   },
   {
-   "rank": 440,
+   "rank": 443,
    "team_id": "17468068",
    "team": "kmu_lab",
    "members": [
@@ -7810,7 +7859,7 @@
    "band": null
   },
   {
-   "rank": 441,
+   "rank": 444,
    "team_id": "17431086",
    "team": "Fidel Escalona",
    "members": [
@@ -7824,7 +7873,7 @@
    "band": null
   },
   {
-   "rank": 442,
+   "rank": 445,
    "team_id": "17450308",
    "team": "JImmit",
    "members": [
@@ -7838,7 +7887,7 @@
    "band": null
   },
   {
-   "rank": 443,
+   "rank": 446,
    "team_id": "17447848",
    "team": "hyunjunbae",
    "members": [
@@ -7852,7 +7901,7 @@
    "band": null
   },
   {
-   "rank": 444,
+   "rank": 447,
    "team_id": "17443057",
    "team": "Ni123456&",
    "members": [
@@ -7866,7 +7915,7 @@
    "band": null
   },
   {
-   "rank": 445,
+   "rank": 448,
    "team_id": "17430387",
    "team": "Kudo",
    "members": [
@@ -7880,7 +7929,7 @@
    "band": null
   },
   {
-   "rank": 446,
+   "rank": 449,
    "team_id": "17438084",
    "team": "Mindaugas Jankauskas",
    "members": [
@@ -7894,7 +7943,7 @@
    "band": null
   },
   {
-   "rank": 447,
+   "rank": 450,
    "team_id": "17430738",
    "team": "OrDant",
    "members": [
@@ -7908,7 +7957,7 @@
    "band": null
   },
   {
-   "rank": 448,
+   "rank": 451,
    "team_id": "17472912",
    "team": "BalaPranaviGollamari",
    "members": [
@@ -7922,7 +7971,7 @@
    "band": null
   },
   {
-   "rank": 449,
+   "rank": 452,
    "team_id": "17447735",
    "team": "Chao Sun",
    "members": [
@@ -7936,7 +7985,7 @@
    "band": null
   },
   {
-   "rank": 450,
+   "rank": 453,
    "team_id": "17430378",
    "team": "Cakpo Vital",
    "members": [
@@ -7950,7 +7999,7 @@
    "band": null
   },
   {
-   "rank": 451,
+   "rank": 454,
    "team_id": "17457805",
    "team": "Batake",
    "members": [
@@ -7959,12 +8008,12 @@
    "score": 0.119,
    "entries": 2,
    "last_entry": "2026-11-30 01:41:07",
-   "moved": 207,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 452,
+   "rank": 455,
    "team_id": "17440260",
    "team": "secury",
    "members": [
@@ -7973,12 +8022,12 @@
    "score": 0.119,
    "entries": 16,
    "last_entry": "2026-11-27 06:02:16",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 453,
+   "rank": 456,
    "team_id": "17452193",
    "team": "Antoine Masq",
    "members": [
@@ -7987,12 +8036,12 @@
    "score": 0.119,
    "entries": 2,
    "last_entry": "2026-11-25 23:30:27",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 454,
+   "rank": 457,
    "team_id": "17442650",
    "team": "seniorpine",
    "members": [
@@ -8001,12 +8050,12 @@
    "score": 0.118,
    "entries": 7,
    "last_entry": "2026-11-28 09:02:11",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 455,
+   "rank": 458,
    "team_id": "17472651",
    "team": "Tae-hyung kim94",
    "members": [
@@ -8015,12 +8064,12 @@
    "score": 0.118,
    "entries": 2,
    "last_entry": "2026-11-29 00:43:57",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 456,
+   "rank": 459,
    "team_id": "17435897",
    "team": "Darragh",
    "members": [
@@ -8029,12 +8078,12 @@
    "score": 0.118,
    "entries": 1,
    "last_entry": "2026-11-26 10:55:07",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 457,
+   "rank": 460,
    "team_id": "17430957",
    "team": "Siddhesh Sathe",
    "members": [
@@ -8043,12 +8092,12 @@
    "score": 0.118,
    "entries": 6,
    "last_entry": "2026-11-24 18:30:58",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 458,
+   "rank": 461,
    "team_id": "17431570",
    "team": "gurume",
    "members": [
@@ -8057,12 +8106,12 @@
    "score": 0.118,
    "entries": 8,
    "last_entry": "2026-11-29 13:31:52",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 459,
+   "rank": 462,
    "team_id": "17446701",
    "team": "Yanxi Teng",
    "members": [
@@ -8071,12 +8120,12 @@
    "score": 0.117,
    "entries": 3,
    "last_entry": "2026-11-26 10:43:38",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 460,
+   "rank": 463,
    "team_id": "17438934",
    "team": "aruuu",
    "members": [
@@ -8085,12 +8134,12 @@
    "score": 0.117,
    "entries": 2,
    "last_entry": "2026-11-25 13:58:24",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 461,
+   "rank": 464,
    "team_id": "17464935",
    "team": "Aelly",
    "members": [
@@ -8099,26 +8148,26 @@
    "score": 0.117,
    "entries": 10,
    "last_entry": "2026-11-29 13:14:06",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 462,
+   "rank": 465,
    "team_id": "17475046",
    "team": "storm",
    "members": [
     "baopv051"
    ],
    "score": 0.117,
-   "entries": 2,
-   "last_entry": "2026-11-29 11:20:16",
-   "moved": -4,
+   "entries": 3,
+   "last_entry": "2026-11-30 03:37:36",
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 463,
+   "rank": 466,
    "team_id": "17440188",
    "team": "tukikmuse",
    "members": [
@@ -8127,12 +8176,12 @@
    "score": 0.116,
    "entries": 1,
    "last_entry": "2026-11-24 17:16:41",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 464,
+   "rank": 467,
    "team_id": "17440999",
    "team": "Ishan Karnick",
    "members": [
@@ -8141,12 +8190,12 @@
    "score": 0.115,
    "entries": 1,
    "last_entry": "2026-11-24 19:59:16",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 465,
+   "rank": 468,
    "team_id": "17432689",
    "team": "Tristan Pham",
    "members": [
@@ -8155,12 +8204,12 @@
    "score": 0.115,
    "entries": 2,
    "last_entry": "2026-11-25 14:36:21",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 466,
+   "rank": 469,
    "team_id": "17439069",
    "team": "D.Imanishi",
    "members": [
@@ -8169,12 +8218,12 @@
    "score": 0.114,
    "entries": 2,
    "last_entry": "2026-11-29 04:43:31",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 467,
+   "rank": 470,
    "team_id": "17433681",
    "team": "Mizero Lucky Gall",
    "members": [
@@ -8183,12 +8232,12 @@
    "score": 0.114,
    "entries": 3,
    "last_entry": "2026-11-24 14:24:04",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 468,
+   "rank": 471,
    "team_id": "17441234",
    "team": "sunny17347",
    "members": [
@@ -8197,12 +8246,12 @@
    "score": 0.114,
    "entries": 4,
    "last_entry": "2026-11-25 15:09:10",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 469,
+   "rank": 472,
    "team_id": "17441167",
    "team": "Guru Prasaath S",
    "members": [
@@ -8211,12 +8260,12 @@
    "score": 0.113,
    "entries": 2,
    "last_entry": "2026-11-25 18:13:13",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 470,
+   "rank": 473,
    "team_id": "17431085",
    "team": "rishavsaigal",
    "members": [
@@ -8225,12 +8274,12 @@
    "score": 0.113,
    "entries": 1,
    "last_entry": "2026-11-24 00:02:14",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 471,
+   "rank": 474,
    "team_id": "17438409",
    "team": "Albheryani Agus Katik",
    "members": [
@@ -8239,12 +8288,12 @@
    "score": 0.112,
    "entries": 1,
    "last_entry": "2026-11-24 13:57:59",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 472,
+   "rank": 475,
    "team_id": "17450006",
    "team": "Bantupalli Ratna Babu",
    "members": [
@@ -8253,12 +8302,12 @@
    "score": 0.111,
    "entries": 3,
    "last_entry": "2026-11-26 18:13:42",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 473,
+   "rank": 476,
    "team_id": "17468789",
    "team": "Stick Fit",
    "members": [
@@ -8267,12 +8316,12 @@
    "score": 0.111,
    "entries": 4,
    "last_entry": "2026-11-30 01:47:12",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 474,
+   "rank": 477,
    "team_id": "17458000",
    "team": "vbookshelf",
    "members": [
@@ -8281,12 +8330,12 @@
    "score": 0.111,
    "entries": 11,
    "last_entry": "2026-11-29 21:16:53",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 475,
+   "rank": 478,
    "team_id": "17431794",
    "team": "Ushimaru",
    "members": [
@@ -8295,12 +8344,12 @@
    "score": 0.109,
    "entries": 2,
    "last_entry": "2026-11-25 14:42:57",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 476,
+   "rank": 479,
    "team_id": "17430262",
    "team": "Jame Time",
    "members": [
@@ -8309,12 +8358,12 @@
    "score": 0.109,
    "entries": 4,
    "last_entry": "2026-11-24 05:58:00",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 477,
+   "rank": 480,
    "team_id": "17452604",
    "team": "Thadeus Burgess",
    "members": [
@@ -8323,12 +8372,12 @@
    "score": 0.109,
    "entries": 5,
    "last_entry": "2026-11-29 13:43:32",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 478,
+   "rank": 481,
    "team_id": "17430910",
    "team": "Menachem Kornreich",
    "members": [
@@ -8337,12 +8386,12 @@
    "score": 0.108,
    "entries": 11,
    "last_entry": "2026-11-25 15:13:50",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 479,
+   "rank": 482,
    "team_id": "17440115",
    "team": "Zefirrr",
    "members": [
@@ -8351,12 +8400,12 @@
    "score": 0.108,
    "entries": 3,
    "last_entry": "2026-11-26 17:49:49",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 480,
+   "rank": 483,
    "team_id": "17475015",
    "team": "Jayachandiran Udayakumar",
    "members": [
@@ -8365,12 +8414,12 @@
    "score": 0.108,
    "entries": 2,
    "last_entry": "2026-11-29 15:36:51",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 481,
+   "rank": 484,
    "team_id": "17442363",
    "team": "Amedeo Biolatti",
    "members": [
@@ -8379,12 +8428,12 @@
    "score": 0.107,
    "entries": 6,
    "last_entry": "2026-11-29 11:35:41",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 482,
+   "rank": 485,
    "team_id": "17432700",
    "team": "Twil3akine",
    "members": [
@@ -8393,12 +8442,12 @@
    "score": 0.106,
    "entries": 5,
    "last_entry": "2026-11-26 03:15:39",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 483,
+   "rank": 486,
    "team_id": "17458563",
    "team": "Hòa Nguyễn",
    "members": [
@@ -8407,12 +8456,12 @@
    "score": 0.106,
    "entries": 4,
    "last_entry": "2026-11-28 10:17:03",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 484,
+   "rank": 487,
    "team_id": "17473072",
    "team": "Ahmad Maulana Ibrahim",
    "members": [
@@ -8421,12 +8470,12 @@
    "score": 0.105,
    "entries": 3,
    "last_entry": "2026-11-29 15:25:44",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 485,
+   "rank": 488,
    "team_id": "17430367",
    "team": "justsamyyyy",
    "members": [
@@ -8435,12 +8484,12 @@
    "score": 0.105,
    "entries": 3,
    "last_entry": "2026-11-25 00:27:42",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 486,
+   "rank": 489,
    "team_id": "17430259",
    "team": "Ravi Ramakrishnan",
    "members": [
@@ -8449,12 +8498,12 @@
    "score": 0.105,
    "entries": 1,
    "last_entry": "2026-11-24 14:12:36",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 487,
+   "rank": 490,
    "team_id": "17441415",
    "team": "Kulraj Sabharwal",
    "members": [
@@ -8468,7 +8517,7 @@
    "band": null
   },
   {
-   "rank": 488,
+   "rank": 491,
    "team_id": "17431696",
    "team": "Priyanshu Kumar",
    "members": [
@@ -8482,7 +8531,7 @@
    "band": null
   },
   {
-   "rank": 489,
+   "rank": 492,
    "team_id": "17431655",
    "team": "Zero",
    "members": [
@@ -8491,12 +8540,12 @@
    "score": 0.103,
    "entries": 5,
    "last_entry": "2026-11-30 02:09:38",
-   "moved": 0,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 490,
+   "rank": 493,
    "team_id": "17430690",
    "team": "punmyidol",
    "members": [
@@ -8505,12 +8554,12 @@
    "score": 0.102,
    "entries": 1,
    "last_entry": "2026-11-28 17:26:04",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 491,
+   "rank": 494,
    "team_id": "17442903",
    "team": "ZIRENLI-001",
    "members": [
@@ -8519,12 +8568,12 @@
    "score": 0.102,
    "entries": 1,
    "last_entry": "2026-11-25 02:03:37",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 492,
+   "rank": 495,
    "team_id": "17431774",
    "team": "Parabellum",
    "members": [
@@ -8533,12 +8582,12 @@
    "score": 0.102,
    "entries": 6,
    "last_entry": "2026-11-25 02:08:16",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 493,
+   "rank": 496,
    "team_id": "17432193",
    "team": "seven",
    "members": [
@@ -8552,7 +8601,7 @@
    "band": null
   },
   {
-   "rank": 494,
+   "rank": 497,
    "team_id": "17434435",
    "team": "Hi Im Ryo",
    "members": [
@@ -8566,7 +8615,7 @@
    "band": null
   },
   {
-   "rank": 495,
+   "rank": 498,
    "team_id": "17439429",
    "team": "Garnik Davtyan",
    "members": [
@@ -8580,7 +8629,7 @@
    "band": null
   },
   {
-   "rank": 496,
+   "rank": 499,
    "team_id": "17435776",
    "team": "Lennart Haupts",
    "members": [
@@ -8594,7 +8643,7 @@
    "band": null
   },
   {
-   "rank": 497,
+   "rank": 500,
    "team_id": "17432943",
    "team": "nasubiman",
    "members": [
@@ -8608,7 +8657,7 @@
    "band": null
   },
   {
-   "rank": 498,
+   "rank": 501,
    "team_id": "17447342",
    "team": "xuchentao",
    "members": [
@@ -8622,7 +8671,7 @@
    "band": null
   },
   {
-   "rank": 499,
+   "rank": 502,
    "team_id": "17464207",
    "team": "ChihYu",
    "members": [
@@ -8636,7 +8685,7 @@
    "band": null
   },
   {
-   "rank": 500,
+   "rank": 503,
    "team_id": "17468644",
    "team": "daulettoibazar",
    "members": [
@@ -8650,7 +8699,7 @@
    "band": null
   },
   {
-   "rank": 501,
+   "rank": 504,
    "team_id": "17442909",
    "team": "Patricio Martinez",
    "members": [
@@ -8664,7 +8713,7 @@
    "band": null
   },
   {
-   "rank": 502,
+   "rank": 505,
    "team_id": "17432835",
    "team": "Udit Jain",
    "members": [
@@ -8678,7 +8727,7 @@
    "band": null
   },
   {
-   "rank": 503,
+   "rank": 506,
    "team_id": "17434598",
    "team": "Nick Styles",
    "members": [
@@ -8692,7 +8741,7 @@
    "band": null
   },
   {
-   "rank": 504,
+   "rank": 507,
    "team_id": "17478967",
    "team": "Experto",
    "members": [
@@ -8706,7 +8755,7 @@
    "band": null
   },
   {
-   "rank": 505,
+   "rank": 508,
    "team_id": "17457558",
    "team": "Adhil V T",
    "members": [
@@ -8720,7 +8769,7 @@
    "band": null
   },
   {
-   "rank": 506,
+   "rank": 509,
    "team_id": "17431322",
    "team": "honjousetuna",
    "members": [
@@ -8734,7 +8783,7 @@
    "band": null
   },
   {
-   "rank": 507,
+   "rank": 510,
    "team_id": "17432064",
    "team": "Takayuki Michishita",
    "members": [
@@ -8748,7 +8797,7 @@
    "band": null
   },
   {
-   "rank": 508,
+   "rank": 511,
    "team_id": "17430299",
    "team": "Kohei",
    "members": [
@@ -8762,7 +8811,7 @@
    "band": null
   },
   {
-   "rank": 509,
+   "rank": 512,
    "team_id": "17430496",
    "team": "Sukhendu Sain",
    "members": [
@@ -8776,7 +8825,7 @@
    "band": null
   },
   {
-   "rank": 510,
+   "rank": 513,
    "team_id": "17431007",
    "team": "Shoko",
    "members": [
@@ -8790,7 +8839,7 @@
    "band": null
   },
   {
-   "rank": 511,
+   "rank": 514,
    "team_id": "17431951",
    "team": "smbu-zengyu",
    "members": [
@@ -8804,7 +8853,7 @@
    "band": null
   },
   {
-   "rank": 512,
+   "rank": 515,
    "team_id": "17430816",
    "team": "ISAKA Tsuyoshi",
    "members": [
@@ -8818,7 +8867,7 @@
    "band": null
   },
   {
-   "rank": 513,
+   "rank": 516,
    "team_id": "17431416",
    "team": "ONODERA",
    "members": [
@@ -8832,7 +8881,7 @@
    "band": null
   },
   {
-   "rank": 514,
+   "rank": 517,
    "team_id": "17434332",
    "team": "sunny114514",
    "members": [
@@ -8846,7 +8895,7 @@
    "band": null
   },
   {
-   "rank": 515,
+   "rank": 518,
    "team_id": "17442051",
    "team": "Khushal Gaur",
    "members": [
@@ -8860,7 +8909,7 @@
    "band": null
   },
   {
-   "rank": 516,
+   "rank": 519,
    "team_id": "17438612",
    "team": "Chonghao Peng",
    "members": [
@@ -8874,7 +8923,7 @@
    "band": null
   },
   {
-   "rank": 517,
+   "rank": 520,
    "team_id": "17442822",
    "team": "tom sbados",
    "members": [
@@ -8888,7 +8937,7 @@
    "band": null
   },
   {
-   "rank": 518,
+   "rank": 521,
    "team_id": "17447533",
    "team": "BoomHSB",
    "members": [
@@ -8903,7 +8952,7 @@
    "band": null
   },
   {
-   "rank": 519,
+   "rank": 522,
    "team_id": "17443989",
    "team": "Sakana9632",
    "members": [
@@ -8917,7 +8966,7 @@
    "band": null
   },
   {
-   "rank": 520,
+   "rank": 523,
    "team_id": "17438868",
    "team": "EndeavourRyo",
    "members": [
@@ -8931,7 +8980,7 @@
    "band": null
   },
   {
-   "rank": 521,
+   "rank": 524,
    "team_id": "17433995",
    "team": "Canon",
    "members": [
@@ -8945,7 +8994,7 @@
    "band": null
   },
   {
-   "rank": 522,
+   "rank": 525,
    "team_id": "17453386",
    "team": "earthmaker",
    "members": [
@@ -8959,7 +9008,7 @@
    "band": null
   },
   {
-   "rank": 523,
+   "rank": 526,
    "team_id": "17450714",
    "team": "heychoppa",
    "members": [
@@ -8973,7 +9022,7 @@
    "band": null
   },
   {
-   "rank": 524,
+   "rank": 527,
    "team_id": "17458724",
    "team": "Jason-Oh",
    "members": [
@@ -8987,7 +9036,7 @@
    "band": null
   },
   {
-   "rank": 525,
+   "rank": 528,
    "team_id": "17458871",
    "team": "Conner Silverstein",
    "members": [
@@ -9001,7 +9050,7 @@
    "band": null
   },
   {
-   "rank": 526,
+   "rank": 529,
    "team_id": "17461036",
    "team": "何旭",
    "members": [
@@ -9015,7 +9064,7 @@
    "band": null
   },
   {
-   "rank": 527,
+   "rank": 530,
    "team_id": "17453808",
    "team": "Don_Qu1x0te",
    "members": [
@@ -9029,7 +9078,7 @@
    "band": null
   },
   {
-   "rank": 528,
+   "rank": 531,
    "team_id": "17461825",
    "team": "Timothy Avery",
    "members": [
@@ -9043,7 +9092,7 @@
    "band": null
   },
   {
-   "rank": 529,
+   "rank": 532,
    "team_id": "17464024",
    "team": "HUUUULA",
    "members": [
@@ -9057,7 +9106,7 @@
    "band": null
   },
   {
-   "rank": 530,
+   "rank": 533,
    "team_id": "17449636",
    "team": "zhuizzzz",
    "members": [
@@ -9071,7 +9120,7 @@
    "band": null
   },
   {
-   "rank": 531,
+   "rank": 534,
    "team_id": "17456877",
    "team": "Kelvin Nguyen",
    "members": [
@@ -9085,7 +9134,7 @@
    "band": null
   },
   {
-   "rank": 532,
+   "rank": 535,
    "team_id": "17431887",
    "team": "YogaNukko",
    "members": [
@@ -9099,7 +9148,7 @@
    "band": null
   },
   {
-   "rank": 533,
+   "rank": 536,
    "team_id": "17469459",
    "team": "Chaoqi Luo",
    "members": [
@@ -9113,7 +9162,7 @@
    "band": null
   },
   {
-   "rank": 534,
+   "rank": 537,
    "team_id": "17472216",
    "team": "Router",
    "members": [
@@ -9127,7 +9176,7 @@
    "band": null
   },
   {
-   "rank": 535,
+   "rank": 538,
    "team_id": "17458173",
    "team": "Dmitry Dudkin",
    "members": [
@@ -9141,7 +9190,7 @@
    "band": null
   },
   {
-   "rank": 536,
+   "rank": 539,
    "team_id": "17475521",
    "team": "TJ Carino",
    "members": [
@@ -9155,7 +9204,7 @@
    "band": null
   },
   {
-   "rank": 537,
+   "rank": 540,
    "team_id": "17431501",
    "team": "CHU1PC",
    "members": [
@@ -9169,7 +9218,7 @@
    "band": null
   },
   {
-   "rank": 538,
+   "rank": 541,
    "team_id": "17439051",
    "team": "tomo2677",
    "members": [
@@ -9183,7 +9232,7 @@
    "band": null
   },
   {
-   "rank": 539,
+   "rank": 542,
    "team_id": "17430953",
    "team": "Cindyl789",
    "members": [
@@ -9197,7 +9246,7 @@
    "band": null
   },
   {
-   "rank": 540,
+   "rank": 543,
    "team_id": "17431480",
    "team": "johnny",
    "members": [
@@ -9211,7 +9260,7 @@
    "band": null
   },
   {
-   "rank": 541,
+   "rank": 544,
    "team_id": "17434852",
    "team": "Constantin Breloh",
    "members": [
@@ -9225,7 +9274,7 @@
    "band": null
   },
   {
-   "rank": 542,
+   "rank": 545,
    "team_id": "17438121",
    "team": "Tomotomo W",
    "members": [
@@ -9239,7 +9288,7 @@
    "band": null
   },
   {
-   "rank": 543,
+   "rank": 546,
    "team_id": "17473553",
    "team": "Blitz",
    "members": [
@@ -9253,7 +9302,7 @@
    "band": null
   },
   {
-   "rank": 544,
+   "rank": 547,
    "team_id": "17469029",
    "team": "tao",
    "members": [
@@ -9267,7 +9316,7 @@
    "band": null
   },
   {
-   "rank": 545,
+   "rank": 548,
    "team_id": "17448197",
    "team": "José Padilla",
    "members": [
@@ -9281,7 +9330,7 @@
    "band": null
   },
   {
-   "rank": 546,
+   "rank": 549,
    "team_id": "17433379",
    "team": "minhduynguyen1505",
    "members": [
@@ -9295,7 +9344,7 @@
    "band": null
   },
   {
-   "rank": 547,
+   "rank": 550,
    "team_id": "17460742",
    "team": "Metroid",
    "members": [
@@ -9309,7 +9358,7 @@
    "band": null
   },
   {
-   "rank": 548,
+   "rank": 551,
    "team_id": "17430384",
    "team": "Yaromir_Ko",
    "members": [
@@ -9323,7 +9372,7 @@
    "band": null
   },
   {
-   "rank": 549,
+   "rank": 552,
    "team_id": "17433181",
    "team": "handdripcoffee",
    "members": [
@@ -9337,7 +9386,7 @@
    "band": null
   },
   {
-   "rank": 550,
+   "rank": 553,
    "team_id": "17443734",
    "team": "atlanmail",
    "members": [
@@ -9351,7 +9400,7 @@
    "band": null
   },
   {
-   "rank": 551,
+   "rank": 554,
    "team_id": "17460682",
    "team": "Mengfei Li",
    "members": [
@@ -9365,7 +9414,7 @@
    "band": null
   },
   {
-   "rank": 552,
+   "rank": 555,
    "team_id": "17472332",
    "team": "NinhNguyen",
    "members": [
@@ -9379,7 +9428,7 @@
    "band": null
   },
   {
-   "rank": 553,
+   "rank": 556,
    "team_id": "17468838",
    "team": "Göktürk Çolak",
    "members": [
@@ -9388,12 +9437,12 @@
    "score": 0.089,
    "entries": 1,
    "last_entry": "2026-11-30 02:41:17",
-   "moved": null,
-   "new_since_prev": true,
+   "moved": -3,
+   "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 554,
+   "rank": 557,
    "team_id": "17431072",
    "team": "StanleyJacob",
    "members": [
@@ -9402,12 +9451,12 @@
    "score": 0.089,
    "entries": 1,
    "last_entry": "2026-11-24 06:32:55",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 555,
+   "rank": 558,
    "team_id": "17432320",
    "team": "Team Zemo",
    "members": [
@@ -9416,12 +9465,12 @@
    "score": 0.089,
    "entries": 1,
    "last_entry": "2026-11-25 13:29:32",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 556,
+   "rank": 559,
    "team_id": "17448160",
    "team": "VELVRIN",
    "members": [
@@ -9430,12 +9479,12 @@
    "score": 0.088,
    "entries": 11,
    "last_entry": "2026-11-29 21:47:31",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 557,
+   "rank": 560,
    "team_id": "17433654",
    "team": "gga(gag)agg",
    "members": [
@@ -9444,12 +9493,12 @@
    "score": 0.088,
    "entries": 4,
    "last_entry": "2026-11-25 16:57:14",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 558,
+   "rank": 561,
    "team_id": "17468522",
    "team": "Amit J Ghodke",
    "members": [
@@ -9458,12 +9507,12 @@
    "score": 0.087,
    "entries": 1,
    "last_entry": "2026-11-28 02:57:19",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 559,
+   "rank": 562,
    "team_id": "17446207",
    "team": "Mohammad Albaddawi",
    "members": [
@@ -9472,12 +9521,12 @@
    "score": 0.087,
    "entries": 4,
    "last_entry": "2026-11-25 14:57:27",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 560,
+   "rank": 563,
    "team_id": "17479916",
    "team": "Yunfei Lu",
    "members": [
@@ -9486,12 +9535,12 @@
    "score": 0.086,
    "entries": 2,
    "last_entry": "2026-11-30 00:13:55",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 561,
+   "rank": 564,
    "team_id": "17460213",
    "team": "John Hosack",
    "members": [
@@ -9500,12 +9549,12 @@
    "score": 0.085,
    "entries": 1,
    "last_entry": "2026-11-29 00:32:38",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 562,
+   "rank": 565,
    "team_id": "17434529",
    "team": "paul-1994a",
    "members": [
@@ -9514,12 +9563,12 @@
    "score": 0.082,
    "entries": 2,
    "last_entry": "2026-11-26 08:09:55",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 563,
+   "rank": 566,
    "team_id": "17455742",
    "team": "SirRanHao",
    "members": [
@@ -9528,12 +9577,12 @@
    "score": 0.081,
    "entries": 1,
    "last_entry": "2026-11-26 14:40:09",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 564,
+   "rank": 567,
    "team_id": "17465326",
    "team": "Hans Simmons",
    "members": [
@@ -9542,12 +9591,12 @@
    "score": 0.08,
    "entries": 7,
    "last_entry": "2026-11-29 17:18:39",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 565,
+   "rank": 568,
    "team_id": "17464904",
    "team": "Omprakash Patra",
    "members": [
@@ -9556,12 +9605,12 @@
    "score": 0.079,
    "entries": 4,
    "last_entry": "2026-11-28 04:08:21",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 566,
+   "rank": 569,
    "team_id": "17456402",
    "team": "Tudor Marchis",
    "members": [
@@ -9570,12 +9619,12 @@
    "score": 0.078,
    "entries": 1,
    "last_entry": "2026-11-26 10:24:05",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 567,
+   "rank": 570,
    "team_id": "17458860",
    "team": "Mohamed Hassan",
    "members": [
@@ -9584,12 +9633,12 @@
    "score": 0.078,
    "entries": 6,
    "last_entry": "2026-11-29 23:37:02",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 568,
+   "rank": 571,
    "team_id": "17430983",
    "team": "Arya Arun",
    "members": [
@@ -9598,12 +9647,12 @@
    "score": 0.078,
    "entries": 2,
    "last_entry": "2026-11-29 15:03:44",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 569,
+   "rank": 572,
    "team_id": "17456726",
    "team": "aimar106",
    "members": [
@@ -9612,12 +9661,12 @@
    "score": 0.078,
    "entries": 7,
    "last_entry": "2026-11-29 01:05:19",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 570,
+   "rank": 573,
    "team_id": "17463706",
    "team": "BeanSingh",
    "members": [
@@ -9626,12 +9675,12 @@
    "score": 0.077,
    "entries": 2,
    "last_entry": "2026-11-28 19:18:02",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 571,
+   "rank": 574,
    "team_id": "17430986",
    "team": "Hellboy",
    "members": [
@@ -9640,12 +9689,12 @@
    "score": 0.077,
    "entries": 5,
    "last_entry": "2026-11-28 05:39:21",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 572,
+   "rank": 575,
    "team_id": "17432770",
    "team": "hikaggler",
    "members": [
@@ -9654,12 +9703,12 @@
    "score": 0.077,
    "entries": 5,
    "last_entry": "2026-11-26 10:10:19",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 573,
+   "rank": 576,
    "team_id": "17431212",
    "team": "Tom.",
    "members": [
@@ -9668,12 +9717,12 @@
    "score": 0.076,
    "entries": 3,
    "last_entry": "2026-11-26 07:01:21",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 574,
+   "rank": 577,
    "team_id": "17444515",
    "team": "Vaibhav Mahore",
    "members": [
@@ -9682,12 +9731,12 @@
    "score": 0.073,
    "entries": 6,
    "last_entry": "2026-11-29 23:32:59",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 575,
+   "rank": 578,
    "team_id": "17430502",
    "team": "I am Grooth",
    "members": [
@@ -9696,12 +9745,12 @@
    "score": 0.073,
    "entries": 1,
    "last_entry": "2026-11-29 17:44:00",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 576,
+   "rank": 579,
    "team_id": "17430129",
    "team": "insuperabilehart",
    "members": [
@@ -9710,12 +9759,12 @@
    "score": 0.072,
    "entries": 2,
    "last_entry": "2026-11-25 19:34:15",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 577,
+   "rank": 580,
    "team_id": "17472636",
    "team": "Anormalm",
    "members": [
@@ -9724,12 +9773,12 @@
    "score": 0.071,
    "entries": 1,
    "last_entry": "2026-11-29 14:28:35",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 578,
+   "rank": 581,
    "team_id": "17443883",
    "team": "pandacat-ai",
    "members": [
@@ -9738,26 +9787,26 @@
    "score": 0.07,
    "entries": 1,
    "last_entry": "2026-11-25 06:21:14",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 579,
+   "rank": 582,
    "team_id": "17433404",
    "team": "Jacie Crown_1",
    "members": [
     "jaciecrown1"
    ],
    "score": 0.067,
-   "entries": 7,
-   "last_entry": "2026-11-29 08:56:13",
-   "moved": -4,
+   "entries": 8,
+   "last_entry": "2026-11-30 02:31:16",
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 580,
+   "rank": 583,
    "team_id": "17430927",
    "team": "Khalid LEMOUDEN",
    "members": [
@@ -9766,12 +9815,12 @@
    "score": 0.067,
    "entries": 6,
    "last_entry": "2026-11-25 15:09:04",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 581,
+   "rank": 584,
    "team_id": "17440806",
    "team": "Dao Huu Trong",
    "members": [
@@ -9780,12 +9829,12 @@
    "score": 0.067,
    "entries": 5,
    "last_entry": "2026-11-28 12:15:04",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 582,
+   "rank": 585,
    "team_id": "17456379",
    "team": "sansan0001",
    "members": [
@@ -9794,12 +9843,12 @@
    "score": 0.066,
    "entries": 1,
    "last_entry": "2026-11-26 11:08:27",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 583,
+   "rank": 586,
    "team_id": "17445577",
    "team": "poppy457",
    "members": [
@@ -9808,12 +9857,12 @@
    "score": 0.066,
    "entries": 5,
    "last_entry": "2026-11-26 17:17:50",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 584,
+   "rank": 587,
    "team_id": "17470611",
    "team": "DARYL.MOR",
    "members": [
@@ -9822,12 +9871,12 @@
    "score": 0.066,
    "entries": 2,
    "last_entry": "2026-11-28 12:44:52",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 585,
+   "rank": 588,
    "team_id": "17439977",
    "team": "Jefri Maulana",
    "members": [
@@ -9836,12 +9885,12 @@
    "score": 0.065,
    "entries": 1,
    "last_entry": "2026-11-24 16:40:49",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 586,
+   "rank": 589,
    "team_id": "17466664",
    "team": "steven teng",
    "members": [
@@ -9850,12 +9899,12 @@
    "score": 0.065,
    "entries": 1,
    "last_entry": "2026-11-27 18:15:21",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 587,
+   "rank": 590,
    "team_id": "17441210",
    "team": "Yash Verdhan",
    "members": [
@@ -9864,12 +9913,12 @@
    "score": 0.064,
    "entries": 2,
    "last_entry": "2026-11-25 19:20:30",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 588,
+   "rank": 591,
    "team_id": "17430480",
    "team": "Saud Masaud",
    "members": [
@@ -9879,12 +9928,12 @@
    "score": 0.064,
    "entries": 1,
    "last_entry": "2026-11-29 12:56:42",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 589,
+   "rank": 592,
    "team_id": "17463868",
    "team": "sindaehyeok",
    "members": [
@@ -9893,12 +9942,12 @@
    "score": 0.064,
    "entries": 2,
    "last_entry": "2026-11-28 10:33:23",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 590,
+   "rank": 593,
    "team_id": "17437624",
    "team": "Rainbow Pig",
    "members": [
@@ -9907,12 +9956,12 @@
    "score": 0.064,
    "entries": 3,
    "last_entry": "2026-11-26 15:54:33",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 591,
+   "rank": 594,
    "team_id": "17449679",
    "team": "baha",
    "members": [
@@ -9921,12 +9970,12 @@
    "score": 0.063,
    "entries": 2,
    "last_entry": "2026-11-25 22:16:06",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 592,
+   "rank": 595,
    "team_id": "17430596",
    "team": "Adaptive Agent Systems",
    "members": [
@@ -9935,12 +9984,12 @@
    "score": 0.063,
    "entries": 3,
    "last_entry": "2026-11-27 21:47:16",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 593,
+   "rank": 596,
    "team_id": "17448292",
    "team": "GreedShen",
    "members": [
@@ -9949,12 +9998,12 @@
    "score": 0.063,
    "entries": 1,
    "last_entry": "2026-11-26 07:54:36",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 594,
+   "rank": 597,
    "team_id": "17452022",
    "team": "Sami yc",
    "members": [
@@ -9963,12 +10012,12 @@
    "score": 0.063,
    "entries": 1,
    "last_entry": "2026-11-28 18:41:18",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 595,
+   "rank": 598,
    "team_id": "17472752",
    "team": "NareshK47",
    "members": [
@@ -9977,12 +10026,12 @@
    "score": 0.063,
    "entries": 2,
    "last_entry": "2026-11-28 20:40:52",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 596,
+   "rank": 599,
    "team_id": "17442989",
    "team": "orangepolar",
    "members": [
@@ -9991,12 +10040,12 @@
    "score": 0.063,
    "entries": 2,
    "last_entry": "2026-11-25 12:30:03",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 597,
+   "rank": 600,
    "team_id": "17465493",
    "team": "Monolith",
    "members": [
@@ -10005,12 +10054,12 @@
    "score": 0.062,
    "entries": 2,
    "last_entry": "2026-11-30 00:08:19",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 598,
+   "rank": 601,
    "team_id": "17431390",
    "team": "Taro_pan",
    "members": [
@@ -10019,12 +10068,12 @@
    "score": 0.062,
    "entries": 2,
    "last_entry": "2026-11-27 09:28:58",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 599,
+   "rank": 602,
    "team_id": "17431391",
    "team": "3as6Bl",
    "members": [
@@ -10033,12 +10082,12 @@
    "score": 0.062,
    "entries": 1,
    "last_entry": "2026-11-24 04:48:56",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 600,
+   "rank": 603,
    "team_id": "17458376",
    "team": "Derrick Irons",
    "members": [
@@ -10047,12 +10096,12 @@
    "score": 0.062,
    "entries": 2,
    "last_entry": "2026-11-29 02:10:25",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 601,
+   "rank": 604,
    "team_id": "17459918",
    "team": "Vinaya S Rao",
    "members": [
@@ -10061,12 +10110,12 @@
    "score": 0.062,
    "entries": 1,
    "last_entry": "2026-11-27 04:51:15",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 602,
+   "rank": 605,
    "team_id": "17480136",
    "team": "Christian A. Kenyeres",
    "members": [
@@ -10075,12 +10124,12 @@
    "score": 0.061,
    "entries": 2,
    "last_entry": "2026-11-30 01:58:55",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 603,
+   "rank": 606,
    "team_id": "17430240",
    "team": "JeremyH43",
    "members": [
@@ -10089,12 +10138,12 @@
    "score": 0.061,
    "entries": 3,
    "last_entry": "2026-11-28 23:07:04",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 604,
+   "rank": 607,
    "team_id": "17443365",
    "team": "Cheng Li",
    "members": [
@@ -10103,12 +10152,12 @@
    "score": 0.06,
    "entries": 6,
    "last_entry": "2026-11-29 06:58:05",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 605,
+   "rank": 608,
    "team_id": "17438178",
    "team": "zakihiro",
    "members": [
@@ -10117,12 +10166,12 @@
    "score": 0.06,
    "entries": 13,
    "last_entry": "2026-11-29 15:09:06",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 606,
+   "rank": 609,
    "team_id": "17442977",
    "team": "Vikram Tiwari",
    "members": [
@@ -10131,12 +10180,12 @@
    "score": 0.06,
    "entries": 5,
    "last_entry": "2026-11-27 21:00:53",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 607,
+   "rank": 610,
    "team_id": "17476007",
    "team": "Quan Nguyen",
    "members": [
@@ -10145,12 +10194,12 @@
    "score": 0.06,
    "entries": 4,
    "last_entry": "2026-11-29 16:21:52",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 608,
+   "rank": 611,
    "team_id": "17440098",
    "team": "Apih Pih",
    "members": [
@@ -10159,12 +10208,12 @@
    "score": 0.058,
    "entries": 1,
    "last_entry": "2026-11-28 11:21:53",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 609,
+   "rank": 612,
    "team_id": "17440200",
    "team": "Ranjeet Kumar",
    "members": [
@@ -10173,12 +10222,12 @@
    "score": 0.058,
    "entries": 5,
    "last_entry": "2026-11-27 20:46:39",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 610,
+   "rank": 613,
    "team_id": "17454688",
    "team": "tonpia",
    "members": [
@@ -10187,12 +10236,12 @@
    "score": 0.058,
    "entries": 1,
    "last_entry": "2026-11-26 05:55:15",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 611,
+   "rank": 614,
    "team_id": "17431292",
    "team": "jorge fabian avila",
    "members": [
@@ -10201,12 +10250,12 @@
    "score": 0.058,
    "entries": 1,
    "last_entry": "2026-11-23 23:16:29",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 612,
+   "rank": 615,
    "team_id": "17430934",
    "team": "Francisco MEP",
    "members": [
@@ -10215,12 +10264,12 @@
    "score": 0.058,
    "entries": 4,
    "last_entry": "2026-11-24 16:57:17",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 613,
+   "rank": 616,
    "team_id": "17431024",
    "team": "imad hamz",
    "members": [
@@ -10229,12 +10278,12 @@
    "score": 0.058,
    "entries": 2,
    "last_entry": "2026-11-24 20:25:43",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 614,
+   "rank": 617,
    "team_id": "17442041",
    "team": "ye jialin",
    "members": [
@@ -10243,12 +10292,12 @@
    "score": 0.058,
    "entries": 1,
    "last_entry": "2026-11-24 22:27:02",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 615,
+   "rank": 618,
    "team_id": "17453042",
    "team": "ac233ac",
    "members": [
@@ -10257,12 +10306,12 @@
    "score": 0.058,
    "entries": 1,
    "last_entry": "2026-11-26 00:48:15",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 616,
+   "rank": 619,
    "team_id": "17446909",
    "team": "Yang Jinneng",
    "members": [
@@ -10271,12 +10320,12 @@
    "score": 0.058,
    "entries": 1,
    "last_entry": "2026-11-27 07:48:27",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 617,
+   "rank": 620,
    "team_id": "17466969",
    "team": "s113053006",
    "members": [
@@ -10285,12 +10334,12 @@
    "score": 0.058,
    "entries": 1,
    "last_entry": "2026-11-27 16:11:08",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 618,
+   "rank": 621,
    "team_id": "17441650",
    "team": "Issac “Izreal” Davis",
    "members": [
@@ -10299,12 +10348,12 @@
    "score": 0.058,
    "entries": 1,
    "last_entry": "2026-11-28 05:21:56",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 619,
+   "rank": 622,
    "team_id": "17479825",
    "team": "BLANDCorporatio",
    "members": [
@@ -10313,12 +10362,26 @@
    "score": 0.058,
    "entries": 1,
    "last_entry": "2026-11-29 22:44:42",
-   "moved": -4,
+   "moved": -3,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 620,
+   "rank": 623,
+   "team_id": "17461794",
+   "team": "dleamlucas",
+   "members": [
+    "dleamlucas"
+   ],
+   "score": 0.058,
+   "entries": 1,
+   "last_entry": "2026-11-30 03:13:14",
+   "moved": null,
+   "new_since_prev": true,
+   "band": null
+  },
+  {
+   "rank": 624,
    "team_id": "17458370",
    "team": "Brando Marzio Sabatini",
    "members": [
@@ -10332,7 +10395,7 @@
    "band": null
   },
   {
-   "rank": 621,
+   "rank": 625,
    "team_id": "17430355",
    "team": "mentria.ai",
    "members": [
@@ -10346,7 +10409,7 @@
    "band": null
   },
   {
-   "rank": 622,
+   "rank": 626,
    "team_id": "17431973",
    "team": "yuki16",
    "members": [
@@ -10360,7 +10423,7 @@
    "band": null
   },
   {
-   "rank": 623,
+   "rank": 627,
    "team_id": "17434925",
    "team": "ooi jed",
    "members": [
@@ -10374,7 +10437,7 @@
    "band": null
   },
   {
-   "rank": 624,
+   "rank": 628,
    "team_id": "17458480",
    "team": "Haruk1y",
    "members": [
@@ -10388,7 +10451,7 @@
    "band": null
   },
   {
-   "rank": 625,
+   "rank": 629,
    "team_id": "17472795",
    "team": "GVC",
    "members": [
@@ -10402,7 +10465,7 @@
    "band": null
   },
   {
-   "rank": 626,
+   "rank": 630,
    "team_id": "17450927",
    "team": "Stolide_anseed",
    "members": [
@@ -10416,7 +10479,7 @@
    "band": null
   },
   {
-   "rank": 627,
+   "rank": 631,
    "team_id": "17468189",
    "team": "Arcane95",
    "members": [
@@ -10430,7 +10493,7 @@
    "band": null
   },
   {
-   "rank": 628,
+   "rank": 632,
    "team_id": "17439877",
    "team": "Flavio Drogo",
    "members": [
@@ -10444,7 +10507,7 @@
    "band": null
   },
   {
-   "rank": 629,
+   "rank": 633,
    "team_id": "17431237",
    "team": "Ancha pramudia Saja",
    "members": [
@@ -10458,7 +10521,7 @@
    "band": null
   },
   {
-   "rank": 630,
+   "rank": 634,
    "team_id": "17438853",
    "team": "Shah Atharva Suryakant",
    "members": [
@@ -10472,7 +10535,7 @@
    "band": null
   },
   {
-   "rank": 631,
+   "rank": 635,
    "team_id": "17457963",
    "team": "Ahmed Omar",
    "members": [
@@ -10486,7 +10549,7 @@
    "band": null
   },
   {
-   "rank": 632,
+   "rank": 636,
    "team_id": "17434117",
    "team": "hemchand jajoria",
    "members": [
@@ -10500,7 +10563,7 @@
    "band": null
   },
   {
-   "rank": 633,
+   "rank": 637,
    "team_id": "17433401",
    "team": "Prashant Rawat",
    "members": [
@@ -10514,7 +10577,7 @@
    "band": null
   },
   {
-   "rank": 634,
+   "rank": 638,
    "team_id": "17462702",
    "team": "ha mi liyi",
    "members": [
@@ -10528,7 +10591,7 @@
    "band": null
   },
   {
-   "rank": 635,
+   "rank": 639,
    "team_id": "17433680",
    "team": "Aqil Contractor",
    "members": [
@@ -10542,7 +10605,7 @@
    "band": null
   },
   {
-   "rank": 636,
+   "rank": 640,
    "team_id": "17431164",
    "team": "nick gault",
    "members": [
@@ -10556,7 +10619,7 @@
    "band": null
   },
   {
-   "rank": 637,
+   "rank": 641,
    "team_id": "17446688",
    "team": "Kendamarron",
    "members": [
@@ -10570,7 +10633,7 @@
    "band": null
   },
   {
-   "rank": 638,
+   "rank": 642,
    "team_id": "17438333",
    "team": "BI1NLM",
    "members": [
@@ -10584,7 +10647,7 @@
    "band": null
   },
   {
-   "rank": 639,
+   "rank": 643,
    "team_id": "17477829",
    "team": "kura54",
    "members": [
@@ -10593,12 +10656,12 @@
    "score": 0.044,
    "entries": 1,
    "last_entry": "2026-11-30 01:11:22",
-   "moved": null,
-   "new_since_prev": true,
+   "moved": -4,
+   "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 640,
+   "rank": 644,
    "team_id": "17431406",
    "team": "kakuteki",
    "members": [
@@ -10607,12 +10670,12 @@
    "score": 0.044,
    "entries": 1,
    "last_entry": "2026-11-24 00:07:37",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 641,
+   "rank": 645,
    "team_id": "17446378",
    "team": "Hande Akin",
    "members": [
@@ -10621,12 +10684,12 @@
    "score": 0.044,
    "entries": 1,
    "last_entry": "2026-11-29 20:36:11",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 642,
+   "rank": 646,
    "team_id": "17438397",
    "team": "Eltormtace",
    "members": [
@@ -10635,12 +10698,12 @@
    "score": 0.044,
    "entries": 2,
    "last_entry": "2026-11-29 13:01:39",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 643,
+   "rank": 647,
    "team_id": "17476946",
    "team": "Martynas Džiugas",
    "members": [
@@ -10649,12 +10712,12 @@
    "score": 0.043,
    "entries": 1,
    "last_entry": "2026-11-29 17:56:43",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 644,
+   "rank": 648,
    "team_id": "17433202",
    "team": "LouisEchard",
    "members": [
@@ -10663,12 +10726,12 @@
    "score": 0.042,
    "entries": 6,
    "last_entry": "2026-11-27 10:32:29",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 645,
+   "rank": 649,
    "team_id": "17431717",
    "team": "e-toppo",
    "members": [
@@ -10677,12 +10740,12 @@
    "score": 0.042,
    "entries": 1,
    "last_entry": "2026-11-24 08:23:35",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 646,
+   "rank": 650,
    "team_id": "17430127",
    "team": "Mohammad Bashar",
    "members": [
@@ -10691,12 +10754,12 @@
    "score": 0.042,
    "entries": 2,
    "last_entry": "2026-11-28 09:25:38",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 647,
+   "rank": 651,
    "team_id": "17474826",
    "team": "Wilson Wang",
    "members": [
@@ -10705,12 +10768,12 @@
    "score": 0.042,
    "entries": 2,
    "last_entry": "2026-11-30 02:22:12",
-   "moved": 60,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 648,
+   "rank": 652,
    "team_id": "17433441",
    "team": "Samer Tallauze",
    "members": [
@@ -10719,12 +10782,12 @@
    "score": 0.04,
    "entries": 1,
    "last_entry": "2026-11-24 08:10:35",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 649,
+   "rank": 653,
    "team_id": "17467297",
    "team": "Param Thakkar",
    "members": [
@@ -10733,12 +10796,12 @@
    "score": 0.04,
    "entries": 1,
    "last_entry": "2026-11-27 18:00:39",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 650,
+   "rank": 654,
    "team_id": "17444267",
    "team": "Jeroen Cottaar",
    "members": [
@@ -10747,12 +10810,12 @@
    "score": 0.04,
    "entries": 1,
    "last_entry": "2026-11-25 08:19:39",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 651,
+   "rank": 655,
    "team_id": "17465606",
    "team": "Anderson Kwan",
    "members": [
@@ -10761,12 +10824,12 @@
    "score": 0.039,
    "entries": 1,
    "last_entry": "2026-11-28 03:26:12",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 652,
+   "rank": 656,
    "team_id": "17456447",
    "team": "vvs",
    "members": [
@@ -10775,12 +10838,12 @@
    "score": 0.038,
    "entries": 2,
    "last_entry": "2026-11-29 12:37:50",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 653,
+   "rank": 657,
    "team_id": "17469191",
    "team": "PIXMELT",
    "members": [
@@ -10789,12 +10852,12 @@
    "score": 0.038,
    "entries": 3,
    "last_entry": "2026-11-29 06:30:35",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 654,
+   "rank": 658,
    "team_id": "17475367",
    "team": "kaiy",
    "members": [
@@ -10803,12 +10866,12 @@
    "score": 0.038,
    "entries": 2,
    "last_entry": "2026-11-29 15:06:43",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 655,
+   "rank": 659,
    "team_id": "17445605",
    "team": "nguyenbaotri-VIETNAM",
    "members": [
@@ -10817,12 +10880,12 @@
    "score": 0.037,
    "entries": 2,
    "last_entry": "2026-11-25 10:12:39",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 656,
+   "rank": 660,
    "team_id": "17462764",
    "team": "Reyy",
    "members": [
@@ -10831,12 +10894,12 @@
    "score": 0.037,
    "entries": 1,
    "last_entry": "2026-11-27 03:57:27",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 657,
+   "rank": 661,
    "team_id": "17435832",
    "team": "changchun feng",
    "members": [
@@ -10845,12 +10908,12 @@
    "score": 0.036,
    "entries": 2,
    "last_entry": "2026-11-28 14:37:49",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 658,
+   "rank": 662,
    "team_id": "17471854",
    "team": "Ky T. Chau",
    "members": [
@@ -10859,12 +10922,12 @@
    "score": 0.036,
    "entries": 1,
    "last_entry": "2026-11-28 14:35:38",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 659,
+   "rank": 663,
    "team_id": "17459010",
    "team": "KE WU",
    "members": [
@@ -10873,12 +10936,12 @@
    "score": 0.035,
    "entries": 1,
    "last_entry": "2026-11-28 08:28:46",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 660,
+   "rank": 664,
    "team_id": "17465966",
    "team": "Kirill Andrusyak",
    "members": [
@@ -10887,12 +10950,12 @@
    "score": 0.034,
    "entries": 1,
    "last_entry": "2026-11-27 20:25:28",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 661,
+   "rank": 665,
    "team_id": "17452460",
    "team": "Sfar liz",
    "members": [
@@ -10901,12 +10964,12 @@
    "score": 0.034,
    "entries": 2,
    "last_entry": "2026-11-26 05:58:23",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 662,
+   "rank": 666,
    "team_id": "17445063",
    "team": "ShayML",
    "members": [
@@ -10915,12 +10978,12 @@
    "score": 0.033,
    "entries": 2,
    "last_entry": "2026-11-26 09:52:03",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 663,
+   "rank": 667,
    "team_id": "17439951",
    "team": "Ricardo Lu",
    "members": [
@@ -10929,12 +10992,12 @@
    "score": 0.033,
    "entries": 1,
    "last_entry": "2026-11-25 03:46:11",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 664,
+   "rank": 668,
    "team_id": "17431892",
    "team": "Rafael NDS",
    "members": [
@@ -10943,12 +11006,12 @@
    "score": 0.032,
    "entries": 1,
    "last_entry": "2026-11-26 02:00:46",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 665,
+   "rank": 669,
    "team_id": "17477534",
    "team": "ThaoNhi0302",
    "members": [
@@ -10957,12 +11020,12 @@
    "score": 0.031,
    "entries": 1,
    "last_entry": "2026-11-29 17:03:24",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 666,
+   "rank": 670,
    "team_id": "17457678",
    "team": "kglctf",
    "members": [
@@ -10971,12 +11034,12 @@
    "score": 0.031,
    "entries": 1,
    "last_entry": "2026-11-26 12:43:33",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 667,
+   "rank": 671,
    "team_id": "17447147",
    "team": "kiyotomokuroda",
    "members": [
@@ -10985,12 +11048,12 @@
    "score": 0.031,
    "entries": 4,
    "last_entry": "2026-11-25 22:22:31",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 668,
+   "rank": 672,
    "team_id": "17430477",
    "team": "Rainyy",
    "members": [
@@ -10999,12 +11062,12 @@
    "score": 0.031,
    "entries": 1,
    "last_entry": "2026-11-23 23:17:43",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 669,
+   "rank": 673,
    "team_id": "17469129",
    "team": "Alphonso Homenick",
    "members": [
@@ -11013,12 +11076,12 @@
    "score": 0.03,
    "entries": 3,
    "last_entry": "2026-11-28 14:50:44",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 670,
+   "rank": 674,
    "team_id": "17473786",
    "team": "Taha Heidari",
    "members": [
@@ -11027,12 +11090,12 @@
    "score": 0.029,
    "entries": 1,
    "last_entry": "2026-11-28 19:16:27",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 671,
+   "rank": 675,
    "team_id": "17431341",
    "team": "hmmmreally",
    "members": [
@@ -11041,12 +11104,12 @@
    "score": 0.028,
    "entries": 1,
    "last_entry": "2026-11-24 16:51:17",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 672,
+   "rank": 676,
    "team_id": "17460636",
    "team": "EJ Nexus Cognito LLC",
    "members": [
@@ -11055,12 +11118,12 @@
    "score": 0.028,
    "entries": 3,
    "last_entry": "2026-11-28 00:46:10",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 673,
+   "rank": 677,
    "team_id": "17468486",
    "team": "Victor Barbarich",
    "members": [
@@ -11069,12 +11132,12 @@
    "score": 0.028,
    "entries": 1,
    "last_entry": "2026-11-29 19:05:30",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 674,
+   "rank": 678,
    "team_id": "17440381",
    "team": "Sergi Bas",
    "members": [
@@ -11083,12 +11146,12 @@
    "score": 0.027,
    "entries": 1,
    "last_entry": "2026-11-28 16:35:09",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 675,
+   "rank": 679,
    "team_id": "17471703",
    "team": "wang",
    "members": [
@@ -11097,12 +11160,12 @@
    "score": 0.026,
    "entries": 1,
    "last_entry": "2026-11-28 15:18:01",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 676,
+   "rank": 680,
    "team_id": "17443737",
    "team": "Soumya",
    "members": [
@@ -11111,12 +11174,12 @@
    "score": 0.026,
    "entries": 1,
    "last_entry": "2026-11-25 14:32:05",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 677,
+   "rank": 681,
    "team_id": "17430216",
    "team": "James Mills",
    "members": [
@@ -11125,12 +11188,12 @@
    "score": 0.026,
    "entries": 1,
    "last_entry": "2026-11-24 07:13:10",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 678,
+   "rank": 682,
    "team_id": "17457881",
    "team": "matterx",
    "members": [
@@ -11139,12 +11202,12 @@
    "score": 0.025,
    "entries": 1,
    "last_entry": "2026-11-26 14:40:29",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 679,
+   "rank": 683,
    "team_id": "17461711",
    "team": "Tra Crew",
    "members": [
@@ -11153,12 +11216,12 @@
    "score": 0.025,
    "entries": 2,
    "last_entry": "2026-11-28 02:37:54",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 680,
+   "rank": 684,
    "team_id": "17476956",
    "team": "match.form01",
    "members": [
@@ -11167,12 +11230,12 @@
    "score": 0.024,
    "entries": 1,
    "last_entry": "2026-11-29 13:01:53",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 681,
+   "rank": 685,
    "team_id": "17430236",
    "team": "Will",
    "members": [
@@ -11181,12 +11244,12 @@
    "score": 0.024,
    "entries": 1,
    "last_entry": "2026-11-23 19:23:30",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 682,
+   "rank": 686,
    "team_id": "17461139",
    "team": "tiffanytang1314",
    "members": [
@@ -11195,12 +11258,12 @@
    "score": 0.024,
    "entries": 1,
    "last_entry": "2026-11-27 03:09:12",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 683,
+   "rank": 687,
    "team_id": "17475743",
    "team": "Andrew Oscar",
    "members": [
@@ -11209,12 +11272,12 @@
    "score": 0.024,
    "entries": 2,
    "last_entry": "2026-11-29 17:40:26",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 684,
+   "rank": 688,
    "team_id": "17434104",
    "team": "LUV BILONIYA",
    "members": [
@@ -11223,12 +11286,12 @@
    "score": 0.024,
    "entries": 3,
    "last_entry": "2026-11-25 07:54:52",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 685,
+   "rank": 689,
    "team_id": "17446208",
    "team": "Deepak Saldanha",
    "members": [
@@ -11237,12 +11300,12 @@
    "score": 0.023,
    "entries": 1,
    "last_entry": "2026-11-25 11:07:19",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 686,
+   "rank": 690,
    "team_id": "17467640",
    "team": "alex casper",
    "members": [
@@ -11251,12 +11314,12 @@
    "score": 0.023,
    "entries": 2,
    "last_entry": "2026-11-28 19:21:15",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 687,
+   "rank": 691,
    "team_id": "17439523",
    "team": "Priyanshu RAJ",
    "members": [
@@ -11265,12 +11328,12 @@
    "score": 0.022,
    "entries": 3,
    "last_entry": "2026-11-28 17:02:42",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 688,
+   "rank": 692,
    "team_id": "17432607",
    "team": "sedhupathi vishnu",
    "members": [
@@ -11279,12 +11342,12 @@
    "score": 0.021,
    "entries": 2,
    "last_entry": "2026-11-24 04:33:14",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 689,
+   "rank": 693,
    "team_id": "17475442",
    "team": "yyl0624",
    "members": [
@@ -11293,12 +11356,12 @@
    "score": 0.021,
    "entries": 3,
    "last_entry": "2026-11-29 14:26:31",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 690,
+   "rank": 694,
    "team_id": "17430936",
    "team": "kuro0315",
    "members": [
@@ -11307,12 +11370,12 @@
    "score": 0.019,
    "entries": 2,
    "last_entry": "2026-11-27 06:02:07",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 691,
+   "rank": 695,
    "team_id": "17431685",
    "team": "gezi",
    "members": [
@@ -11321,12 +11384,12 @@
    "score": 0.019,
    "entries": 1,
    "last_entry": "2026-11-24 01:12:27",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 692,
+   "rank": 696,
    "team_id": "17448862",
    "team": "Ja3lelou",
    "members": [
@@ -11335,12 +11398,12 @@
    "score": 0.018,
    "entries": 1,
    "last_entry": "2026-11-27 15:26:27",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 693,
+   "rank": 697,
    "team_id": "17459657",
    "team": "Saugi Alkaf",
    "members": [
@@ -11349,12 +11412,12 @@
    "score": 0.018,
    "entries": 1,
    "last_entry": "2026-11-26 18:18:51",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 694,
+   "rank": 698,
    "team_id": "17461329",
    "team": "Hazqeel Afyq",
    "members": [
@@ -11363,12 +11426,12 @@
    "score": 0.017,
    "entries": 1,
    "last_entry": "2026-11-28 05:57:39",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 695,
+   "rank": 699,
    "team_id": "17434648",
    "team": "Isaiah Nwukor",
    "members": [
@@ -11377,12 +11440,12 @@
    "score": 0.017,
    "entries": 8,
    "last_entry": "2026-11-29 19:54:57",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 696,
+   "rank": 700,
    "team_id": "17471223",
    "team": "Nguyen Phuc An",
    "members": [
@@ -11391,12 +11454,12 @@
    "score": 0.015,
    "entries": 2,
    "last_entry": "2026-11-28 15:57:55",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 697,
+   "rank": 701,
    "team_id": "17468106",
    "team": "Tamandeep Singh",
    "members": [
@@ -11405,12 +11468,12 @@
    "score": 0.014,
    "entries": 2,
    "last_entry": "2026-11-30 02:02:58",
-   "moved": 21,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 698,
+   "rank": 702,
    "team_id": "17475097",
    "team": "romophic",
    "members": [
@@ -11419,12 +11482,12 @@
    "score": 0.013,
    "entries": 1,
    "last_entry": "2026-11-29 07:36:19",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 699,
+   "rank": 703,
    "team_id": "17430193",
    "team": "Md. Ismiel Hossen Abir",
    "members": [
@@ -11433,12 +11496,12 @@
    "score": 0.012,
    "entries": 4,
    "last_entry": "2026-11-25 07:11:26",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 700,
+   "rank": 704,
    "team_id": "17460378",
    "team": "EricBergman",
    "members": [
@@ -11447,26 +11510,26 @@
    "score": 0.012,
    "entries": 4,
    "last_entry": "2026-11-29 06:53:53",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 701,
+   "rank": 705,
    "team_id": "17452972",
    "team": "BSCode",
    "members": [
     "bscode"
    ],
    "score": 0.011,
-   "entries": 2,
-   "last_entry": "2026-11-27 23:01:35",
-   "moved": -6,
+   "entries": 3,
+   "last_entry": "2026-11-30 02:12:56",
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 702,
+   "rank": 706,
    "team_id": "17445753",
    "team": "narkosu",
    "members": [
@@ -11475,12 +11538,12 @@
    "score": 0.011,
    "entries": 1,
    "last_entry": "2026-11-27 13:37:01",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 703,
+   "rank": 707,
    "team_id": "17444157",
    "team": "magicalcats",
    "members": [
@@ -11489,12 +11552,12 @@
    "score": 0.01,
    "entries": 1,
    "last_entry": "2026-11-25 06:11:44",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 704,
+   "rank": 708,
    "team_id": "17437241",
    "team": "Nguyễn Đăng Khoa",
    "members": [
@@ -11503,12 +11566,12 @@
    "score": 0.01,
    "entries": 4,
    "last_entry": "2026-11-25 04:00:27",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 705,
+   "rank": 709,
    "team_id": "17433283",
    "team": "JIAWEILI0001",
    "members": [
@@ -11517,12 +11580,12 @@
    "score": 0.01,
    "entries": 7,
    "last_entry": "2026-11-29 05:30:53",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 706,
+   "rank": 710,
    "team_id": "17433927",
    "team": "koheip",
    "members": [
@@ -11531,12 +11594,12 @@
    "score": 0.009,
    "entries": 1,
    "last_entry": "2026-11-24 08:59:10",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 707,
+   "rank": 711,
    "team_id": "17433924",
    "team": "Chovy",
    "members": [
@@ -11545,12 +11608,12 @@
    "score": 0.009,
    "entries": 1,
    "last_entry": "2026-11-24 08:08:02",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 708,
+   "rank": 712,
    "team_id": "17432186",
    "team": "Shubham22036",
    "members": [
@@ -11559,12 +11622,12 @@
    "score": 0.008,
    "entries": 2,
    "last_entry": "2026-11-27 09:57:14",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 709,
+   "rank": 713,
    "team_id": "17458992",
    "team": "Robina Mirbahar",
    "members": [
@@ -11573,12 +11636,12 @@
    "score": 0.008,
    "entries": 1,
    "last_entry": "2026-11-26 16:48:33",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 710,
+   "rank": 714,
    "team_id": "17437555",
    "team": "SoulofCinder_4396",
    "members": [
@@ -11587,12 +11650,12 @@
    "score": 0.007,
    "entries": 1,
    "last_entry": "2026-11-24 11:47:04",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 711,
+   "rank": 715,
    "team_id": "17474419",
    "team": "Nick Zhuhongjia",
    "members": [
@@ -11601,12 +11664,12 @@
    "score": 0.007,
    "entries": 1,
    "last_entry": "2026-11-29 18:14:52",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 712,
+   "rank": 716,
    "team_id": "17431757",
    "team": "Avik Das",
    "members": [
@@ -11615,12 +11678,12 @@
    "score": 0.006,
    "entries": 2,
    "last_entry": "2026-11-24 06:44:30",
-   "moved": -6,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 713,
+   "rank": 717,
    "team_id": "17474405",
    "team": "cosmicMagnetar",
    "members": [
@@ -11629,12 +11692,12 @@
    "score": 0.004,
    "entries": 1,
    "last_entry": "2026-11-29 08:42:27",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 714,
+   "rank": 718,
    "team_id": "17438605",
    "team": "Cheung Yee Yan",
    "members": [
@@ -11643,12 +11706,12 @@
    "score": 0.004,
    "entries": 1,
    "last_entry": "2026-11-24 13:40:11",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 715,
+   "rank": 719,
    "team_id": "17430904",
    "team": "Yassine Elkhattam",
    "members": [
@@ -11657,12 +11720,12 @@
    "score": 0.004,
    "entries": 2,
    "last_entry": "2026-11-26 21:48:29",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 716,
+   "rank": 720,
    "team_id": "17431517",
    "team": "優斗",
    "members": [
@@ -11671,12 +11734,12 @@
    "score": 0.001,
    "entries": 1,
    "last_entry": "2026-11-24 00:17:56",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 717,
+   "rank": 721,
    "team_id": "17433650",
    "team": "Kazuki Igeta",
    "members": [
@@ -11685,12 +11748,12 @@
    "score": 0.001,
    "entries": 1,
    "last_entry": "2026-11-24 07:57:24",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 718,
+   "rank": 722,
    "team_id": "17430122",
    "team": "Sameh Ben Houria",
    "members": [
@@ -11699,12 +11762,12 @@
    "score": 0.001,
    "entries": 1,
    "last_entry": "2026-11-24 11:44:12",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 719,
+   "rank": 723,
    "team_id": "17431689",
    "team": "Daniel Wu",
    "members": [
@@ -11713,12 +11776,12 @@
    "score": 0.001,
    "entries": 2,
    "last_entry": "2026-11-25 07:27:44",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 720,
+   "rank": 724,
    "team_id": "17452953",
    "team": "ReaX_Xuan",
    "members": [
@@ -11727,12 +11790,12 @@
    "score": 0.001,
    "entries": 1,
    "last_entry": "2026-11-26 00:51:52",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 721,
+   "rank": 725,
    "team_id": "17438056",
    "team": "tuomasvu",
    "members": [
@@ -11741,12 +11804,12 @@
    "score": 0.001,
    "entries": 1,
    "last_entry": "2026-11-27 10:28:47",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 722,
+   "rank": 726,
    "team_id": "17473232",
    "team": "GOSS",
    "members": [
@@ -11755,12 +11818,12 @@
    "score": 0.001,
    "entries": 1,
    "last_entry": "2026-11-29 02:49:30",
-   "moved": -5,
+   "moved": -4,
    "new_since_prev": false,
    "band": null
   },
   {
-   "rank": 723,
+   "rank": 727,
    "team_id": "17453363",
    "team": "齐乐",
    "members": [
@@ -11774,7 +11837,7 @@
    "band": null
   },
   {
-   "rank": 724,
+   "rank": 728,
    "team_id": "17447259",
    "team": "Muhammad Umar Bilal",
    "members": [
@@ -11788,7 +11851,7 @@
    "band": null
   },
   {
-   "rank": 725,
+   "rank": 729,
    "team_id": "17457322",
    "team": "KaanDu",
    "members": [
@@ -11802,7 +11865,7 @@
    "band": null
   },
   {
-   "rank": 726,
+   "rank": 730,
    "team_id": "17430666",
    "team": "Oleg Zholobov",
    "members": [
@@ -11816,7 +11879,7 @@
    "band": null
   },
   {
-   "rank": 727,
+   "rank": 731,
    "team_id": "17432033",
    "team": "S SSAWAUquhu",
    "members": [
@@ -11830,7 +11893,7 @@
    "band": null
   },
   {
-   "rank": 728,
+   "rank": 732,
    "team_id": "17439097",
    "team": "tatsutaka",
    "members": [
@@ -11844,7 +11907,7 @@
    "band": null
   },
   {
-   "rank": 729,
+   "rank": 733,
    "team_id": "17471764",
    "team": "Bijoy Sark",
    "members": [
@@ -11858,7 +11921,7 @@
    "band": null
   },
   {
-   "rank": 730,
+   "rank": 734,
    "team_id": "17478896",
    "team": "Arsenii Shabrov Nikolaevich",
    "members": [
@@ -11872,7 +11935,7 @@
    "band": null
   },
   {
-   "rank": 731,
+   "rank": 735,
    "team_id": "17468421",
    "team": "Thiago_TAN",
    "members": [
@@ -11886,7 +11949,7 @@
    "band": null
   },
   {
-   "rank": 732,
+   "rank": 736,
    "team_id": "17461616",
    "team": "RJThompson",
    "members": [
@@ -11993,8 +12056,8 @@
   }
  ],
  "tracked_members": {
-  "as_of": "2026-11-30T09:00:05Z",
-  "since": "2026-11-29T08:00:04Z",
+  "as_of": "2026-11-30T10:00:06Z",
+  "since": "2026-11-29T10:00:06Z",
   "lookback_hours": 24,
   "members": [
    {
@@ -12046,16 +12109,16 @@
     "on_board": true,
     "team": "Jack Cole",
     "team_id": "17431668",
-    "rank": 77,
-    "score": 0.338,
-    "entries": 28,
-    "last_entry": "2026-11-29 20:51:47",
+    "rank": 28,
+    "score": 0.349,
+    "entries": 29,
+    "last_entry": "2026-11-30 03:01:17",
     "band": "silver",
-    "then_rank": 54,
+    "then_rank": 56,
     "then_score": 0.338,
     "was_on_board": true,
-    "moved": -23,
-    "score_change": 0.0
+    "moved": 28,
+    "score_change": 0.011
    },
    {
     "username": "keithtyser",
@@ -12082,6 +12145,125 @@
  },
  "turnaround": {
   "measured": [
+   {
+    "team": "Jack Cole",
+    "sub_at": "2026-11-30 03:01:17",
+    "first_seen": "2026-11-30T10:00:06Z",
+    "score": 0.349,
+    "minutes": 418
+   },
+   {
+    "team": "Jacie Crown_1",
+    "sub_at": "2026-11-30 02:31:16",
+    "first_seen": "2026-11-30T10:00:06Z",
+    "score": 0.067,
+    "minutes": 448
+   },
+   {
+    "team": "Yin Ma",
+    "sub_at": "2026-11-30 03:04:13",
+    "first_seen": "2026-11-30T10:00:06Z",
+    "score": 0.334,
+    "minutes": 415
+   },
+   {
+    "team": "Youssef Nader",
+    "sub_at": "2026-11-30 03:22:43",
+    "first_seen": "2026-11-30T10:00:06Z",
+    "score": 0.338,
+    "minutes": 397
+   },
+   {
+    "team": "Rishabh Bafna",
+    "sub_at": "2026-11-30 03:05:49",
+    "first_seen": "2026-11-30T10:00:06Z",
+    "score": 0.33,
+    "minutes": 414
+   },
+   {
+    "team": "BSCode",
+    "sub_at": "2026-11-30 02:12:56",
+    "first_seen": "2026-11-30T10:00:06Z",
+    "score": 0.011,
+    "minutes": 467
+   },
+   {
+    "team": "Nicholas Hui",
+    "sub_at": "2026-11-30 03:04:51",
+    "first_seen": "2026-11-30T10:00:06Z",
+    "score": 0.333,
+    "minutes": 415
+   },
+   {
+    "team": "TsingyuL",
+    "sub_at": "2026-11-30 02:58:59",
+    "first_seen": "2026-11-30T10:00:06Z",
+    "score": 0.331,
+    "minutes": 421
+   },
+   {
+    "team": "aimeigaoshou",
+    "sub_at": "2026-11-30 03:29:12",
+    "first_seen": "2026-11-30T10:00:06Z",
+    "score": 0.337,
+    "minutes": 390
+   },
+   {
+    "team": "Asyhar asyhar",
+    "sub_at": "2026-11-30 02:36:14",
+    "first_seen": "2026-11-30T10:00:06Z",
+    "score": 0.209,
+    "minutes": 443
+   },
+   {
+    "team": "yonsei_belhyun",
+    "sub_at": "2026-11-30 03:05:05",
+    "first_seen": "2026-11-30T10:00:06Z",
+    "score": 0.318,
+    "minutes": 415
+   },
+   {
+    "team": "storm",
+    "sub_at": "2026-11-30 03:37:36",
+    "first_seen": "2026-11-30T10:00:06Z",
+    "score": 0.117,
+    "minutes": 382
+   },
+   {
+    "team": "Litvin",
+    "sub_at": "2026-11-30 02:54:36",
+    "first_seen": "2026-11-30T10:00:06Z",
+    "score": 0.329,
+    "minutes": 425
+   },
+   {
+    "team": "QQQXXX123",
+    "sub_at": "2026-11-30 02:56:41",
+    "first_seen": "2026-11-30T10:00:06Z",
+    "score": 0.332,
+    "minutes": 423
+   },
+   {
+    "team": "AC",
+    "sub_at": "2026-11-30 02:59:01",
+    "first_seen": "2026-11-30T10:00:06Z",
+    "score": 0.323,
+    "minutes": 421
+   },
+   {
+    "team": "Aarav Ankola",
+    "sub_at": "2026-11-30 03:20:21",
+    "first_seen": "2026-11-30T10:00:06Z",
+    "score": 0.318,
+    "minutes": 399
+   },
+   {
+    "team": "dleamlucas",
+    "sub_at": "2026-11-30 03:13:14",
+    "first_seen": "2026-11-30T10:00:06Z",
+    "score": 0.058,
+    "minutes": 406
+   },
    {
     "team": "Tanaka Ai24",
     "sub_at": "2026-11-30 02:00:03",
@@ -35883,7 +36065,7 @@
     "minutes": 364
    }
   ],
-  "median_min": 384.0,
+  "median_min": 384,
   "baseline_entries_excluded": 108,
   "method": "First time our snapshot showed a new entry minus the entry's submit time. An upper bound: it includes the gap between our reads. Only entries that change a team's shown score or date appear, as the public CSV lists one entry per team."
  },
@@ -36201,10 +36383,10 @@
     "today": 0,
     "share": 8.0,
     "on_board": true,
-    "rank": 77,
-    "score": 0.338,
+    "rank": 28,
+    "score": 0.349,
     "team": "Jack Cole",
-    "board_entries": 28,
+    "board_entries": 29,
     "ours": false
    }
   ],
@@ -36238,7 +36420,7 @@
     "left_today": 5
    }
   ],
-  "minutes_left_today": 900,
+  "minutes_left_today": 840,
   "team_used": 16,
   "allowance": 40,
   "room_under_merge_line": 24,
