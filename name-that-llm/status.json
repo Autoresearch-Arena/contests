@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-11-30",
-  "headline": "Five entries scored on 30 Nov: GLM share 0.70 made a new best of 0.726; the other four lost to their parents. The five 1 Dec slots are held, none submitted. Rank 965 of 7543 at 2026-11-30 18:00 EST. No new spend receipts.",
+  "headline": "Full streaming Kimi improved held-out balanced accuracy from 0.66015 to 0.67757 across five folds. The Kimi and short-prefix GLM notebook is in GPU preview. Qwen and Mistral training continue.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,11 +30,12 @@
     "observed": "2026-11-10",
     "note": "Selected rental subtotal only; Rentals cached (Qwen 11 Nov, GLM 10 Nov), no fresh bill. Data $68.00 provisional (call receipts 26, 28 and 29 Nov); about $10.13 new on 29 Nov: host-setting GLM batch $4.30 and host-setting Gemini batch $5.83 (cut short when OpenRouter credit ran out), everything else free Kaggle quota, Jethro and CPU. Rentals: Qwen cached 11 Nov 08:58 EST; GLM cached 10 Nov 14:25 EST; no fresh billing receipt, later charges and settlement unknown. Synthetic data on OpenRouter is provisional, summed from each run's own per-call usage receipts at 2026-11-26 18:00 EST, not an invoice: five-model pair-fill $36.395 (GLM pair $1.921, Kimi/Qwen/Gemini $34.474), GLM five-thousand $20.520 over three runs, a small bilingual test $0.799. Free Claude passages came through the subscription; Jethro GPU time is our own machine. Separate caps: Qwen rental cap 18.961 of 24; GLM rental cap 0.538 of 10; Creative usage + reserve exposure 8.953572 of 10; Matched pilot usage (separate cap) 6.4604236554 of 8; Matched release usage (includes reused pilot) 7.1901436959 of 10; Pair-fill GLM pair usage 1.921 of 6; Pair-fill Kimi, Qwen, Gemini usage 34.474 of 36; GLM five-thousand usage (three runs) 20.52 of 26; Bilingual test usage 0.799 of 3; Same-settings GLM control usage (Flash $0.45 + GLM $0.65 ceilings) 0.153 of 1.1; Host-setting GLM batch usage 4.295 of 8; Host-setting Gemini batch usage (incl. trial) 5.834 of 10. Creative wave one usage $6.051409 plus reserve $0.175014 cached 10 Nov; combined waves usage-or-reserve $8.953572 under $10 cap, not settled or itemized for wave two. Historical API separate."
   },
-  "running": [],
+  "running": [
+    "Kaggle preview for full-coverage Kimi and 96-token GLM.",
+    "Qwen 14B fold 1 on Jethro and Mistral 24B fold 2 on Cletus."
+  ],
   "next": [
-    "Testing next: finish the Kimi INT3 recovery (version 5 running, 1,480 passages) and see if its lift on the two-reader blend holds in a full head; Cletus and Jethro Mistral and Qwen folds against the shipped svc4 vote.",
-    "Held for the owner's call: the five 1 Dec slots (class offsets on the svc4 head at half strength, Sinkhorn on or off, on two lines). Held-out gain was about 0.007 to 0.008; every 30 Nov entry without held-out evidence lost.",
-    "Resource constraint: OpenRouter credit is spent (about $0.49 left), OpenAI refuses our OpenRouter account, private Kaggle storage ran out during input copies, and about 23 weekly GPU hours remain until the 5 Dec refresh.",
-    "Request for the Boss: release or keep the hold on the five 1 Dec slots, and add OpenRouter credit if more host-setting batches are wanted. The 26 Nov dataset-release decision is still open."
+    "Submit the Kimi and short-prefix GLM notebook after its GPU preview verifies query coverage. Offset entries are paused.",
+    "Score synced Spark folds as they finish. Gemma 12B and 27B are queued behind the current readers."
   ]
 }
