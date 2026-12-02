@@ -41,7 +41,7 @@ font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
 }
 </style></head><body>
 <header><div class=top><h1>Sibling models · 574 creative prompts</h1>
-<span class=stamp>built 01 Dec 2026 22:20 · generation still running, later answers appear at the next rebuild</span>
+<span class=stamp>built 01 Dec 2026 22:26 · generation still running, later answers appear at the next rebuild</span>
 <a href="../">CONTEST SCORECARD</a></div>
 <div class=strip><div><span class=cl>Claude Fable 5</span> <b>240</b> <span class=r>2 rej</span></div><div><span class=cl>Claude Opus 5</span> <b>569</b> <span class=r>5 rej</span></div><div><span class=cl>Claude Opus 4.8</span> <b>574</b></div><div><span class=cl>Claude Opus 4.6</span> <b>562</b> <span class=r>7 rej</span></div><div><span class=cl>Claude Sonnet 5</span> <b>573</b> <span class=r>1 rej</span></div><div><span class=gp>GPT-6 Astra</span> <b>2</b></div><div><span class=gp>GPT-5.6 Sol</span> <b>572</b> <span class=r>2 rej</span></div><div><span class=gp>GPT-5.6 Terra</span> <b>566</b> <span class=r>8 rej</span></div><div><span class=gp>GPT-5.6 Luna</span> <b>567</b> <span class=r>7 rej</span></div></div>
 <div class=tools><input id=q type=search placeholder="Search prompts">
@@ -55,7 +55,7 @@ const list=document.getElementById('list'),q=document.getElementById('q'),famBox
 const cache={};let fam='';
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const paras=t=>t.trim().split(/\n\s*\n/).map(b=>'<p>'+esc(b.trim()).replace(/\n/g,'<br>')+'</p>').join('');
-function chunk(c){return cache[c]||(cache[c]=fetch('data/answers-'+String(c).padStart(2,'0')+'.json').then(r=>r.json()));}
+function chunk(c){return cache[c]||(cache[c]=fetch('answers/answers-'+String(c).padStart(2,'0')+'.json').then(r=>r.json()));}
 // Family filter chips.
 const famCount={};D.prompts.forEach(p=>famCount[p.f]=(famCount[p.f]||0)+1);
 famBox.innerHTML='<button class="chip on" data-f="">All <i>'+D.prompts.length+'</i></button>'+
