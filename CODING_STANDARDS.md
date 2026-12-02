@@ -5,6 +5,7 @@ PURPOSE: The Boss's coding standards as they apply to the contests repo. Trimmed
   bubba-workspace/CODING_STANDARDS.md (written for the ARC Explainer web app); only the rules that bind
   Python, shell and Markdown research work are kept. Read by every person and agent before writing code here.
   Updated 26-October-2026: added section 11 (portable file names) and section 12 (plain words for a non-technical executive).
+  Updated 2-December-2026 (Claude Opus 5.5 Medium): farm NAS pointer.
 SRP/DRY check: Pass - one standards file per repo, same core text in all four contest repos; the last section differs.
 -->
 # Coding standards
@@ -81,6 +82,10 @@ finished, checked work, with a message that says what and why.
 Anything that can grow past a few MB (datasets, weights, checkpoints, compiled artifacts, caches) lives on the
 Mac Mini's SSDs, never in Git and never on the internal drive. Record its logical path, origin, size,
 checksum and how to rebuild it in the README or a manifest.
+
+Shared option for everybody in the org: the farm's 12 TB storage box (NAS12TB, 192.168.0.66, farm network only), mounted at
+/mnt/farm on Jethro and Cletus and ~/farm-nas on the Mac Mini. One disk, no backup: never the only copy, no secrets, and copy
+to local disk before training. Playbook: https://github.com/Autoresearch-Arena/internal/blob/main/docs/farm-nas.md
 
 ## 11. File and folder names: short and portable
 
