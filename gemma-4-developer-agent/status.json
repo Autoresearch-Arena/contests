@@ -2,30 +2,28 @@
   "schema": "contest-status/1",
   "contest": "gemma-4-developer-agent",
   "title": "Gemma 4 Developer Agent",
-  "state": "live",
-  "updated": "2026-12-02",
-  "headline": "New best public score 0.20 (31B lean six-tool build). A repeat of it is still scoring on deadline day.",
+  "state": "closed",
+  "updated": "2026-12-03",
+  "headline": "Contest closed. Best private score 0.17, reached by five entries including the unchanged starting build. Best public was 0.20.",
   "kaggle_url": "https://www.kaggle.com/competitions/gemma-4-developer-agent",
   "deadline": "2026-12-02",
   "board": {
     "rank": null,
     "of": null,
-    "best_score": 0.2,
-    "metric": "Public score (share of issues fixed)",
+    "best_score": 0.17,
+    "metric": "Private score (share of issues fixed)",
     "higher_is_better": true,
-    "observed": "2026-12-02",
-    "note": "Best public score verified from current team submission receipts; rank and leader score not checked."
+    "observed": "2026-12-03",
+    "note": "Private scores from team submission receipts on 3 Dec. Team rank not on page 1 of the board; not checked further. Board leader shows 0.34 and its method is under dispute (thread 764490)."
   },
   "entries": {
     "used_today": 0,
     "daily_limit": 1,
     "total": 35,
-    "observed": "2026-12-02"
+    "observed": "2026-12-03"
   },
-  "running": [
-    "Repeat of the 0.20 build, waiting to be scored"
-  ],
+  "running": [],
   "next": [
-    "Pick the 0.20 entry as a final submission before the deadline"
+    "Watch for host ruling on the first-place dispute and the final private board"
   ]
 }
