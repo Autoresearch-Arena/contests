@@ -3,30 +3,31 @@
   "contest": "casmi26",
   "title": "CASMI 2026: Molecule ID From Mass Spectra",
   "state": "live",
-  "updated": "2026-11-28",
-  "headline": "The ion blend improved the drug-like replay. Kaggle is validating the repaired notebooks.",
+  "updated": "2026-12-03",
+  "headline": "Five card entries are saved for 4 December, led by the first that add molecules no engine lists. Tenth place is 0.543.",
   "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
   "deadline": "2026-12-14",
   "board": {
-    "rank": 1147,
-    "of": 6239,
-    "best_score": 0.509,
+    "rank": 78,
+    "of": 6692,
+    "best_score": 0.522,
     "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
     "higher_is_better": true,
-    "observed": "2026-11-28"
+    "observed": "2026-12-03"
   },
   "entries": {
-    "used_today": 3,
+    "used_today": 5,
     "daily_limit": 5,
-    "total": 92,
-    "observed": "2026-11-28"
+    "total": 104,
+    "observed": "2026-12-03"
   },
   "running": [
-    "The repaired wide search and ion blend are validating on Kaggle",
-    "Three submissions are awaiting scores, with two slots left"
+    "Five checked card saves wait for the 4 December slots",
+    "Name That LLM training owns both Sparks"
   ],
   "next": [
-    "Submit the wide search and ion blend once Kaggle validates them",
-    "Compare the pending scores with the 0.536 top-ten cutoff"
+    "Send the five 4 December entries when slots open",
+    "Build a structure-disjoint natural-product ruler that tests missing answers",
+    "Train a stronger natural-product model on a rented card"
   ]
 }

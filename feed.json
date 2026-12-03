@@ -13,8 +13,8 @@
         "contest": "name-that-llm",
         "title": "Name That LLM",
         "state": "live",
-        "updated": "2026-12-01",
-        "headline": "Mark Barney\u2019s four owned entries are scoring. A combined GLM and streaming Kimi notebook is running on Kaggle for a runtime check while the two Spark systems train the next decoder models.",
+        "updated": "2026-12-03",
+        "headline": "Our own writing samples are the lever now: models taught with the Boss's taste questions mix to our best home score yet, and three more taste-trained runs are going on our own machines.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -32,21 +32,22 @@
           "observed": "2026-12-01"
         },
         "spend": {
-          "spent": 19.499,
+          "spent": 78.0,
           "approved_cap": null,
           "currency": "USD",
           "kind": "provisional",
-          "observed": "2026-11-10",
-          "note": "Selected rental subtotal only; Rentals cached (Qwen 11 Nov, GLM 10 Nov), no fresh bill. Data $68.00 provisional (call receipts 26, 28 and 29 Nov); about $10.13 new on 29 Nov: host-setting GLM batch $4.30 and host-setting Gemini batch $5.83 (cut short when OpenRouter credit ran out), everything else free Kaggle quota, Jethro and CPU. Rentals: Qwen cached 11 Nov 08:58 EST; GLM cached 10 Nov 14:25 EST; no fresh billing receipt, later charges and settlement unknown. Synthetic data on OpenRouter is provisional, summed from each run's own per-call usage receipts at 2026-11-26 18:00 EST, not an invoice: five-model pair-fill $36.395 (GLM pair $1.921, Kimi/Qwen/Gemini $34.474), GLM five-thousand $20.520 over three runs, a small bilingual test $0.799. Free Claude passages came through the subscription; Jethro GPU time is our own machine. Separate caps: Qwen rental cap 18.961 of 24; GLM rental cap 0.538 of 10; Creative usage + reserve exposure 8.953572 of 10; Matched pilot usage (separate cap) 6.4604236554 of 8; Matched release usage (includes reused pilot) 7.1901436959 of 10; Pair-fill GLM pair usage 1.921 of 6; Pair-fill Kimi, Qwen, Gemini usage 34.474 of 36; GLM five-thousand usage (three runs) 20.52 of 26; Bilingual test usage 0.799 of 3; Same-settings GLM control usage (Flash $0.45 + GLM $0.65 ceilings) 0.153 of 1.1; Host-setting GLM batch usage 4.295 of 8; Host-setting Gemini batch usage (incl. trial) 5.834 of 10. Creative wave one usage $6.051409 plus reserve $0.175014 cached 10 Nov; combined waves usage-or-reserve $8.953572 under $10 cap, not settled or itemized for wave two. Historical API separate."
+          "observed": "2026-12-03",
+          "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Qwen3-14B full-pool training on Jethro",
-          "Lower-rate Qwen3-8B full fine-tuning on Cletus",
-          "Combined native GLM and Kimi runtime check"
+          "Three taste-trained runs on Cletus, about a day each",
+          "A large Qwen 3.8 27B run on Jethro, several days",
+          "Our own notebook with six taste-trained models on Kaggle"
         ],
         "next": [
-          "Run Mistral Small 24B and Gemma 3 12B on the same prompt folds",
-          "Compare the combined native readers with a new decoder"
+          "Teach every model with the taste answers",
+          "Collect taste answers from the ten chatbots that have none",
+          "Send the best taste blend to the board"
         ]
       },
       "note": null
@@ -62,31 +63,32 @@
         "contest": "casmi26",
         "title": "CASMI 2026: Molecule ID From Mass Spectra",
         "state": "live",
-        "updated": "2026-11-28",
-        "headline": "The ion blend improved the drug-like replay. Kaggle is validating the repaired notebooks.",
+        "updated": "2026-12-03",
+        "headline": "Five card entries are saved for 4 December, led by the first that add molecules no engine lists. Tenth place is 0.543.",
         "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
         "deadline": "2026-12-14",
         "board": {
-          "rank": 1147,
-          "of": 6239,
-          "best_score": 0.509,
+          "rank": 78,
+          "of": 6692,
+          "best_score": 0.522,
           "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
           "higher_is_better": true,
-          "observed": "2026-11-28"
+          "observed": "2026-12-03"
         },
         "entries": {
-          "used_today": 3,
+          "used_today": 5,
           "daily_limit": 5,
-          "total": 92,
-          "observed": "2026-11-28"
+          "total": 104,
+          "observed": "2026-12-03"
         },
         "running": [
-          "The repaired wide search and ion blend are validating on Kaggle",
-          "Three submissions are awaiting scores, with two slots left"
+          "Five checked card saves wait for the 4 December slots",
+          "Name That LLM training owns both Sparks"
         ],
         "next": [
-          "Submit the wide search and ion blend once Kaggle validates them",
-          "Compare the pending scores with the 0.536 top-ten cutoff"
+          "Send the five 4 December entries when slots open",
+          "Build a structure-disjoint natural-product ruler that tests missing answers",
+          "Train a stronger natural-product model on a rented card"
         ]
       },
       "note": null
