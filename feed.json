@@ -56,7 +56,7 @@
       "slug": "casmi26",
       "title": "CASMI 2026: Molecule ID From Mass Spectra",
       "state": "live",
-      "source": "fresh",
+      "source": "kept",
       "page": "casmi26/",
       "status": {
         "schema": "contest-status/1",
