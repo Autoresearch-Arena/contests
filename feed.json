@@ -41,8 +41,7 @@
         },
         "running": [
           "Taste-trained Qwen 3.5 9B on Cletus",
-          "Qwen 3.8 27B on Jethro",
-          "Qwen 3.5 9B with more emphasis on Fable and GLM"
+          "Qwen 3.8 27B on Jethro"
         ],
         "next": [
           "Teach every model with the taste answers",
