@@ -21,11 +21,9 @@
     "total": 109,
     "observed": "2026-12-04"
   },
-  "running": [
-    "Replaying the 0.522 ranking on independent timsTOF compounds"
-  ],
+  "running": [],
   "next": [
-    "Compare GLACIER and wide ICEBERG on the instrument-matched full parent",
-    "Use the next submission slot for the strongest verified entry"
+    "Validate the leading wider-search notebook when Kaggle GPU quota resets",
+    "Use the next submission slot after checking the saved output"
   ]
 }
