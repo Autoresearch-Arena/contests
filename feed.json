@@ -13,23 +13,23 @@
         "contest": "name-that-llm",
         "title": "Name That LLM",
         "state": "live",
-        "updated": "2026-12-03",
+        "updated": "2026-12-04",
         "headline": "Our own writing samples are the lever now: models taught with the Boss's taste questions mix to our best home score yet, and three more taste-trained runs are going on our own machines.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
-          "rank": 1076,
-          "of": 7679,
+          "rank": 1349,
+          "of": 8032,
           "best_score": 0.726,
           "metric": "balanced accuracy",
           "higher_is_better": true,
-          "observed": "2026-12-01"
+          "observed": "2026-12-04"
         },
         "entries": {
-          "used_today": 0,
+          "used_today": 5,
           "daily_limit": 5,
-          "total": 73,
-          "observed": "2026-12-01"
+          "total": 86,
+          "observed": "2026-12-04"
         },
         "spend": {
           "spent": 78.0,
@@ -40,9 +40,10 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Three taste-trained runs on Cletus, about a day each",
-          "A large Qwen 3.8 27B run on Jethro, several days",
-          "Our own notebook with six taste-trained models on Kaggle"
+          "Taste-trained Qwen 3.5 9B on Cletus",
+          "Qwen 3.8 27B on Jethro",
+          "Qwen 3.5 9B with more emphasis on Fable and GLM",
+          "Three December 4 submissions are still scoring"
         ],
         "next": [
           "Teach every model with the taste answers",
