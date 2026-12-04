@@ -83,10 +83,10 @@
           "observed": "2026-12-04"
         },
         "running": [
-          "Replaying the complete 0.522 ranking on 136 independent molecules"
+          "Replaying the 0.522 ranking on independent timsTOF compounds"
         ],
         "next": [
-          "Compare guarded LOTUS and GLACIER with and without the wider ICEBERG search",
+          "Compare GLACIER and wide ICEBERG on the instrument-matched full parent",
           "Use the next submission slot for the strongest verified entry"
         ]
       },
