@@ -3,31 +3,29 @@
   "contest": "casmi26",
   "title": "CASMI 2026: Molecule ID From Mass Spectra",
   "state": "live",
-  "updated": "2026-12-03",
-  "headline": "Our best public score is 0.522. Five entries are scoring. Tenth place is 0.543.",
+  "updated": "2026-12-04",
+  "headline": "Our best public score is 0.522. Two of five new entries tied it. Tenth place is 0.543.",
   "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
   "deadline": "2026-12-14",
   "board": {
-    "rank": 84,
-    "of": 6711,
+    "rank": 100,
+    "of": 6739,
     "best_score": 0.522,
     "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
     "higher_is_better": true,
-    "observed": "2026-12-03"
+    "observed": "2026-12-04"
   },
   "entries": {
     "used_today": 5,
     "daily_limit": 5,
     "total": 109,
-    "observed": "2026-12-03"
+    "observed": "2026-12-04"
   },
   "running": [
-    "Five entries are scoring on Kaggle",
-    "Comparing models and testing fragment evidence on held-out molecules"
+    "Replaying the complete 0.522 ranking on 136 independent molecules"
   ],
   "next": [
-    "Compare released timsTOF models with our current model",
-    "Measure first places gained and lost on independent natural products",
-    "Test whether candidate structures explain the observed fragments"
+    "Compare guarded LOTUS and GLACIER with and without the wider ICEBERG search",
+    "Use the next submission slot for the strongest verified entry"
   ]
 }
