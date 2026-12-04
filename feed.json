@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-04",
-        "headline": "Our own writing samples are the lever now: models taught with the Boss's taste questions mix to our best home score yet, and three more taste-trained runs are going on our own machines.",
+        "headline": "All five December 4 entries have scored. The best today was 0.723, and our overall best remains 0.726.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -42,8 +42,7 @@
         "running": [
           "Taste-trained Qwen 3.5 9B on Cletus",
           "Qwen 3.8 27B on Jethro",
-          "Qwen 3.5 9B with more emphasis on Fable and GLM",
-          "Three December 4 submissions are still scoring"
+          "Qwen 3.5 9B with more emphasis on Fable and GLM"
         ],
         "next": [
           "Teach every model with the taste answers",
