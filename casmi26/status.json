@@ -4,12 +4,12 @@
   "title": "CASMI 2026: Molecule ID From Mass Spectra",
   "state": "live",
   "updated": "2026-12-03",
-  "headline": "Five card entries are saved for 4 December, led by the first that add molecules no engine lists. Tenth place is 0.543.",
+  "headline": "Our best public score is 0.522. Five entries are scoring. Tenth place is 0.543.",
   "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
   "deadline": "2026-12-14",
   "board": {
-    "rank": 78,
-    "of": 6692,
+    "rank": 84,
+    "of": 6711,
     "best_score": 0.522,
     "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
     "higher_is_better": true,
@@ -18,16 +18,16 @@
   "entries": {
     "used_today": 5,
     "daily_limit": 5,
-    "total": 104,
+    "total": 109,
     "observed": "2026-12-03"
   },
   "running": [
-    "Five checked card saves wait for the 4 December slots",
-    "Name That LLM training owns both Sparks"
+    "Five entries are scoring on Kaggle",
+    "Comparing models and testing fragment evidence on held-out molecules"
   ],
   "next": [
-    "Send the five 4 December entries when slots open",
-    "Build a structure-disjoint natural-product ruler that tests missing answers",
-    "Train a stronger natural-product model on a rented card"
+    "Compare released timsTOF models with our current model",
+    "Measure first places gained and lost on independent natural products",
+    "Test whether candidate structures explain the observed fragments"
   ]
 }
