@@ -16,14 +16,16 @@
     "observed": "2026-12-04"
   },
   "entries": {
-    "used_today": 5,
+    "used_today": 2,
     "daily_limit": 5,
-    "total": 109,
+    "total": 111,
     "observed": "2026-12-04"
   },
-  "running": [],
+  "running": [
+    "Kaggle is scoring the wider-search and standalone GLACIER entries"
+  ],
   "next": [
-    "Validate the leading wider-search notebook when Kaggle GPU quota resets",
-    "Use the next submission slot after checking the saved output"
+    "Compare both results against the 0.522 finalist",
+    "Test candidate admission on reference-masked natural products"
   ]
 }
