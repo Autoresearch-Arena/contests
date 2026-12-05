@@ -10,7 +10,7 @@ a{color:var(--gpt)}
 header{padding:8px 14px 0}
 .top{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}
 h1{margin:0;font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink)}
-.stamp{color:var(--muted)} .top a{margin-left:auto}
+.stamp{color:var(--muted)} .top a:first-of-type{margin-left:auto}
 .strip{display:flex;flex-wrap:wrap;border:1px solid var(--line);background:var(--panel);margin-top:6px}
 .strip div{padding:2px 10px;border-right:1px solid var(--line);white-space:nowrap}
 .strip .r{color:var(--red)} .c-claude{color:var(--claude);font-weight:600} .c-gpt{color:var(--gpt);font-weight:600}
@@ -72,6 +72,12 @@ mark{color:inherit;padding:0 1px;border-radius:2px}
 mark.u{color:#fff;font-weight:600}
 mark.s{background:none;border-bottom:3px solid;padding:0}
 mark.e{border-bottom:1px dotted #3d5aa8}
+mark.q{background:#efe3ff;border-bottom:2px solid #6a3fb5}
+.hk{margin:6px 6px 0;padding:6px 10px;background:#faf6ff;border:1px solid #d9c7f5;border-left:4px solid #6a3fb5;display:grid;grid-template-columns:auto 1fr;gap:2px 12px}
+.hk .lbl{color:#6a3fb5;grid-row:1 / span 3} .hk .hkst{font:600 13.5px/1.5 -apple-system,system-ui,sans-serif;color:var(--ink)}
+.hk .hkc{font:13px/1.5 -apple-system,system-ui,sans-serif} .hk .hkc b{font:600 10px/1.6 'SFMono-Regular',Menlo,Consolas,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.hk ul{margin:0 0 2px;padding-left:18px}
+ul.tr{margin:0;padding:4px 10px 4px 26px;border-bottom:1px solid var(--grid);background:#faf6ff;font:12.5px/1.45 -apple-system,system-ui,sans-serif;color:#3a2a55}
 details.tt{margin:6px 14px 0;background:var(--panel);border:1px solid var(--line)} details.tt summary{cursor:pointer;padding:3px 8px;color:var(--muted);text-transform:uppercase;font-size:10px;letter-spacing:.06em}
 .tt table{border-collapse:collapse;margin:4px 8px 8px;font-size:11px} .tt th,.tt td{border:1px solid var(--grid);padding:1px 5px;text-align:right} .tt th:first-child,.tt td:first-child{text-align:left;font-weight:600}
 @media(max-width:700px){.p{grid-template-columns:34px 1fr 74px}.fam{grid-column:2/4;order:-1}.cn{text-align:right;white-space:nowrap}.cv{display:none}.cards{grid-template-columns:1fr}
@@ -80,11 +86,11 @@ details.tt{margin:6px 14px 0;background:var(--panel);border:1px solid var(--line
 </style></head><body>
 <header><div class=top><h1>Model answers · 969 creative prompts · 17 models</h1>
 <span class=stamp>newest answer 05 Dec 2026 00:37 ET · 4 Dec run finished</span>
-<a href="../">CONTEST SCORECARD</a></div>
+<a href="../patterns/">PATTERNS (HAIKU)</a> <a href="../">CONTEST SCORECARD</a></div>
 <div class=strip><div title="30 Nov: 0 of 35 · 1 Dec: 242 of 574, mean 112w · 4 Dec: 0 of 360"><span class=c-claude>Claude Fable 5</span> 240 <span class=r>+2 rejected</span> · 112w</div><div title="30 Nov: 20 of 35, mean 429w · 1 Dec: 574 of 574, mean 119w · 4 Dec: 0 of 360"><span class=c-claude>Claude Opus 5</span> 589 <span class=r>+5 rejected</span> · 129w</div><div title="30 Nov: 20 of 35, mean 418w · 1 Dec: 574 of 574, mean 114w · 4 Dec: 0 of 360"><span class=c-claude>Claude Opus 4.8</span> 594 · 124w</div><div title="30 Nov: 20 of 35, mean 404w · 1 Dec: 569 of 574, mean 123w · 4 Dec: 0 of 360"><span class=c-claude>Claude Opus 4.6</span> 582 <span class=r>+7 rejected</span> · 132w</div><div title="30 Nov: 20 of 35, mean 382w · 1 Dec: 574 of 574, mean 117w · 4 Dec: 0 of 360"><span class=c-claude>Claude Sonnet 5</span> 593 <span class=r>+1 rejected</span> · 126w</div><div title="30 Nov: 0 of 35 · 1 Dec: 2 of 574, mean 298w · 4 Dec: 0 of 360"><span class=c-gpt>GPT-6 Astra</span> 2 · 298w</div><div title="30 Nov: 35 of 35, mean 280w · 1 Dec: 574 of 574, mean 173w · 4 Dec: 0 of 360"><span class=c-gpt>GPT-5.6 Sol</span> 607 <span class=r>+2 rejected</span> · 179w</div><div title="30 Nov: 35 of 35, mean 200w · 1 Dec: 574 of 574, mean 129w · 4 Dec: 0 of 360"><span class=c-gpt>GPT-5.6 Terra</span> 600 <span class=r>+9 rejected</span> · 133w</div><div title="30 Nov: 35 of 35, mean 203w · 1 Dec: 574 of 574, mean 150w · 4 Dec: 0 of 360"><span class=c-gpt>GPT-5.6 Luna</span> 602 <span class=r>+7 rejected</span> · 153w</div><div title="30 Nov: 0 of 35 · 1 Dec: 0 of 574 · 4 Dec: 360 of 360, mean 415w"><span class=c-gemini>Gemini 3.1 Pro</span> 360 · 415w</div><div title="30 Nov: 0 of 35 · 1 Dec: 225 of 574, mean 113w · 4 Dec: 360 of 360, mean 464w"><span class=c-gemini>Gemini 3.6 Flash</span> 584 <span class=r>+1 rejected</span> · 330w</div><div title="30 Nov: 0 of 35 · 1 Dec: 225 of 574, mean 112w · 4 Dec: 360 of 360, mean 440w"><span class=c-gemini>Gemini 3.7 Flash</span> 585 · 314w</div><div title="30 Nov: 0 of 35 · 1 Dec: 224 of 574, mean 112w · 4 Dec: 360 of 360, mean 501w"><span class=c-gemini>Gemini 3.8 Flash</span> 584 · 352w</div><div title="30 Nov: 25 of 35, mean 147w · 1 Dec: 561 of 574, mean 121w · 4 Dec: 360 of 360, mean 373w"><span class=c-glm>GLM 5.3</span> 934 <span class=r>+12 rejected</span> · 218w</div><div title="30 Nov: 25 of 35, mean 145w · 1 Dec: 561 of 574, mean 118w · 4 Dec: 360 of 360, mean 376w"><span class=c-glm>GLM 5.3 Flash</span> 926 <span class=r>+20 rejected</span> · 215w</div><div title="30 Nov: 0 of 35 · 1 Dec: 0 of 574 · 4 Dec: 360 of 360, mean 422w"><span class=c-kimi>Kimi K3</span> 359 <span class=r>+1 rejected</span> · 422w</div><div title="30 Nov: 0 of 35 · 1 Dec: 0 of 574 · 4 Dec: 360 of 360, mean 416w"><span class=c-qwen>Qwen 3.8 Max</span> 348 <span class=r>+12 rejected</span> · 416w</div></div>
 <div class=line style="margin-top:4px;color:var(--muted)"><span class=lbl>Highlights</span>
 <mark class=u style="background:#d1495b">your terms</mark><mark style="background:#ffe066">repeated across models</mark>
-<mark class=s style="border-color:#e53935">shared in this prompt</mark><mark class=e style="background:#dbe8ff">words from the prompt</mark>
+<mark class=s style="border-color:#e53935">shared in this prompt</mark><mark class=e style="background:#dbe8ff">words from the prompt</mark><mark class=q>phrase Haiku quoted</mark>
 <span>Click a prompt to open every model's answer. Cut off = the model hit its token limit (8,000; Gemini 3.7 and 3.8 Flash had 16,000).</span></div>
 <div class=line id=banks style="margin-top:6px"></div>
 <div class=line id=fams style="margin-top:2px"></div></header>
@@ -98,6 +104,7 @@ details.tt{margin:6px 14px 0;background:var(--panel);border:1px solid var(--line
 <div class=bar2>
 <div class=line id=reps></div>
 <div class=line><span class=lbl>Show</span><button class="chip on" id=echo title="Words an answer repeats back from the prompt">Prompt words</button>
+<button class="chip on" id=hknotes title="What the Haiku study noticed about each prompt and each answer">Haiku notes</button>
 <button class=chip id=raw title="Show the answers as typed, with every asterisk and hash">Raw marks</button>
 <button class=chip id=loadall title="Fetch every answer file once, so search and term counts cover all answers">Load all answers</button>
 <span class=lbl style="min-width:0;margin-left:8px">Models</span><span class=line id=models></span></div>
@@ -111,7 +118,7 @@ const D=JSON.parse(document.getElementById('data').textContent);
 const $=id=>document.getElementById(id),list=$('list');
 const famName=Object.fromEntries(D.families.map(f=>[f[0],f[1]])),famBank=Object.fromEntries(D.families.map(f=>[f[0],f[2]]));
 const bankName=Object.fromEntries(D.banks.map(b=>[b[0],b[1]]));
-const cache={};let fam='',bank='',showRaw=false,echoOn=true,loaded=false;const hidden=new Set(),ALL={};
+const cache={},notesCache={};let fam='',bank='',showRaw=false,echoOn=true,showNotes=true,loaded=false;const hidden=new Set(),ALL={};
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const rx=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 // Four palettes: strong for the reader's own terms, soft tints for repeats, bold underlines for shared phrases, blue for prompt words.
@@ -132,8 +139,9 @@ const wb=s=>{const w=s.split(/[^\p{L}\p{N}']+/u).filter(Boolean);return w.length
 // and always win; the other layers share one combined expression built only from text we escaped ourselves, first
 // match wins an overlap: repeats, then this prompt's shared phrases, then prompt words (echo: {src} one merged pattern
 // for answers, or {list} per-word shading for the prompt).
-function matcher(shared,echo){
+function matcher(shared,echo,quotes){
  const parts=[],meta=[];
+ (quotes||[]).forEach(q=>{parts.push(wb(q));meta.push({c:'q'});});   // phrases Haiku quoted for this model, checked word for word
  (D.repeats[repScope()]||[]).forEach((r,i)=>{if(!repOff.has(r.k)){parts.push(wb(r.d));meta.push({c:'r',bg:TINT[i%TINT.length]});}});
  (shared||[]).forEach((s,i)=>{parts.push(wb(s.d));meta.push({c:'s',bd:UNDER[i%UNDER.length]});});
  if(echo&&echo.src){parts.push(echo.src);meta.push({c:'e',bg:'#dbe8ff'});}
@@ -154,7 +162,7 @@ function hl(text,m){
   claim(x.index,x.index+x[0].length,m.meta[x.findIndex((v,i)=>i>0&&v!==undefined)-1]);}}
  if(!sp.length)return esc(text);
  sp.sort((a,b)=>a.s-b.s);let out='',last=0;
- for(const q of sp){const k=q.meta,st=k.c==='s'?'border-color:'+k.bd:'background:'+k.bg;
+ for(const q of sp){const k=q.meta,st=k.c==='s'?'border-color:'+k.bd:k.c==='q'?'':'background:'+k.bg;
   out+=esc(text.slice(last,q.s))+'<mark class='+k.c+' style="'+st+'"'+(k.t?' title="'+esc(k.t)+'"':'')+'>'+esc(text.slice(q.s,q.e))+'</mark>';last=q.e;}
  return out+esc(text.slice(last));}
 // Small Markdown reader for the raw answers: headings, lists, tables, code fences, quotes, rules, bold, italics, code,
@@ -222,6 +230,8 @@ async function unpack(o){
  w.write(bin);w.close();return JSON.parse(await new Response(ds.readable).text());}
 function chunk(c){return cache[c]||(cache[c]=fetch('answers/answers-'+String(c).padStart(2,'0')+'.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
  .then(unpack).catch(e=>{delete cache[c];throw e;}));}   // a failed fetch is not remembered, so the next click retries
+// Haiku's notes live in notes/notes-NN.json (same NN as the answers file); a missing file just means no notes.
+function notesChunk(c){return notesCache[c]||(notesCache[c]=fetch('notes/notes-'+String(c).padStart(2,'0')+'.json').then(r=>{if(!r.ok)throw 0;return r.json();}).then(unpack).catch(()=>({})));}
 const words=t=>(t.toLowerCase().replace(/\u2019/g,"'").replace(/\./g,'').match(/[\p{L}\p{N}](?:[\p{L}\p{N}'-]*[\p{L}\p{N}])?/gu)||[]).map(w=>w.endsWith("'s")?w.slice(0,-2):w);
 // Phrases (1-5 content words, so whole titles win over their pieces) that at least three of this prompt's answers, and at least half of them, share.
 function sharedPhrases(ans,prompt){
@@ -266,6 +276,7 @@ $('models').innerHTML=D.models.map((m,i)=>'<button class="chip mc on" data-m="'+
 $('models').onclick=e=>{const b=e.target.closest('.mc');if(!b)return;const k=b.dataset.m;hidden.has(k)?hidden.delete(k):hidden.add(k);
  b.classList.toggle('off',hidden.has(k));repaint();};
 $('echo').onclick=e=>{echoOn=!echoOn;e.currentTarget.classList.toggle('on',echoOn);repaint();};
+$('hknotes').onclick=e=>{showNotes=!showNotes;e.currentTarget.classList.toggle('on',showNotes);repaint();};
 $('raw').onclick=e=>{showRaw=!showRaw;e.currentTarget.classList.toggle('on',showRaw);repaint();};
 let tt;$('terms').oninput=()=>{clearTimeout(tt);tt=setTimeout(()=>{
  userTerms=$('terms').value.split(',').map(s=>s.trim()).filter(Boolean).map(s=>{let src=s,re;
@@ -285,22 +296,27 @@ function drawRow(row){const p=byId[row.id],open=!!row._ans,ec=echoOn?echoFor(p):
  row.querySelector('.txt').innerHTML=hl(p.t,mp);
  row.querySelector('.open-body')?.remove();
  if(!open)return;
- const ans=row._ans.filter(a=>!hidden.has(a.m)),ma=matcher(row._shared,ec&&ec.src?{src:ec.src}:null);
+ const nt=showNotes&&row._notes?row._notes:null;
+ const ans=row._ans.filter(a=>!hidden.has(a.m)),mcard=a=>matcher(row._shared,ec&&ec.src?{src:ec.src}:null,nt&&nt.p[a.m]?nt.p[a.m].q:null);
+ const li=x=>'<li>'+esc(x)+'</li>';
+ const hk=nt?'<div class=hk><span class=lbl>Haiku noticed</span>'+(nt.s?'<div class=hkst>'+esc(nt.s)+'</div>':'')+
+  (nt.m&&nt.m.length?'<div class=hkc><b>All alike</b><ul>'+nt.m.map(li).join('')+'</ul></div>':'')+
+  (nt.d&&nt.d.length?'<div class=hkc><b>Where they differ</b><ul>'+nt.d.map(li).join('')+'</ul></div>':'')+'</div>':'';
  const sh=row._shared.length?'<div class=shared><span class=lbl>Shared in this prompt</span>'+row._shared.map((s,i)=>
   '<span class=chip style="border-bottom:3px solid '+UNDER[i%UNDER.length]+'">'+esc(s.d)+' <i>'+s.n+'</i></span>').join('')+'</div>':'';
  const cards=ans.length?ans.map(a=>'<div class="card '+esc(a.s)+(a.ok?'':' rej')+'"><h3>'+esc(a.m)+
-  (a.ok?'':'<span class=bad>'+(a.r?'Rejected: '+esc(REASON[a.r]||a.r):'Rejected')+'</span>')+'<span class=fx>'+esc(fx(a.x))+'</span><span class=w>'+a.w+' words</span></h3><div class="body'+(clamped(row,a)?' clamp':'')+'">'+
-  (a.x.trim()?(showRaw?'<pre class=rawtxt dir=auto>'+hl(a.x,ma)+'</pre>':safeMd(a.x,ma)):'<span class=cnt0>(no text)</span>')+'</div>'+
+  (a.ok?'':'<span class=bad>'+(a.r?'Rejected: '+esc(REASON[a.r]||a.r):'Rejected')+'</span>')+'<span class=fx>'+esc(fx(a.x))+'</span><span class=w>'+a.w+' words</span></h3>'+(nt&&nt.p[a.m]&&nt.p[a.m].t.length?'<ul class=tr>'+nt.p[a.m].t.map(li).join('')+'</ul>':'')+'<div class="body'+(clamped(row,a)?' clamp':'')+'">'+
+  (a.x.trim()?(a.mc=mcard(a),showRaw?'<pre class=rawtxt dir=auto>'+hl(a.x,a.mc)+'</pre>':safeMd(a.x,a.mc)):'<span class=cnt0>(no text)</span>')+'</div>'+
   (clamped(row,a)?'<button class="chip more" data-k="'+esc(row.id+'|'+a.m)+'">Show the whole answer</button>':'')+'</div>').join('')
   :'<div class=empty>'+(row._ans.length?'All models hidden.':'No answers yet.')+'</div>';
- row.insertAdjacentHTML('beforeend','<div class=open-body>'+sh+'<div class=cards>'+cards+'</div></div>');
+ row.insertAdjacentHTML('beforeend','<div class=open-body>'+hk+sh+'<div class=cards>'+cards+'</div></div>');
  }
 async function toggle(row,quiet){
- if(row.classList.toggle('open')===false){row._ans=null;row._shared=null;drawRow(row);
+ if(row.classList.toggle('open')===false){row._ans=null;row._shared=null;row._notes=null;drawRow(row);
   if(location.hash==='#'+row.id)history.replaceState(null,'',location.pathname+location.search);return;}
  if(!quiet)history.replaceState(null,'','#'+row.id);   // the address now points at this prompt, so it can be copied
  const p=byId[row.id];let ans;
- try{ans=(await chunk(p.c))[row.id]||[];}catch(e){row.classList.remove('open');
+ try{const got=await Promise.all([chunk(p.c),notesChunk(p.c)]);ans=got[0][row.id]||[];row._notes=got[1][row.id]||null;}catch(e){row.classList.remove('open');
   row.querySelector('.open-body')?.remove();row.insertAdjacentHTML('beforeend','<div class=open-body><div class=empty>Could not load the answers: '+esc(String(e.message||e))+'</div></div>');return;}
  if(!row.classList.contains('open'))return;
  row._ans=ans;row._shared=sharedPhrases(ans,p.t);drawRow(row);}
