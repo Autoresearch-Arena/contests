@@ -8,8 +8,8 @@
   "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
   "deadline": "2026-12-14",
   "board": {
-    "rank": 514,
-    "of": 6904,
+    "rank": 533,
+    "of": 6909,
     "best_score": 0.522,
     "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
     "higher_is_better": true,
@@ -24,7 +24,7 @@
   "running": [
     "Kaggle is scoring wider ICEBERG without LOTUS",
     "A selective reranker on the public 0.524 base is queued for private validation",
-    "Kaggle is validating a rebuilt-table backup on the 0.522 parent"
+    "A learned top-three reranker without LOTUS is queued for private validation"
   ],
   "next": [
     "Compare the wider-search score with our 0.522 finalist"
