@@ -63,28 +63,29 @@
         "title": "CASMI 2026: Molecule ID From Mass Spectra",
         "state": "live",
         "updated": "2026-12-05",
-        "headline": "Our best public score is 0.522. Tenth place is 0.547. The latest three entries scored 0.460 to 0.464.",
+        "headline": "Our best public score is 0.522. A verified wider-search entry is awaiting a score.",
         "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
         "deadline": "2026-12-14",
         "board": {
-          "rank": 446,
-          "of": 6887,
+          "rank": 470,
+          "of": 6895,
           "best_score": 0.522,
           "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
           "higher_is_better": true,
           "observed": "2026-12-05"
         },
         "entries": {
-          "used_today": 3,
+          "used_today": 4,
           "daily_limit": 5,
-          "total": 112,
+          "total": 113,
           "observed": "2026-12-05"
         },
         "running": [
-          "A private Kaggle save is verifying the next candidate"
+          "Kaggle is scoring wider ICEBERG without LOTUS",
+          "A selective reranker on the public 0.524 base is queued for private validation"
         ],
         "next": [
-          "Validate the next candidate against the 0.522 finalist"
+          "Compare the wider-search score with our 0.522 finalist"
         ]
       },
       "note": null
