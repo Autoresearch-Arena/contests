@@ -18,7 +18,8 @@ h1{margin:0;font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:v
 .c-kimi{color:var(--kimi);font-weight:600} .c-qwen{color:var(--qwen);font-weight:600}
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:6px 14px;display:grid;gap:5px}
 .bar2{padding:6px 14px 4px;display:grid;grid-template-columns:minmax(0,1fr);gap:5px;border-bottom:1px solid var(--line)}
-#banks,#fams,#reps,#models{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin} #banks .chip,#fams .chip,#reps .chip,#models .chip{flex:none}
+#fams.fold,#reps.fold{max-height:50px;overflow:hidden} #fams.fold.openrow,#reps.fold.openrow{max-height:none}
+#fams .fold-toggle,#reps .fold-toggle{border-style:dashed}
 .line{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
 .lbl{color:var(--muted);text-transform:uppercase;font-size:10px;letter-spacing:.06em;min-width:108px}
 input{background:var(--panel);border:1px solid var(--line);color:var(--text);font:inherit;padding:3px 7px}
@@ -84,7 +85,9 @@ details.tt{margin:6px 14px 0;background:var(--panel);border:1px solid var(--line
 .tt table{border-collapse:collapse;margin:4px 8px 8px;font-size:11px} .tt th,.tt td{border:1px solid var(--grid);padding:1px 5px;text-align:right} .tt th:first-child,.tt td:first-child{text-align:left;font-weight:600}
 @media(max-width:700px){.p{grid-template-columns:34px 1fr 74px}.fam{grid-column:2/4;order:-1}.cn{text-align:right;white-space:nowrap}.cv{display:none}.cards{grid-template-columns:1fr}
 .lbl{min-width:0;width:100%}.bar{position:static}.row{scroll-margin-top:0}
-.strip{flex-wrap:nowrap;overflow-x:auto}.strip div{flex:none}.lbl{width:auto;flex:none}.hk{grid-template-columns:1fr}.hk .lbl{grid-row:auto}}
+.strip{flex-wrap:nowrap;overflow-x:auto}.strip div{flex:none}.lbl{width:auto;flex:none}.hk{grid-template-columns:1fr}.hk .lbl{grid-row:auto}
+.row.open>.p{position:static}}
+@media(min-width:701px) and (max-width:1100px){.strip{flex-wrap:nowrap;overflow-x:auto}.strip div{flex:none}}
 </style></head><body>
 <header><div class=top><h1>Model answers · 968 creative prompts · 17 models</h1>
 <span class=stamp>newest answer 05 Dec 2026 00:37 ET · 4 Dec run finished</span>
@@ -264,15 +267,18 @@ function heatList(p,ans,ec){const ok=ans.filter(a=>a.ok);if(!ok.length)return[];
  return ec.ws.map(w=>{const n=sets.filter(s=>s.has(w)).length;return{w,n,bg:'rgba(61,90,168,'+(n?(0.1+0.5*n/ok.length).toFixed(2):0)+')',t:n+' of '+ok.length+' answers repeat \u201c'+w+'\u201d'};}).filter(e=>e.n);}
 // Bank and family chips.
 const famCount={},bankCount={};D.prompts.forEach(p=>{famCount[p.f]=(famCount[p.f]||0)+1;bankCount[p.b]=(bankCount[p.b]||0)+1;});
+const foldToggle=id=>'<button class="chip fold-toggle" data-fold="'+id+'">'+($(id).classList.contains('openrow')?'fewer':'all')+'</button>';
 function drawFams(){
  $('banks').innerHTML='<span class=lbl>Prompt bank</span><button class="chip bk'+(bank?'':' on')+'" data-b="">All <i>'+D.prompts.length+'</i></button>'+
   D.banks.map(b=>'<button class="chip bk'+(bank===b[0]?' on':'')+'" data-b="'+b[0]+'">'+esc(b[1])+' <i>'+bankCount[b[0]]+'</i></button>').join('');
- $('fams').innerHTML='<span class=lbl>Prompt family</span><button class="chip fm'+(fam?'':' on')+'" data-f="">All <i>'+(bank?bankCount[bank]:D.prompts.length)+'</i></button>'+
+ $('fams').innerHTML='<span class=lbl>Prompt family</span>'+foldToggle('fams')+'<button class="chip fm'+(fam?'':' on')+'" data-f="">All <i>'+(bank?bankCount[bank]:D.prompts.length)+'</i></button>'+
   D.families.filter(f=>famCount[f[0]]&&(!bank||f[2]===bank)).map(f=>'<button class="chip fm'+(fam===f[0]?' on':'')+'" data-f="'+f[0]+'">'+esc(f[1])+' <i>'+famCount[f[0]]+'</i></button>').join('');}
+document.addEventListener('click',e=>{const t=e.target.closest('.fold-toggle');if(!t)return;const el=$(t.dataset.fold);el.classList.toggle('openrow');t.textContent=el.classList.contains('openrow')?'fewer':'all';});
+$('fams').classList.add('fold');$('reps').classList.add('fold');
 $('banks').onclick=e=>{const b=e.target.closest('.bk');if(!b)return;bank=b.dataset.b;fam='';drawFams();drawReps();filter();repaint();};
 $('fams').onclick=e=>{const b=e.target.closest('.fm');if(!b)return;fam=b.dataset.f;if(fam)bank=famBank[fam];drawFams();drawReps();filter();repaint();};
 function drawReps(){const r=D.repeats[repScope()]||[];
- $('reps').innerHTML='<span class=lbl>Repeats in '+(fam?esc(famName[fam]):bank?esc(bankName[bank]):'everything')+'</span>'+(r.length?r.map((x,i)=>
+ $('reps').innerHTML='<span class=lbl>Repeats in '+(fam?esc(famName[fam]):bank?esc(bankName[bank]):'everything')+'</span>'+foldToggle('reps')+(r.length?r.map((x,i)=>
   '<button class="chip rp'+(repOff.has(x.k)?' off':'')+'" data-k="'+esc(x.k)+'" style="background:'+TINT[i%TINT.length]+';border-bottom-color:'+TINT[i%TINT.length]+
   '" title="in '+x.n+' answers; click to hide or show">'+esc(x.d)+' <i>'+x.n+'</i></button>').join(''):'<span class=cnt0>none yet</span>');}
 $('reps').onclick=e=>{const b=e.target.closest('.rp');if(!b)return;const k=b.dataset.k;repOff.has(k)?repOff.delete(k):repOff.add(k);drawReps();repaint();};
@@ -339,8 +345,16 @@ function filter(){const s=$('q').value.trim().toLowerCase();
   r.style.display=(!bank||p.b===bank)&&(!fam||p.f===fam)&&hit?'':'none';});
  const n=[...list.querySelectorAll('.row')].filter(r=>r.style.display!=='none').length;
  $('shown').textContent=n+' of '+D.prompts.length+' prompts shown';$('nomatch').hidden=n>0;}
+// Every open prompt used to be redrawn on each change (a repeat chip, a term, a toggle): about 120 ms per open prompt, so 30
+// open prompts froze the page for 3 seconds. Now only rows within a screen of the viewport are redrawn; the others are marked
+// stale and an observer redraws them as they scroll into view.
+const stale=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){const r=en.target;if(r._stale){r._stale=false;stale.unobserve(r);drawRow(r);}}}),{rootMargin:'900px 0px'});
 function repaint(){
- list.querySelectorAll('.row').forEach(r=>{if(r.style.display!=='none')drawRow(r);});
+ const vh=innerHeight;
+ list.querySelectorAll('.row').forEach(r=>{if(r.style.display==='none')return;
+  if(!r.classList.contains('open')||!r._ans){drawRow(r);return;}
+  const b=r.getBoundingClientRect();
+  if(b.bottom>-900&&b.top<vh+900){r._stale=false;stale.unobserve(r);drawRow(r);}else{r._stale=true;stale.observe(r);}});
  // live hit counts for the reader's own terms: the prompts and answer bodies on screen, not the labels the page draws
  const text=[...list.querySelectorAll('.row')].filter(r=>r.style.display!=='none').flatMap(r=>[...r.querySelectorAll('.txt,.body')].map(e=>e.textContent)).join('\n').replace(/[\u2018\u2019]/g,"'");
  $('tcounts').innerHTML=userTerms.map((t,i)=>{let n=0;try{for(const x of text.matchAll(new RegExp(t.re.source,'gi')))if(x[0])n++;}catch(e){}
