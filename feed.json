@@ -1,6 +1,6 @@
 {
   "schema": "contest-feed/1",
-  "built": "2026-12-04",
+  "built": "2026-12-05",
   "contests": [
     {
       "slug": "name-that-llm",
