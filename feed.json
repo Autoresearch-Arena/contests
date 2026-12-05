@@ -82,7 +82,8 @@
         },
         "running": [
           "Kaggle is scoring wider ICEBERG without LOTUS",
-          "A selective reranker on the public 0.524 base is queued for private validation"
+          "A selective reranker on the public 0.524 base is queued for private validation",
+          "Kaggle is validating a rebuilt-table backup on the 0.522 parent"
         ],
         "next": [
           "Compare the wider-search score with our 0.522 finalist"
