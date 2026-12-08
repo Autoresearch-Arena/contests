@@ -81,8 +81,8 @@
         },
         "running": [
           "Kaggle is scoring three submitted variants.",
-          "Reference-masked fungal and external replays are testing the 0.536 blend with the forward models.",
-          "Kaggle queued the 0.536 forward notebook for GPU validation.",
+          "The 0.536 forward notebook is queued for GPU validation and the lower-rank variant is waiting for a GPU slot.",
+          "Reference-masked fungal and external replays are testing forward-model changes.",
           "The upstream GLACIER flavonoid replay is running and its matched fungal replay is waiting for a CPU slot."
         ],
         "next": [
