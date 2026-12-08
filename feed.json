@@ -66,8 +66,8 @@
         "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
         "deadline": "2026-12-14",
         "board": {
-          "rank": 82,
-          "of": 7160,
+          "rank": 83,
+          "of": 7162,
           "best_score": 0.536,
           "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
           "higher_is_better": true,
@@ -81,7 +81,7 @@
         },
         "running": [
           "The original two-adduct run failed validation after the model stages.",
-          "Corrected learned and guarded notebooks are waiting for GPU quota."
+          "The corrected learned, guarded and second-place notebooks are waiting for GPU quota."
         ],
         "next": [
           "Validate the saved notebooks, submit them when Kaggle allows, and track their scores."
