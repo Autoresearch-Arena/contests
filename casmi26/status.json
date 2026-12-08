@@ -3,28 +3,30 @@
   "contest": "casmi26",
   "title": "CASMI 2026: Molecule ID From Mass Spectra",
   "state": "live",
-  "updated": "2026-12-07",
-  "headline": "Our best public score is 0.522. Five submitted entries are awaiting Kaggle scores.",
+  "updated": "2026-12-08",
+  "headline": "Our best public score is 0.522. Seven submitted entries are awaiting Kaggle scores.",
   "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
   "deadline": "2026-12-14",
   "board": {
-    "rank": 1523,
-    "of": 7092,
+    "rank": 1534,
+    "of": 7095,
     "best_score": 0.522,
     "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
     "higher_is_better": true,
     "observed": "2026-12-07"
   },
   "entries": {
-    "used_today": 3,
+    "used_today": 5,
     "daily_limit": 5,
-    "total": 118,
-    "observed": "2026-12-07"
+    "total": 120,
+    "observed": "2026-12-08"
   },
   "running": [
-    "Kaggle accepted the fixed-list ICEBERG entry after its GPU save. It and four earlier entries are awaiting scores."
+    "Kaggle accepted the combined 0.531 blend with ICEBERG at first place and GLACIER at second place. It and six earlier entries are awaiting scores.",
+    "A private external replay compares ICEBERG margins of 0.03 and 0.01."
   ],
   "next": [
-    "Compare the fragment blend with the public 0.531 result."
+    "Read back the scored entries and compare the separate and combined forward-model stages.",
+    "Evaluate the margin comparison on external natural-product standards without direct training-spectrum matches."
   ]
 }
