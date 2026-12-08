@@ -4,7 +4,7 @@
   "title": "CASMI 2026: Molecule ID From Mass Spectra",
   "state": "live",
   "updated": "2026-12-07",
-  "headline": "Our best public score is 0.522. Two timsTOF entries are awaiting scores.",
+  "headline": "Our best public score is 0.522. The public notebook blend and two timsTOF entries are awaiting scores.",
   "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
   "deadline": "2026-12-14",
   "board": {
@@ -16,16 +16,15 @@
     "observed": "2026-12-07"
   },
   "entries": {
-    "used_today": 2,
+    "used_today": 1,
     "daily_limit": 5,
-    "total": 115,
+    "total": 116,
     "observed": "2026-12-07"
   },
   "running": [
-    "Selective timsTOF reranking and a learned top-three reranker are awaiting Kaggle scores.",
-    "A blend of the leading public notebook and our fragment stages is waiting for a GPU session."
+    "The public 0.531 notebook blend and two timsTOF entries are awaiting Kaggle scores."
   ],
   "next": [
-    "Run the public notebook blend on Kaggle and check the fragment stages."
+    "Compare the fragment blend with the public 0.531 result."
   ]
 }
