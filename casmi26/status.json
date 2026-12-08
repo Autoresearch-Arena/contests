@@ -4,13 +4,13 @@
   "title": "CASMI 2026: Molecule ID From Mass Spectra",
   "state": "live",
   "updated": "2026-12-08",
-  "headline": "Our best public score is 0.522. Five submitted entries are awaiting Kaggle scores.",
+  "headline": "Our Fragment Partner Join and Light Formula Rescue blend scored 0.536 and reached 55th of 7,109 teams.",
   "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
   "deadline": "2026-12-14",
   "board": {
-    "rank": 1582,
-    "of": 7108,
-    "best_score": 0.522,
+    "rank": 55,
+    "of": 7109,
+    "best_score": 0.536,
     "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
     "higher_is_better": true,
     "observed": "2026-12-08"
@@ -22,12 +22,10 @@
     "observed": "2026-12-08"
   },
   "running": [
-    "The combined ICEBERG and GLACIER blend and four earlier entries are awaiting scores.",
-    "Kaggle queued the conditional ICEBERG and GLACIER GPU save.",
-    "A private external replay compares ICEBERG margins of 0.03 and 0.01."
+    "Kaggle is scoring four submitted variants.",
+    "Reference-masked fungal and external replays are testing the 0.536 blend with ICEBERG."
   ],
   "next": [
-    "Read back the scored entries and compare the separate and combined forward-model stages.",
-    "Evaluate the margin comparison on external natural-product standards without direct training-spectrum matches."
+    "Compare the single-stage Kaggle scores and test which first-place changes improve the 0.536 blend on held-out measured spectra."
   ]
 }
