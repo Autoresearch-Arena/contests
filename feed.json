@@ -62,12 +62,12 @@
         "title": "CASMI 2026: Molecule ID From Mass Spectra",
         "state": "live",
         "updated": "2026-12-08",
-        "headline": "Our Fragment Partner Join and Light Formula Rescue blend scored 0.536 and is 65th of 7,114 teams.",
+        "headline": "Our fragment blend scored 0.536 and is 70th of 7,117 teams.",
         "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
         "deadline": "2026-12-14",
         "board": {
-          "rank": 65,
-          "of": 7114,
+          "rank": 70,
+          "of": 7117,
           "best_score": 0.536,
           "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
           "higher_is_better": true,
@@ -81,12 +81,11 @@
         },
         "running": [
           "Kaggle is scoring three submitted variants.",
-          "The 0.536 forward notebook is queued for GPU validation and the lower-rank variant is waiting for a GPU slot.",
-          "Reference-masked fungal and external replays are testing forward-model changes.",
-          "The upstream GLACIER flavonoid replay is running and its matched fungal replay is waiting for a CPU slot."
+          "The next forward-model notebooks are waiting for GPU validation.",
+          "Reference-masked replays are testing first-place ranking and recovery of missing answers."
         ],
         "next": [
-          "Compare the single-stage Kaggle scores and test which first-place changes improve the 0.536 blend on held-out measured spectra."
+          "Compare the scored variants and verify which changes improve rankings on independent measured spectra."
         ]
       },
       "note": null
