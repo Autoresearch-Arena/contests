@@ -81,7 +81,7 @@
           "observed": "2026-12-07"
         },
         "running": [
-          "The two 0.531 blends and two timsTOF entries are awaiting scores. The fixed-list ICEBERG save is queued."
+          "The two 0.531 blends and two timsTOF entries are awaiting scores. The fixed-list ICEBERG GPU save is running."
         ],
         "next": [
           "Compare the fragment blend with the public 0.531 result."
