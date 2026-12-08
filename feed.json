@@ -67,8 +67,8 @@
         "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
         "deadline": "2026-12-14",
         "board": {
-          "rank": 1491,
-          "of": 7088,
+          "rank": 1496,
+          "of": 7089,
           "best_score": 0.522,
           "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
           "higher_is_better": true,
