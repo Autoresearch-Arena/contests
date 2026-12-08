@@ -81,7 +81,8 @@
           "observed": "2026-12-08"
         },
         "running": [
-          "Kaggle accepted the combined 0.531 blend with ICEBERG at first place and GLACIER at second place. It and six earlier entries are awaiting scores.",
+          "The combined ICEBERG and GLACIER blend and six earlier competition entries are awaiting scores.",
+          "Kaggle queued the conditional ICEBERG and GLACIER GPU save.",
           "A private external replay compares ICEBERG margins of 0.03 and 0.01."
         ],
         "next": [
