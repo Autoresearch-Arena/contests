@@ -62,12 +62,12 @@
         "title": "CASMI 2026: Molecule ID From Mass Spectra",
         "state": "live",
         "updated": "2026-12-08",
-        "headline": "Our best fragment blend scored 0.536 and is 86th of 7,163 teams.",
+        "headline": "Our best fragment blend scored 0.536 and is 86th of 7,164 teams.",
         "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
         "deadline": "2026-12-14",
         "board": {
           "rank": 86,
-          "of": 7163,
+          "of": 7164,
           "best_score": 0.536,
           "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
           "higher_is_better": true,
@@ -80,12 +80,12 @@
           "observed": "2026-12-08"
         },
         "running": [
-          "The learned first-place blend is running on Kaggle.",
-          "Corrected learned, guarded and second-place builds are waiting on GPU quota."
+          "Kaggle marked the learned blend's original save as failed during its final check.",
+          "The corrected learned blend and Engine 1 leader restoration are retrying after Kaggle reported its GPU quota."
         ],
         "next": [
-          "Validate the learned blend, submit it and track its score.",
-          "Test first-place decisions on independently measured natural products."
+          "Validate the corrected learned save before submitting and tracking its score.",
+          "Test the Engine 1 first-place candidate when it already appears among the first five."
         ]
       },
       "note": null
