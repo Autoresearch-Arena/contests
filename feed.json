@@ -13,17 +13,17 @@
         "contest": "name-that-llm",
         "title": "Name That LLM",
         "state": "live",
-        "updated": "2026-12-04",
-        "headline": "All five December 4 entries have scored. The best today was 0.723, and our overall best remains 0.726.",
+        "updated": "2026-12-08",
+        "headline": "Lightning V22 tied our 0.726 best. A full-depth 27B model is queued on Cletus.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
-          "rank": 1349,
-          "of": 8032,
+          "rank": 1691,
+          "of": 8595,
           "best_score": 0.726,
           "metric": "balanced accuracy",
           "higher_is_better": true,
-          "observed": "2026-12-04"
+          "observed": "2026-12-08"
         },
         "entries": {
           "used_today": 5,
@@ -40,13 +40,12 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Taste-trained Qwen 3.5 9B on Cletus",
-          "Qwen 3.8 27B on Jethro"
+          "Original-response writer on Cletus",
+          "Second 44-layer Qwen 3.8 27B seed on Jethro"
         ],
         "next": [
-          "Teach every model with the taste answers",
-          "Collect taste answers from the ten chatbots that have none",
-          "Send the best taste blend to the board"
+          "Train the full-depth Qwen 3.8 27B model when Cletus frees up",
+          "Compare the 64-layer and 44-layer models on the same protected passages"
         ]
       },
       "note": null
@@ -63,12 +62,12 @@
         "title": "CASMI 2026: Molecule ID From Mass Spectra",
         "state": "live",
         "updated": "2026-12-08",
-        "headline": "Our Fragment Partner Join and Light Formula Rescue blend scored 0.536 and is 64th of 7,111 teams.",
+        "headline": "Our Fragment Partner Join and Light Formula Rescue blend scored 0.536 and is 65th of 7,114 teams.",
         "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
         "deadline": "2026-12-14",
         "board": {
-          "rank": 64,
-          "of": 7111,
+          "rank": 65,
+          "of": 7114,
           "best_score": 0.536,
           "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
           "higher_is_better": true,
@@ -81,9 +80,10 @@
           "observed": "2026-12-08"
         },
         "running": [
-          "Kaggle is scoring four submitted variants.",
+          "Kaggle is scoring three submitted variants.",
           "Reference-masked fungal and external replays are testing the 0.536 blend with the forward models.",
-          "Kaggle queued version 1 of the 0.536 forward notebook for GPU validation."
+          "Kaggle queued the 0.536 forward notebook for GPU validation.",
+          "The upstream GLACIER flavonoid replay is running and its matched fungal replay is waiting for a CPU slot."
         ],
         "next": [
           "Compare the single-stage Kaggle scores and test which first-place changes improve the 0.536 blend on held-out measured spectra."

@@ -3,17 +3,17 @@
   "contest": "name-that-llm",
   "title": "Name That LLM",
   "state": "live",
-  "updated": "2026-12-04",
-  "headline": "All five December 4 entries have scored. The best today was 0.723, and our overall best remains 0.726.",
+  "updated": "2026-12-08",
+  "headline": "Lightning V22 tied our 0.726 best. A full-depth 27B model is queued on Cletus.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
-    "rank": 1349,
-    "of": 8032,
+    "rank": 1691,
+    "of": 8595,
     "best_score": 0.726,
     "metric": "balanced accuracy",
     "higher_is_better": true,
-    "observed": "2026-12-04"
+    "observed": "2026-12-08"
   },
   "entries": {
     "used_today": 5,
@@ -30,12 +30,11 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Taste-trained Qwen 3.5 9B on Cletus",
-    "Qwen 3.8 27B on Jethro"
+    "Original-response writer on Cletus",
+    "Second 44-layer Qwen 3.8 27B seed on Jethro"
   ],
   "next": [
-    "Teach every model with the taste answers",
-    "Collect taste answers from the ten chatbots that have none",
-    "Send the best taste blend to the board"
+    "Train the full-depth Qwen 3.8 27B model when Cletus frees up",
+    "Compare the 64-layer and 44-layer models on the same protected passages"
   ]
 }
