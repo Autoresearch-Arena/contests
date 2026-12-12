@@ -3,28 +3,28 @@
   "contest": "casmi26",
   "title": "CASMI 2026: Molecule ID From Mass Spectra",
   "state": "live",
-  "updated": "2026-12-11",
-  "headline": "Our best scored entry is 0.536, ranked 177th of 7,291 teams. A new entry is awaiting scoring.",
+  "updated": "2026-12-12",
+  "headline": "Our best score is 0.536. The last four entries gained in local tests and fell on the public board.",
   "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
   "deadline": "2026-12-14",
   "board": {
-    "rank": 177,
-    "of": 7291,
+    "rank": 214,
+    "of": 7314,
     "best_score": 0.536,
     "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
     "higher_is_better": true,
-    "observed": "2026-12-11"
+    "observed": "2026-12-12"
   },
   "entries": {
     "used_today": 1,
     "daily_limit": 5,
     "total": 121,
-    "observed": "2026-12-11"
+    "observed": "2026-12-12"
   },
   "running": [
-    "Kaggle is scoring a validated leaderboard entry."
+    "Kaggle is saving two notebook versions for leaderboard submission."
   ],
   "next": [
-    "Prepare the next validated challenger for a leaderboard save."
+    "Verify each saved version and submit it. Compare both scores with 0.536."
   ]
 }
