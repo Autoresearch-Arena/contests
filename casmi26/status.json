@@ -4,7 +4,7 @@
   "title": "CASMI 2026: Molecule ID From Mass Spectra",
   "state": "live",
   "updated": "2026-12-12",
-  "headline": "Our best score is 0.536. The last four entries gained in local tests and fell on the public board.",
+  "headline": "Our best score is 0.536. Kaggle accepted two new entries. One keeps every first guess and one can replace it when several models agree.",
   "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
   "deadline": "2026-12-14",
   "board": {
@@ -16,15 +16,15 @@
     "observed": "2026-12-12"
   },
   "entries": {
-    "used_today": 1,
+    "used_today": 2,
     "daily_limit": 5,
-    "total": 121,
+    "total": 123,
     "observed": "2026-12-12"
   },
   "running": [
-    "Kaggle is saving two notebook versions for leaderboard submission."
+    "Kaggle is scoring both new entries."
   ],
   "next": [
-    "Verify each saved version and submit it. Compare both scores with 0.536."
+    "Compare both scores with 0.536. Check whether the changes that helped on past examples held up on new molecules."
   ]
 }
