@@ -4,12 +4,12 @@
   "title": "CASMI 2026: Molecule ID From Mass Spectra",
   "state": "live",
   "updated": "2026-12-13",
-  "headline": "Keeping the first guess tied our best score of 0.536. The broader model scored 0.506 despite winning all three local comparisons.",
+  "headline": "Our best score is 0.536. The next entry searches for missing structures while preserving the first five guesses.",
   "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
   "deadline": "2026-12-14",
   "board": {
-    "rank": 248,
-    "of": 7351,
+    "rank": 259,
+    "of": 7356,
     "best_score": 0.536,
     "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
     "higher_is_better": true,
@@ -21,8 +21,10 @@
     "total": 123,
     "observed": "2026-12-13"
   },
-  "running": [],
+  "running": [
+    "Kaggle is saving the fingerprint search notebook for submission."
+  ],
   "next": [
-    "Keep the 0.536 result as the benchmark. Look for natural products from a new source that were absent from training."
+    "Check the saved predictions and submit the verified version."
   ]
 }
