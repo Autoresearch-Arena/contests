@@ -67,8 +67,8 @@
         "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
         "deadline": "2026-12-14",
         "board": {
-          "rank": 271,
-          "of": 7369,
+          "rank": 277,
+          "of": 7384,
           "best_score": 0.536,
           "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
           "higher_is_better": true,
@@ -81,10 +81,10 @@
           "observed": "2026-12-14"
         },
         "running": [
-          "The fingerprint search entry is awaiting a score."
+          "Fingerprint search is awaiting a score. Kaggle has accepted two more notebooks for saving."
         ],
         "next": [
-          "Compare its public score with the original 0.536 blend."
+          "Verify and submit both saved versions. Prepare the individual scan and library search entries."
         ]
       },
       "note": null
