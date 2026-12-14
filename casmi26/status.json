@@ -4,27 +4,27 @@
   "title": "CASMI 2026: Molecule ID From Mass Spectra",
   "state": "live",
   "updated": "2026-12-14",
-  "headline": "Our best score is 0.536. Kaggle accepted a new entry that searches for missing molecules while keeping the first five guesses.",
+  "headline": "Our best public score is 0.536. Kaggle has accepted two of our last four entries.",
   "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
   "deadline": "2026-12-14",
   "board": {
-    "rank": 277,
-    "of": 7384,
+    "rank": 281,
+    "of": 7392,
     "best_score": 0.536,
     "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
     "higher_is_better": true,
     "observed": "2026-12-14"
   },
   "entries": {
-    "used_today": 1,
+    "used_today": 3,
     "daily_limit": 5,
-    "total": 124,
+    "total": 126,
     "observed": "2026-12-14"
   },
   "running": [
-    "Fingerprint search is awaiting a score. Kaggle has accepted two more notebooks for saving."
+    "Three submissions are awaiting scores. The PubChem and ISDB notebooks are in the GPU queue."
   ],
   "next": [
-    "Verify and submit both saved versions. Prepare the individual scan and library search entries."
+    "Verify and send both remaining versions. Keep the two finalist places open to higher scores."
   ]
 }
