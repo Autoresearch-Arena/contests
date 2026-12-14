@@ -62,29 +62,29 @@
         "contest": "casmi26",
         "title": "CASMI 2026: Molecule ID From Mass Spectra",
         "state": "live",
-        "updated": "2026-12-13",
-        "headline": "Our best score is 0.536. The next entry searches for missing structures while preserving the first five guesses.",
+        "updated": "2026-12-14",
+        "headline": "Our best score is 0.536. Kaggle accepted a new entry that searches for missing molecules while keeping the first five guesses.",
         "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
         "deadline": "2026-12-14",
         "board": {
-          "rank": 259,
-          "of": 7356,
+          "rank": 271,
+          "of": 7369,
           "best_score": 0.536,
           "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
           "higher_is_better": true,
-          "observed": "2026-12-13"
+          "observed": "2026-12-14"
         },
         "entries": {
-          "used_today": 0,
+          "used_today": 1,
           "daily_limit": 5,
-          "total": 123,
-          "observed": "2026-12-13"
+          "total": 124,
+          "observed": "2026-12-14"
         },
         "running": [
-          "Kaggle is saving the fingerprint search notebook for submission."
+          "The fingerprint search entry is awaiting a score."
         ],
         "next": [
-          "Check the saved predictions and submit the verified version."
+          "Compare its public score with the original 0.536 blend."
         ]
       },
       "note": null
