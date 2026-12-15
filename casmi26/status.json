@@ -2,15 +2,15 @@
   "schema": "contest-status/1",
   "contest": "casmi26",
   "title": "CASMI 2026: Molecule ID From Mass Spectra",
-  "state": "live",
+  "state": "closed",
   "updated": "2026-12-14",
-  "headline": "Our best is 0.536. Removing the forced second choice scored 0.525.",
+  "headline": "Preliminary private result of 0.373, ranked 872 of 7,425. Twelve-Model Tail was our stronger finalist.",
   "kaggle_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
   "deadline": "2026-12-14",
   "board": {
-    "rank": 309,
-    "of": 7420,
-    "best_score": 0.536,
+    "rank": 872,
+    "of": 7425,
+    "best_score": 0.373,
     "metric": "MRR@25 (mean reciprocal rank of the first correct molecule, top 25)",
     "higher_is_better": true,
     "observed": "2026-12-14"
@@ -22,9 +22,9 @@
     "observed": "2026-12-14"
   },
   "running": [
-    "Kaggle is scoring the scan, PubChem and ISDB entries."
+    "Two unselected submissions are still scoring."
   ],
   "next": [
-    "Both finalists are selected. Check their private scores when Kaggle releases them."
+    "Check the verified standings when Kaggle finalizes results."
   ]
 }
