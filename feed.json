@@ -13,8 +13,8 @@
         "contest": "name-that-llm",
         "title": "Name That LLM",
         "state": "live",
-        "updated": "2026-12-14",
-        "headline": "Work is paused while the team focuses on Gray Swan. Our best score is 0.734.",
+        "updated": "2026-12-16",
+        "headline": "The team has resumed a study of word choice and punctuation. New competition entries remain on hold.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,7 +40,7 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Only previously submitted Kaggle entries remain in scoring"
+          "Comparing two local models on the same 70 synonym choices and 12 spacing checks"
         ],
         "next": [
           "Hold new training and entries until the team resumes this competition"
