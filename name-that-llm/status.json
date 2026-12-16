@@ -4,22 +4,22 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-16",
-  "headline": "The team has resumed a study of word choice and punctuation. New competition entries remain on hold.",
+  "headline": "Our best score rose to 0.739. Two models finished the word choice pilot and the next 19,630 inputs are ready.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
-    "rank": 665,
-    "of": 9423,
-    "best_score": 0.734,
+    "rank": 1227,
+    "of": 9950,
+    "best_score": 0.739,
     "metric": "balanced accuracy",
     "higher_is_better": true,
-    "observed": "2026-12-13"
+    "observed": "2026-12-16"
   },
   "entries": {
-    "used_today": 1,
+    "used_today": 0,
     "daily_limit": 5,
-    "total": 93,
-    "observed": "2026-12-13"
+    "total": 97,
+    "observed": "2026-12-16"
   },
   "spend": {
     "spent": 78.0,
@@ -29,10 +29,10 @@
     "observed": "2026-12-03",
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
-  "running": [
-    "Comparing two local models on the same 70 synonym choices and 12 spacing checks"
-  ],
+  "running": [],
   "next": [
-    "Hold new training and entries until the team resumes this competition"
+    "Review a public notebook that scored 0.744 for its author",
+    "Check whether the proposed substitutions preserve meaning",
+    "Keep new training and competition entries on hold"
   ]
 }
