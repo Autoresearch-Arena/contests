@@ -40,12 +40,12 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Jethro is scoring outside answers with the original models.",
-          "Cletus is testing three ways of giving Kimi the same passage."
+          "Jethro is measuring GLM word probabilities on outside questions.",
+          "Cletus is comparing three ways of giving Kimi a passage."
         ],
         "next": [
-          "Compare 0.75615 and 0.76358 on 997 answers from 436 questions.",
-          "Test word choice on 4,776 matched Claude answers."
+          "Compare the original and improved rules on outside questions.",
+          "Test how changing a single word affects our trained 27B on 43,152 choices."
         ]
       },
       "note": null
