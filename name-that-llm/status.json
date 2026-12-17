@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-17",
-  "headline": "The Fable and GLM comparison fixed one answer and lost none at home, with unchanged outside accuracy. Retain 0.77839 as the reference.",
+  "headline": "The subject and style combination gained one correct answer at home and one outside. Keep 0.77839 as the reference.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,11 +30,11 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Cletus passed the earlier failure point on the single-answer run. Its CPU is testing whether writer evidence before a word helps interpret the next choice.",
-    "Jethro is past Kimi checkpoint 24 on balanced questions."
+    "Cletus is measuring 27B corrections directly from text after completing the instruction comparison.",
+    "Jethro passed checkpoint 40 on Kimi and is also checking seven trained models in stages."
   ],
   "next": [
-    "Measure the fixed Fable and GLM comparison on the balanced sample.",
-    "Compare writer directions with random and deliberately shifted controls."
+    "Repeat the fixed subject comparison on 516 balanced questions.",
+    "Verify the corrected repeats before grading the outside instruction comparison."
   ]
 }
