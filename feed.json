@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-17",
-        "headline": "Our 0.75615 recipe gained 0.03507 on outside questions over the earlier six models. The two data sources differ too much to forecast our private score.",
+        "headline": "Our lower-cost tests reached 0.75690 and 0.75615 at home. The full 0.75615 recipe gained 0.03507 over the original six models on outside questions.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,8 +40,8 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Jethro finished the first GLM Flash section and started the second",
-          "Cletus is preparing the 27B comparison of alternate next words"
+          "Cletus is scoring real and alternate words after the same opening",
+          "Jethro is comparing two instructions with both GLMs"
         ],
         "next": [
           "Compare word choices with the internal changes that make the same writing more likely",
