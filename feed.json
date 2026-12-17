@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-17",
-        "headline": "Learning from shared training questions scored 0.760 at home, up 11 answers from 0.756. The outside test is still running.",
+        "headline": "Kimi\u2019s response to changed instructions and matched training reached 0.76358 at home, up 20 answers. The full outside comparison continues.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,12 +40,12 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Jethro is scoring outside passages with Kimi and checking a new instruction.",
-          "Cletus is comparing three ways of presenting the same 2,699 passages to Kimi."
+          "Jethro is scoring outside answers with the original models.",
+          "Cletus is testing three ways of giving Kimi the same passage."
         ],
         "next": [
-          "Check both recipes on the 997 outside answers.",
-          "Test what carries over to the separate 834-answer set for 12 writers."
+          "Compare 0.75615 and 0.76358 on 997 answers from 436 questions.",
+          "Test word choice on 4,776 matched Claude answers."
         ]
       },
       "note": null
