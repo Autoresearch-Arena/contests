@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-17",
-        "headline": "The subject and style combination gained one correct answer at home and one outside. Keep 0.77839 as the reference.",
+        "headline": "Kaggle accepted our independent entry 60028678 at 16:45 Eastern. Score pending. The previous public best is 0.739.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,12 +40,12 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Cletus is measuring 27B corrections directly from text after completing the instruction comparison.",
-          "Jethro passed checkpoint 40 on Kimi and is also checking seven trained models in stages."
+          "Cletus is testing answer representations with the question job queued again.",
+          "Jethro is measuring both Kimi contexts on the second outside set."
         ],
         "next": [
-          "Repeat the fixed subject comparison on 516 balanced questions.",
-          "Verify the corrected repeats before grading the outside instruction comparison."
+          "Check submission 60028678 for the score or execution error.",
+          "Grade the balanced second set separately."
         ]
       },
       "note": null
