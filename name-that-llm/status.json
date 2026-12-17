@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-17",
-  "headline": "Kaggle accepted ATLAS Contrast as 60031217 at 18:22 Eastern. All four entries were pending.",
+  "headline": "Kaggle accepted Independent Residual v1 as 60032169 at 18:54 Eastern. All five scores were pending.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,11 +30,11 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Cletus completed the first Flash segment for the balanced comparison.",
-    "Jethro has finished Kimi. Its GPU is shared with another project."
+    "Cletus is finishing GLM Flash before the full GLM run.",
+    "The Mini is measuring more alternatives for the fresh comparison."
   ],
   "next": [
-    "Record the four scores when Kaggle finishes.",
-    "Grade GLM and Kimi on the balanced collection."
+    "Follow the five submission references.",
+    "Measure the 395 eligible first-panel cases as the remaining likelihoods arrive."
   ]
 }
