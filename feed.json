@@ -40,12 +40,12 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Cletus is extending the alternate word comparison to sixteen choices",
-          "Jethro has finished four of six GLM Flash sections"
+          "Cletus is measuring internal 27B signals",
+          "Jethro completed Flash and 14 full GLM sections"
         ],
         "next": [
-          "Measure the internal changes that increase word probabilities",
-          "Test what the trained 27B retains before its final writer decision"
+          "Compare inferred tasks against generic instructions",
+          "Repeat the gradient test on the larger instruction model"
         ]
       },
       "note": null
