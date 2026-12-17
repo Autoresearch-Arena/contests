@@ -34,7 +34,7 @@
     "Cletus is comparing three ways of giving Kimi a passage."
   ],
   "next": [
-    "Compare the original and improved rules on outside questions.",
-    "Test how changing a single word affects our trained 27B on 43,152 choices."
+    "Check how much of the home gain transfers to fresh questions.",
+    "Compare likely writing assignments against a generic instruction on 3,696 passages."
   ]
 }
