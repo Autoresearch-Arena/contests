@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-17",
-  "headline": "Our lower-cost tests reached 0.75690 and 0.75615 at home. The full 0.75615 recipe gained 0.03507 over the original six models on outside questions.",
+  "headline": "Comparing all 18 writers with internal gradients reached 0.76913 at home, two answers ahead of 0.76839. Outside checks are queued.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,11 +30,11 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Cletus is measuring internal 27B signals",
-    "Jethro completed Flash and 14 full GLM sections"
+    "Cletus is saving individual word representations from four 27B layers.",
+    "Jethro is recording probabilities for 512 groups of 485 vocabulary items."
   ],
   "next": [
-    "Compare inferred tasks against generic instructions",
-    "Repeat the gradient test on the larger instruction model"
+    "Check both gradient approaches and the smaller middle-layer model on outside answers.",
+    "Measure the accuracy and cost of running the three trained 27B models selectively."
   ]
 }
