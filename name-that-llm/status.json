@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-16",
-  "headline": "Our best score rose to 0.739. Two models finished the word choice pilot and the next 19,630 inputs are ready.",
+  "headline": "Our blend scored 0.756 at home, up 50 answers from 0.738. Our best public score remains 0.739.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -29,10 +29,12 @@
     "observed": "2026-12-03",
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
-  "running": [],
+  "running": [
+    "Jethro is testing how our trained model changes its mind as it reads.",
+    "Cletus is comparing three ways of formatting the same passages for Kimi."
+  ],
   "next": [
-    "Review a public notebook that scored 0.744 for its author",
-    "Check whether the proposed substitutions preserve meaning",
-    "Keep new training and competition entries on hold"
+    "Check whether the gains hold on fresh questions.",
+    "Measure how much of the new blend we can run within the time limit."
   ]
 }
