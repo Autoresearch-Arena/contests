@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-17",
-        "headline": "Kaggle accepted our independent entry 60028678 at 16:45 Eastern. Score pending. The previous public best is 0.739.",
+        "headline": "Submission 60028678 is pending. The 90% candidate saved 366, 371, 425, 446 and 447 correct on the first outside sample.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,12 +40,12 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Cletus is testing answer representations with the question job queued again.",
-          "Jethro is measuring both Kimi contexts on the second outside set."
+          "Cletus is measuring the shared Qwen evidence.",
+          "Jethro is processing the balanced Kimi sample."
         ],
         "next": [
-          "Check submission 60028678 for the score or execution error.",
-          "Grade the balanced second set separately."
+          "Check the GPU replay and the balanced comparison.",
+          "Review the first live score and timing before the next entry."
         ]
       },
       "note": null
