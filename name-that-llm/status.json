@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-17",
-  "headline": "Flash rhythm alone got 175 of 300 official answers right but only 78 of 170 and 54 of 112 on the outside sets.",
+  "headline": "Kaggle accepted ATLAS Contrast as 60031217 at 18:22 Eastern. All four entries were pending.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -16,10 +16,10 @@
     "observed": "2026-12-16"
   },
   "entries": {
-    "used_today": 0,
+    "used_today": 4,
     "daily_limit": 5,
-    "total": 97,
-    "observed": "2026-12-16"
+    "total": 101,
+    "observed": "2026-12-17"
   },
   "spend": {
     "spent": 78.0,
@@ -30,11 +30,11 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Jethro is finishing the balanced Kimi comparison.",
-    "Cletus has completed seven batches of recovered questions."
+    "Cletus completed the first Flash segment for the balanced comparison.",
+    "Jethro has finished Kimi. Its GPU is shared with another project."
   ],
   "next": [
-    "Test the recovered questions on the Flash and GPT pairs.",
-    "Repeat cadence grading when the complete balanced predictions arrive."
+    "Record the four scores when Kaggle finishes.",
+    "Grade GLM and Kimi on the balanced collection."
   ]
 }
