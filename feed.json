@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-17",
-        "headline": "Selective Kimi scoring saved 21% of answer tokens at home and 16% outside",
+        "headline": "Focusing the final comparison on close calls lost 23 answers at home. The next model learns writer-specific next-word probabilities.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,12 +40,12 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Jethro is processing references for the balanced test.",
-          "Cletus is measuring Qwen attention and feedforward channels."
+          "Cletus is scoring Qwen without the generic instruction.",
+          "Jethro is processing the balanced Kimi comparison."
         ],
         "next": [
-          "Compare the two Kimi policies on 516 outside questions.",
-          "Verify Gemma full-model probabilities before scoring."
+          "Compare spherical scoring with log likelihood.",
+          "Train the 9B word model on the official training questions and evaluate the fixed outside sample."
         ]
       },
       "note": null
