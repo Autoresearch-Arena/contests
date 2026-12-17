@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-17",
-        "headline": "Submission 60028678 is pending. The 90% candidate saved 366, 371, 425, 446 and 447 correct on the first outside sample.",
+        "headline": "Flash rhythm alone got 175 of 300 official answers right but only 78 of 170 and 54 of 112 on the outside sets.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,12 +40,12 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Cletus is measuring the shared Qwen evidence.",
-          "Jethro is processing the balanced Kimi sample."
+          "Jethro is finishing the balanced Kimi comparison.",
+          "Cletus has completed seven batches of recovered questions."
         ],
         "next": [
-          "Check the GPU replay and the balanced comparison.",
-          "Review the first live score and timing before the next entry."
+          "Test the recovered questions on the Flash and GPT pairs.",
+          "Repeat cadence grading when the complete balanced predictions arrive."
         ]
       },
       "note": null
