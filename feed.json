@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-17",
-        "headline": "The 0.77173 home candidate gained three correct on 997 outside answers. The improvement over 0.75615 remains uncertain.",
+        "headline": "GPT 5.6 word choices lifted home accuracy to 0.77839 and the first outside sample to 0.53640. The outside gain remains uncertain.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,12 +40,12 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Cletus is measuring instruction changes with smaller batches.",
-          "Jethro is testing memory use and precision on 493 answers."
+          "Cletus has saved nine chunks of instruction measurements.",
+          "Jethro is computing the balanced sample\u2019s gradients."
         ],
         "next": [
-          "Check instruction effects on held-out questions.",
-          "Measure gradient and vocabulary gains on a second, balanced sample."
+          "Check the GPT 5.6 comparison in FP16 and on the balanced sample.",
+          "Evaluate Gemma 4 against the Qwen control."
         ]
       },
       "note": null
