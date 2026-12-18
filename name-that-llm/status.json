@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-18",
-  "headline": "V8 gained 47 hits at full coverage on the two complete replays. Local v9 retained completed 27B rows after a forced worker timeout.",
+  "headline": "The 9B final state lost 14 official answers and four on first plus balanced. V10 missed 149 outside answers despite unanimous opening votes.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -16,9 +16,9 @@
     "observed": "2026-12-18"
   },
   "entries": {
-    "used_today": 2,
+    "used_today": 3,
     "daily_limit": 5,
-    "total": 104,
+    "total": 105,
     "observed": "2026-12-18"
   },
   "spend": {
@@ -30,10 +30,10 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Cletus is scoring Colton word choices before the 9B runs.",
-    "Jethro has the first public run active and Kimi in its GPU queue."
+    "Cletus continues the 9B pass and Jethro continues CPU public scoring.",
+    "The Mini will grade the trained scores against v10 after seed 29 and again after three seeds."
   ],
   "next": [
-    "Check Colton final results and Kaggle submission 60057512."
+    "Check the separate Kirderf test and submission 60057512."
   ]
 }
