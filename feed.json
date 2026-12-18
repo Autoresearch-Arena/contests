@@ -14,22 +14,22 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-18",
-        "headline": "The 27B batching test preserved all 997 winners. Native Window needs 252 calls in the two replays instead of 296.",
+        "headline": "Kaggle accepted Native Choice v3 as 60057512 at 05:43 Eastern. Score pending. Two submissions left today.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
-          "rank": 1227,
-          "of": 9950,
+          "rank": 1679,
+          "of": 10198,
           "best_score": 0.739,
           "metric": "balanced accuracy",
           "higher_is_better": true,
-          "observed": "2026-12-16"
+          "observed": "2026-12-18"
         },
         "entries": {
-          "used_today": 4,
+          "used_today": 2,
           "daily_limit": 5,
-          "total": 101,
-          "observed": "2026-12-17"
+          "total": 104,
+          "observed": "2026-12-18"
         },
         "spend": {
           "spent": 78.0,
@@ -40,11 +40,11 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Cletus is evaluating 372 answers to 31 separate questions, with Kimi memory checks queued.",
-          "Jethro has processed the first 14 layers of the balanced set."
+          "Cletus is working on the close Qwen comparisons ahead of the balanced word-choice repeat.",
+          "Jethro is extracting the third set of 14B layers."
         ],
         "next": [
-          "Compare public gains on the 31 questions and finish the independent Kimi checks."
+          "Check the official score, including the submission page if the score is blank. Check the third set against all six opening votes."
         ]
       },
       "note": null
