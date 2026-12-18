@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-18",
-        "headline": "Context alignment improved standalone official recall by 0.1344 against the displaced control. It lost four answers when added to v17.",
+        "headline": "The unused token features gained seven outside but cost 15 official answers. Kaggle v4 remains pending.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,11 +40,11 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Cletus passed 205312 cached passages and is fitting the first larger choice models.",
-          "Jethro completed Colton layer 75. Kaggle v4 remains pending."
+          "Cletus is training version specialists and collecting token scores.",
+          "Jethro is scoring Jessie with the public model."
         ],
         "next": [
-          "Evaluate the larger choice comparison and look for evidence that changes the winning writer consistently."
+          "Compare each specialist with the same training seed and evaluate the longer lexical run."
         ]
       },
       "note": null
