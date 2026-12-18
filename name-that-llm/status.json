@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-17",
-  "headline": "All 60 first-set Qwen Max answers came from the September 2 version. Triangle got 11 right and ranked 16 in its top three.",
+  "headline": "The GLM gain held at both precisions on the first outside set. A narrower gate retained two extra correct answers on each set at about 48 minutes of estimated extra forward work.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,10 +30,9 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "The Mini is scoring the new public Qwen model and finishing ATLAS.",
-    "Both Sparks are occupied by other jobs. The full GLM pass can resume on either."
+    "Public Qwen is scoring on the Mini and both Spark GLM workers are active in the queue."
   ],
   "next": [
-    "Check each submitted score and repeat the writer tests after the second GLM pass."
+    "Check the remaining experiments and the scores of all six pending entries."
   ]
 }
