@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-18",
-        "headline": "Cletus reached all eighteen writers. The matched training test gained three outside and lost seven at home.",
+        "headline": "The submitted v4 remains pending. Always taking the public GPT-5.6 choice would lose 29 correct answers across 5960 development passages.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,12 +40,11 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Cletus continues to 272105 rows.",
-          "Jethro is measuring Kimi on Colton.",
-          "Kaggle is scoring entry 60057512."
+          "Cletus continues the 9B cache and Jethro continues Colton Kimi.",
+          "The Jessie evaluation stays separate."
         ],
         "next": [
-          "Repeat all three comparisons on the completed training pool."
+          "Check the frozen comparisons and Kaggle receipt as they finish."
         ]
       },
       "note": null
