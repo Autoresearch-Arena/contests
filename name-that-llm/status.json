@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-18",
-  "headline": "The combined candidate gained four to eleven answers against first-panel submission proxies. Every paired interval included zero.",
+  "headline": "The late public change tied Triangle at 457 on first and gained 20 on balanced. Removing the Claude collection reversed the equal-writer result.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,9 +30,9 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Cletus started GLM segment 16. Both Sparks are checking four-bit precision. First panel Qwen14V5 is running."
+    "Cletus is running Union's 8B classifier in FP16. Jethro is checking four-bit transitions. Two submissions remain pending."
   ],
   "next": [
-    "Measure both panels with Qwen14V5. Compare the native and full opening effects before another entry."
+    "Grade the measured 40 percent native blend against the same submission proxy."
   ]
 }
