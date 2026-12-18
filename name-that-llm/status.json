@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-18",
-  "headline": "Kimi can save a projected 31 minutes in some larger cases. Wider native coverage still risks displacing more valuable public calls.",
+  "headline": "Passage length alone cannot account for the Kimi and Qwen Max gap. The deficit already appears in the six opening votes.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,10 +30,9 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Cletus is measuring context on the official passages.",
-    "Jethro is finishing the first outside attention set."
+    "Cletus continues context measurements and Jethro is on new2 attention."
   ],
   "next": [
-    "Validate combined Kimi execution with the packaged controller and its intermediate saves."
+    "Check writer-specific task and style differences before changing how Kimi and Qwen Max are scored."
   ]
 }
