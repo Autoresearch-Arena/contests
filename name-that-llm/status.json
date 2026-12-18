@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-17",
-  "headline": "The GLM gain held at both precisions on the first outside set. A narrower gate retained two extra correct answers on each set at about 48 minutes of estimated extra forward work.",
+  "headline": "The combined replay gained 74 official and 15 outside answers versus the 0.75615 recipe. Neither new correction recovered confident Triangle errors.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,9 +30,10 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Public Qwen is scoring on the Mini and both Spark GLM workers are active in the queue."
+    "Cletus finished segment eight of nineteen. Both Sparks await GPU availability for the remaining measurements.",
+    "The Pub27 leaderboard entry is still pending."
   ],
   "next": [
-    "Check the remaining experiments and the scores of all six pending entries."
+    "Test the fixed ordinary adjustment on the second set and compare with the live Kaggle outcomes."
   ]
 }
