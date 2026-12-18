@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-18",
-  "headline": "Question controls added 35 correct development answers but cost five official answers at half weight. Fitting on official questions preferred no added vote.",
+  "headline": "Pub27 Contrast scored 0.738, up 0.013 on ATLAS Contrast and 0.001 below our best.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,11 +30,10 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Jethro is scoring the third set with our 14B on CPU.",
-    "Cletus is on full GLM after Flash."
+    "First 25 still led in the partial simulations. Four opening votes remain approximate.",
+    "Jethro is running 14B and Cletus is scoring GLM. The batch test follows the public votes."
   ],
   "next": [
-    "Verify that GLM reuses partially downloaded weights.",
-    "Read the independent 14B and full comparisons as results arrive."
+    "Verify all ten votes and the larger batches before choosing another entry."
   ]
 }
