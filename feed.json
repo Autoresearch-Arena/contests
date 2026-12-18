@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-18",
-        "headline": "Kaggle v3 is pending. The first additional Claude test lost one on Kirderf18.",
+        "headline": "Rank changes across layers gained two official answers. Runs of surprising words lost five. No candidate change.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,11 +40,11 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Cletus is collecting the third sample before new2.",
-          "Jethro completed the depth measurements and loaded Qwen14 to measure attention."
+          "Cletus is finishing the outside sets and Jethro is measuring attention.",
+          "Submission 60057512 remains pending."
         ],
         "next": [
-          "Check the fixed Claude and token weights on third and new2."
+          "Compare both external question sets with the fixed official estimates. Keep the earlier GLM save and Claude adjustment separate."
         ]
       },
       "note": null
