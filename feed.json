@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-18",
-        "headline": "On 5960 development answers the revised public vote gained 11 correct and the Luna versus Sol correction added six more. Kaggle v4 remains pending.",
+        "headline": "Context alignment improved standalone official recall by 0.1344 against the displaced control. It lost four answers when added to v17.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,11 +40,11 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Cletus has cached 188416 answers and the full repeat is queued.",
-          "Jethro is loading Colton Kimi weights."
+          "Cletus passed 205312 cached passages and is fitting the first larger choice models.",
+          "Jethro completed Colton layer 75. Kaggle v4 remains pending."
         ],
         "next": [
-          "Check the final calibration and runtime before committing scarce entry time."
+          "Evaluate the larger choice comparison and look for evidence that changes the winning writer consistently."
         ]
       },
       "note": null
