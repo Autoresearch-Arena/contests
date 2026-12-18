@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-18",
-  "headline": "The closing change gained 14 hits on 1994 outside answers. Four remained after removing the largest publisher.",
+  "headline": "The combined candidate gained four to eleven answers against first-panel submission proxies. Every paired interval included zero.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,10 +30,9 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "The balanced joint comparison awaits the GLM bank.",
-    "All four Spark CPU jobs remain live."
+    "Cletus started GLM segment 16. Both Sparks are checking four-bit precision. First panel Qwen14V5 is running."
   ],
   "next": [
-    "Compare changes on the original four-bit weights with the unprotected jump."
+    "Measure both panels with Qwen14V5. Compare the native and full opening effects before another entry."
   ]
 }
