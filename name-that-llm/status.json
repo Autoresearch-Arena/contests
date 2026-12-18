@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-17",
-  "headline": "Extra GPT votes fixed one and broke six with e162 on 608 outside answers. The Kimi extension fixed one without a loss.",
+  "headline": "On 997 first-panel answers e162 gained 21 correct early but lost 11 on the fixed Triangle result.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,9 +30,9 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "The Mini resumed at 608. Both Sparks are reading 997 answers each with e162 on the BF16 base."
+    "Jethro started the within-passage test. Cletus is finishing the balanced panel."
   ],
   "next": [
-    "Check the 105 additional questions and the separate balanced panel before promoting GPT."
+    "Compare the second panel and the four-bit run before submitting another version."
   ]
 }
