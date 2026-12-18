@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-18",
-        "headline": "The 9B final state lost 14 official answers and four on first plus balanced. V10 missed 149 outside answers despite unanimous opening votes.",
+        "headline": "V11 fixed 62 and lost 14 against v3 on the two main outside sets. On 385 matched passages it fixed nine and lost one.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,11 +40,10 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Cletus continues the 9B pass and Jethro continues CPU public scoring.",
-          "The Mini will grade the trained scores against v10 after seed 29 and again after three seeds."
+          "Both Sparks continue reduced precision scoring. Cletus is finishing the Claude sequence comparison and computing 9B features."
         ],
         "next": [
-          "Check the separate Kirderf test and submission 60057512."
+          "Check Kaggle submission 60057512 and all three Claude sequence seeds."
         ]
       },
       "note": null
