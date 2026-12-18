@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-18",
-  "headline": "Native Dual fixed 64 answers and lost 32 on 1994 development answers. The pooled gain was 0.01914 and the first set slipped 0.00134.",
+  "headline": "The new repetition signal fixed 12 and lost 20 official answers at quarter weight. Restricting it to siblings fixed 22 and lost 49.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,10 +30,10 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Cletus has finished 18 of 19 GLM segments and will run the third Qwen comparison when its six votes arrive.",
-    "Jethro is continuing 14B CPU work."
+    "Cletus completed 14B and is reading its 27B weights.",
+    "The independent token finish is queued for both newer panels without waiting for Kimi."
   ],
   "next": [
-    "Check whether the gain persists on the third set with both Kimi contexts, final Qwen and early stopping."
+    "Compare our Qwen finish, the public sibling adjustment and their combination with the same opening."
   ]
 }
