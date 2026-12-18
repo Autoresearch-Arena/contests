@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-18",
-        "headline": "The paired Flash model ranked 261 of 400 development pairs correctly but added no repeatable advantage to our independent predictions.",
+        "headline": "Question controls added 35 correct development answers but cost five official answers at half weight. Fitting on official questions preferred no added vote.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,12 +40,12 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Cletus is measuring token probabilities for the third collection.",
-          "Jethro is computing CPU scores while another job holds the GPU."
+          "Jethro is scoring the third set with our 14B on CPU.",
+          "Cletus is on full GLM after Flash."
         ],
         "next": [
-          "Keep the token models for comparison and leave the active entry unchanged.",
-          "Test independent evidence for GPT and Claude decisions."
+          "Verify that GLM reuses partially downloaded weights.",
+          "Read the independent 14B and full comparisons as results arrive."
         ]
       },
       "note": null
