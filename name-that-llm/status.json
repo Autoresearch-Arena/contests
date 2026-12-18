@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-17",
-  "headline": "Residual scored 454 of 997 and Triangle 457 with every requested comparison measured locally. The December 16 recipe scored 445.",
+  "headline": "Models trained on 138715 matched answers lost ground on both evaluations. The existing Triangle remains ahead.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,10 +30,11 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Cletus saved six full GLM segments and waits for the GPU. Jethro has completed Kimi and is occupied.",
-    "Five Kaggle entries await scores. The Mini has measured eight writers across both collections."
+    "Five Kaggle entries await scoring.",
+    "The Mini continues likelihood measurements while the Sparks share time with other work."
   ],
   "next": [
-    "Grade the separate balanced collection when ready and compare with public scores."
+    "Check the second set of 997 passages when GLM finishes.",
+    "Record scores as they arrive."
   ]
 }
