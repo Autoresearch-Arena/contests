@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-18",
-  "headline": "Before the last word pass v7 gained 37 answers versus v3 with full public calls. The final word pass raised the gain to 46.",
+  "headline": "V8 gained 47 hits at full coverage on the two complete replays. Local v9 retained completed 27B rows after a forced worker timeout.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,10 +30,10 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Cletus is evaluating the 740 Colton answers. Jethro is running the 27B CPU comparison.",
-    "The v3 submission is pending."
+    "Cletus is scoring Colton word choices before the 9B runs.",
+    "Jethro has the first public run active and Kimi in its GPU queue."
   ],
   "next": [
-    "Keep the staged Kimi deadline rule for now and evaluate the independent Colton questions."
+    "Check Colton final results and Kaggle submission 60057512."
   ]
 }
