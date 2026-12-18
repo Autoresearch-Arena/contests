@@ -14,19 +14,19 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-18",
-        "headline": "Kimi added one net outside hit to the pair. Cletus has the 27B generic and reconstructed request comparison queued.",
+        "headline": "Kaggle v4 is pending at 18:48 Eastern. The 0.754 tie has grown from two teams to 117 since last night.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
-          "rank": 1679,
-          "of": 10198,
+          "rank": 1849,
+          "of": 10299,
           "best_score": 0.739,
           "metric": "balanced accuracy",
           "higher_is_better": true,
           "observed": "2026-12-18"
         },
         "entries": {
-          "used_today": 3,
+          "used_today": 4,
           "daily_limit": 5,
           "total": 105,
           "observed": "2026-12-18"
@@ -40,11 +40,10 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Cletus is evaluating 155 Kimi passages. Jethro reached checkpoint 44 on the third sample.",
-          "Kaggle v4 remains pending."
+          "Jethro is measuring Kimi and has the GPU storage check queued. Cletus has the paired 27B work queued after earlier jobs."
         ],
         "next": [
-          "Measure the 27B request effect against generic on identical training and evaluation passages."
+          "Compare token weighting against displaced evidence and the unchanged lexical vote."
         ]
       },
       "note": null
