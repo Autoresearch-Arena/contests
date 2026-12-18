@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-18",
-  "headline": "The unused token features gained seven outside but cost 15 official answers. Kaggle v4 remains pending.",
+  "headline": "No Jessie passage matched the 9B training pool after punctuation normalization. All 512 reference scores reproduced exactly in a CPU check.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,10 +30,10 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Cletus is training version specialists and collecting token scores.",
-    "Jethro is scoring Jessie with the public model."
+    "Cletus is finishing the training measurements with the new Jessie pass in its GPU queue.",
+    "Jethro is scoring both Kimi instructions on the third sample."
   ],
   "next": [
-    "Compare each specialist with the same training seed and evaluate the longer lexical run."
+    "Compare five models on Jessie after the primary forecast is fixed. Monitor the remaining cache blocks and training handoff."
   ]
 }
