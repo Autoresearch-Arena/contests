@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-18",
-        "headline": "Rank changes across layers gained two official answers. Runs of surprising words lost five. No candidate change.",
+        "headline": "Kimi can save a projected 31 minutes in some larger cases. Wider native coverage still risks displacing more valuable public calls.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,11 +40,11 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Cletus is finishing the outside sets and Jethro is measuring attention.",
-          "Submission 60057512 remains pending."
+          "Cletus is measuring context on the official passages.",
+          "Jethro is finishing the first outside attention set."
         ],
         "next": [
-          "Compare both external question sets with the fixed official estimates. Keep the earlier GLM save and Claude adjustment separate."
+          "Validate combined Kimi execution with the packaged controller and its intermediate saves."
         ]
       },
       "note": null
