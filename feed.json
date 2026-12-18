@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-18",
-        "headline": "Kaggle accepted Native Choice v3 as 60057512 at 05:43 Eastern. Score pending. Two submissions left today.",
+        "headline": "The new local candidate got 1098 of 1994 correct against 1074 for version 3. On 385 close matches it fixed four and lost one.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,11 +40,12 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Cletus is working on the close Qwen comparisons ahead of the balanced word-choice repeat.",
-          "Jethro is extracting the third set of 14B layers."
+          "Cletus completed the opening on 874 fresh answers and is scoring the public model.",
+          "Jethro continues the third depth test.",
+          "Kaggle submission 60057512 is pending."
         ],
         "next": [
-          "Check the official score, including the submission page if the score is blank. Check the third set against all six opening votes."
+          "Grade the fixed family baseline and earlier rules on new2."
         ]
       },
       "note": null
