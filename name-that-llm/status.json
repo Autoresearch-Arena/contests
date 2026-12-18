@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-18",
-  "headline": "No Jessie passage matched the 9B training pool after punctuation normalization. All 512 reference scores reproduced exactly in a CPU check.",
+  "headline": "A stronger public closing score only for Claude gained five on first and lost one on balanced. The other five development samples broke even together.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,10 +30,10 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Cletus is finishing the training measurements with the new Jessie pass in its GPU queue.",
-    "Jethro is scoring both Kimi instructions on the third sample."
+    "Cletus finished the third Qwen pass and Colton supplements and started Jessie feature extraction.",
+    "Jethro has verified Kimi file 24 of 94. Kaggle v4 is pending."
   ],
   "next": [
-    "Compare five models on Jessie after the primary forecast is fixed. Monitor the remaining cache blocks and training handoff."
+    "Check the fixed Claude rule against the third sample and the 153 new questions. Leave the main comparison unchanged."
   ]
 }
