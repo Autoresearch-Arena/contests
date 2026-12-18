@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-18",
-  "headline": "The submitted v4 remains pending. Always taking the public GPT-5.6 choice would lose 29 correct answers across 5960 development passages.",
+  "headline": "On 5960 development answers the revised public vote gained 11 correct and the Luna versus Sol correction added six more. Kaggle v4 remains pending.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,10 +30,10 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Cletus continues the 9B cache and Jethro continues Colton Kimi.",
-    "The Jessie evaluation stays separate."
+    "Cletus has cached 188416 answers and the full repeat is queued.",
+    "Jethro is loading Colton Kimi weights."
   ],
   "next": [
-    "Check the frozen comparisons and Kaggle receipt as they finish."
+    "Check the final calibration and runtime before committing scarce entry time."
   ]
 }
