@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-18",
-        "headline": "On the new GPT questions the public endpoint fixed 32 and lost 4 on the text classifier. Closing punctuation then fixed 3 and lost 6.",
+        "headline": "The paired Flash model ranked 261 of 400 development pairs correctly but added no repeatable advantage to our independent predictions.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,11 +40,12 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Jethro remains occupied and the third-panel six-model pass is queued.",
-          "Cletus completed the new public 27B pass and is scoring the other public models."
+          "Cletus is measuring token probabilities for the third collection.",
+          "Jethro is computing CPU scores while another job holds the GPU."
         ],
         "next": [
-          "Read the same endpoint comparison after the independent six-model and frozen native predictions."
+          "Keep the token models for comparison and leave the active entry unchanged.",
+          "Test independent evidence for GPT and Claude decisions."
         ]
       },
       "note": null
