@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-18",
-        "headline": "The new repetition signal fixed 12 and lost 20 official answers at quarter weight. Restricting it to siblings fixed 22 and lost 49.",
+        "headline": "The 27B batching test preserved all 997 winners. Native Window needs 252 calls in the two replays instead of 296.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,11 +40,11 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Cletus completed 14B and is reading its 27B weights.",
-          "The independent token finish is queued for both newer panels without waiting for Kimi."
+          "Cletus is evaluating 372 answers to 31 separate questions, with Kimi memory checks queued.",
+          "Jethro has processed the first 14 layers of the balanced set."
         ],
         "next": [
-          "Compare our Qwen finish, the public sibling adjustment and their combination with the same opening."
+          "Compare public gains on the 31 questions and finish the independent Kimi checks."
         ]
       },
       "note": null
