@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-18",
-  "headline": "Local v5 reached 1109 on two complete external replays, with a loss of six on the ten-writer new2 subset.",
+  "headline": "The context model identified 1205 official answers alone. As an adjustment it gained two over the earlier likelihood model but lost three relative to leaving both out.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,10 +30,10 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Cletus and Jethro are measuring Kirderf18.",
-    "The Mini waits for independent Colton answers and the remaining eight new2 writers."
+    "Jethro is training the position comparison. Cletus continues the eight-writer score calculations.",
+    "Kaggle v3 remains pending."
   ],
   "next": [
-    "Compare frozen v5 against v4 and v3 on Colton and the full 18-writer new2 set before selecting the next entry."
+    "Compare the position variant on the same panels before changing any selection rule."
   ]
 }
