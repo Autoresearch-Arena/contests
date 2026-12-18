@@ -1,6 +1,6 @@
 {
   "schema": "contest-feed/1",
-  "built": "2026-12-17",
+  "built": "2026-12-18",
   "contests": [
     {
       "slug": "name-that-llm",
@@ -13,8 +13,8 @@
         "contest": "name-that-llm",
         "title": "Name That LLM",
         "state": "live",
-        "updated": "2026-12-17",
-        "headline": "On 997 first-panel answers e162 gained 21 correct early but lost 11 on the fixed Triangle result.",
+        "updated": "2026-12-18",
+        "headline": "The closing change gained 14 hits on 1994 outside answers. Four remained after removing the largest publisher.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,10 +40,11 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Jethro started the within-passage test. Cletus is finishing the balanced panel."
+          "The balanced joint comparison awaits the GLM bank.",
+          "All four Spark CPU jobs remain live."
         ],
         "next": [
-          "Compare the second panel and the four-bit run before submitting another version."
+          "Compare changes on the original four-bit weights with the unprotected jump."
         ]
       },
       "note": null
