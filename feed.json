@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-19",
-        "headline": "The 9B family adjustment recovered three outside answers. None repeated on switching to 27B. Fingerprint timed out without a score.",
+        "headline": "At 10% with a time limit and no additional weight loads, extra native calls gained five correct answers in the middle timing scenario. The interval includes zero.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,11 +40,11 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Cletus is scoring reconstructed questions.",
-          "Jethro is scoring screened answers and measuring repetition on each completed 27B batch."
+          "Jethro is extending the training set and accumulating 27B history features.",
+          "Cletus continues scoring reconstructed questions."
         ],
         "next": [
-          "Fit recurrence on 27B training answers when available and check the instructed repeats."
+          "Keep the limited 10% option for independent testing. Focus on stronger token evidence."
         ]
       },
       "note": null
