@@ -14,21 +14,21 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-18",
-        "headline": "The learned rule made 93 additional calls and fixed two answers with no losses across three development samples. Estimated additional GLM time fell from 34 minutes to 11 per 4000 answers.",
+        "headline": "Fingerprint is still scoring. On reused development questions, 78 v4 fixes and 36 losses came from choosing writers ranked third or lower by the original recipe.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
-          "rank": 1849,
-          "of": 10299,
+          "rank": 1889,
+          "of": 10314,
           "best_score": 0.739,
           "metric": "balanced accuracy",
           "higher_is_better": true,
           "observed": "2026-12-18"
         },
         "entries": {
-          "used_today": 4,
+          "used_today": 0,
           "daily_limit": 5,
-          "total": 105,
+          "total": 107,
           "observed": "2026-12-18"
         },
         "spend": {
@@ -40,11 +40,12 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Cletus is verifying the 27B weights. Jethro completed Kimi layer 35 on both instructions.",
-          "The Mini is waiting for the Jessie results."
+          "Cletus is scoring Jessie with the local models.",
+          "Jethro is processing Kimi on Jessie.",
+          "The Mini will measure ranks after both sets of predictions are saved."
         ],
         "next": [
-          "Compare the cheaper screen with one opening vote and the broader rule on Jessie."
+          "Check the Fingerprint score and test whether the larger changes transfer to 153 fresh questions."
         ]
       },
       "note": null
