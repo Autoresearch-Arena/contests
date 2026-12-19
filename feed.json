@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-19",
-        "headline": "Fingerprint 60082770 remains pending. Seven token models did not supply a repeatable gain on related writers.",
+        "headline": "Fingerprint 60082770 pending. The GPT adjustment gained 0.00365 outside on the original recipe but only 0.00018 on v27.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,11 +40,10 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Jethro has scored 27,136 passages in the 27B run.",
-          "Cletus has reached GLM segment 9 of 19 on Jessie."
+          "Cletus started Jessie GLM segment 15 of 19. Jethro passed 36,000 answers on the generic run."
         ],
         "next": [
-          "Keep the original and stronger Jessie comparisons unchanged. Measure how much signal the 27B features add beyond the earlier 9B features."
+          "Check the original GPT adjustment and its direct transfer to v27 on Jessie. Retain current decisions."
         ]
       },
       "note": null
