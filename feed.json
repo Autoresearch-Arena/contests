@@ -1,6 +1,6 @@
 {
   "schema": "contest-feed/1",
-  "built": "2026-12-18",
+  "built": "2026-12-19",
   "contests": [
     {
       "slug": "name-that-llm",
@@ -13,8 +13,8 @@
         "contest": "name-that-llm",
         "title": "Name That LLM",
         "state": "live",
-        "updated": "2026-12-18",
-        "headline": "The expanded 9B features matched all 11,413 starting predictions. Training is running. Fingerprint is pending.",
+        "updated": "2026-12-19",
+        "headline": "Fingerprint 60082770 remains pending. Three runs agreed on 31 changes outside, correcting eight and losing eight.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,10 +40,11 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Cletus is training the new sequence model on CPU while scoring Flash on Colton. Jethro reached Kimi layer 77 on Jessie."
+          "Jethro is scoring fresh Kimi answers. Cletus finished Flash and is loading GLM for Colton.",
+          "The separate test on 153 fresh questions still awaits both native model results."
         ],
         "next": [
-          "Compare the two new epochs with identical continued training and check whether rounding changes writer decisions."
+          "Grade the frozen predictions first, then check the small gains from score differences on fresh questions."
         ]
       },
       "note": null
