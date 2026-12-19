@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-19",
-  "headline": "Fingerprint 60082770 remains pending. The 27B end state adds three correct on each outside panel but loses 18 against the 0.77839 research reference at home.",
+  "headline": "Fingerprint 60082770 remains pending. No change to the submission candidate.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,9 +30,10 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Jethro continues generic 27B scoring. Cletus continues the fresh Flash pass."
+    "Jethro has scored 16,384 of 63,955 passages.",
+    "Cletus continues the GLM pass on fresh questions."
   ],
   "next": [
-    "Keep the selective rule unchanged. Check the frozen reference on all three outside panels and the fresh Jessie replay after scoring."
+    "Check independent Jessie results as the reader passes finish."
   ]
 }
