@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-19",
-        "headline": "Punctuation broke even on v30. Removing shared words from the request comparison lost 46 answers outside in the preliminary run. Fingerprint timed out.",
+        "headline": "The 9B family adjustment recovered three outside answers. None repeated on switching to 27B. Fingerprint timed out without a score.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,11 +40,11 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Jethro is finishing matched prefix scores with the larger training comparison queued.",
-          "Cletus continues scoring reconstructed questions."
+          "Cletus is scoring reconstructed questions.",
+          "Jethro is scoring screened answers and measuring repetition on each completed 27B batch."
         ],
         "next": [
-          "Verify same-machine contrasts, the 27B instruction interaction and performance on Jessie."
+          "Fit recurrence on 27B training answers when available and check the instructed repeats."
         ]
       },
       "note": null
