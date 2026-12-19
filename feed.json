@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-19",
-        "headline": "Matching questions gained two official answers but shuffling gained three. The cheaper agreement check gained eight outside answers across five sets. Fingerprint timed out.",
+        "headline": "Jethro completed 63,955 scores. The common-token adjustment lost 28 answers on v30 across five publishers. Fingerprint timed out.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,10 +40,10 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Jethro continues generic scoring and Cletus continues individual requests."
+          "Jethro is measuring the two batching methods and Cletus is generating individual requests."
         ],
         "next": [
-          "Compare writer evidence at individual tokens before and after adding request context."
+          "Compare identical prefixes and then the effect of adding individual requests."
         ]
       },
       "note": null
