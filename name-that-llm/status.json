@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-18",
-  "headline": "Kaggle v4 is pending at 18:48 Eastern. The 0.754 tie has grown from two teams to 117 since last night.",
+  "headline": "One Kimi pass gained 0.02409 before final word scoring on 1994 reused answers. The word correction then gained 0.00490.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,9 +30,10 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Jethro is measuring Kimi and has the GPU storage check queued. Cletus has the paired 27B work queued after earlier jobs."
+    "Jethro reached checkpoint 76. Cletus is waiting for the shared card.",
+    "Kaggle is scoring both entries."
   ],
   "next": [
-    "Compare token weighting against displaced evidence and the unchanged lexical vote."
+    "Repeat the same stage comparison on third and Jessie when the full measurements arrive."
   ]
 }
