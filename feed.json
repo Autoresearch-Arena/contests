@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-19",
-        "headline": "Fingerprint 60082770 pending at 01:22 ET. Both Qwen repeats preserved all 32 writer decisions.",
+        "headline": "Fingerprint 60082770 remains pending. The 27B end state adds three correct on each outside panel but loses 18 against the 0.77839 research reference at home.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,11 +40,10 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Jethro has moved to the generic 27B comparison.",
-          "Cletus continues GLM with Gemma queued."
+          "Jethro continues generic 27B scoring. Cletus continues the fresh Flash pass."
         ],
         "next": [
-          "Compare the two Gemma repeats and grade the complete frozen recipe on Jessie."
+          "Keep the selective rule unchanged. Check the frozen reference on all three outside panels and the fresh Jessie replay after scoring."
         ]
       },
       "note": null
