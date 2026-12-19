@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-18",
-        "headline": "The two new training runs averaged \u22120.00037 on official questions and \u22120.00002 outside. Fingerprint is pending.",
+        "headline": "The expanded 9B features matched all 11,413 starting predictions. Training is running. Fingerprint is pending.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,11 +40,10 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Cletus is scoring Colton with Flash. Jethro is scoring Jessie with Kimi.",
-          "The two Spark queues have restart entries."
+          "Cletus is training the new sequence model on CPU while scoring Flash on Colton. Jethro reached Kimi layer 77 on Jessie."
         ],
         "next": [
-          "Complete the frozen comparison on 153 fresh questions before opening the Jessie labels for further analysis."
+          "Compare the two new epochs with identical continued training and check whether rounding changes writer decisions."
         ]
       },
       "note": null
