@@ -4,22 +4,22 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-19",
-  "headline": "Fingerprint 60082770 pending. The GPT adjustment gained 0.00365 outside on the original recipe but only 0.00018 on v27.",
+  "headline": "Fingerprint timed out. On Jessie v3 scored 0.62346 and v11 and v29 each scored 0.63108. Extra Flash reached 0.63725 with additional calls.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
-    "rank": 1889,
-    "of": 10314,
+    "rank": 1932,
+    "of": 10351,
     "best_score": 0.739,
     "metric": "balanced accuracy",
     "higher_is_better": true,
-    "observed": "2026-12-18"
+    "observed": "2026-12-19"
   },
   "entries": {
     "used_today": 0,
     "daily_limit": 5,
     "total": 107,
-    "observed": "2026-12-18"
+    "observed": "2026-12-19"
   },
   "spend": {
     "spent": 78.0,
@@ -30,9 +30,9 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Cletus started Jessie GLM segment 15 of 19. Jethro passed 36,000 answers on the generic run."
+    "Cletus finished both GLMs and is scoring Gemma for the original recipe. Jethro passed 47,000 generic answers."
   ],
   "next": [
-    "Check the original GPT adjustment and its direct transfer to v27 on Jessie. Retain current decisions."
+    "Compare the original 0.75615 recipe on the same questions. Measure Flash at fixed work."
   ]
 }
