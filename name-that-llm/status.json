@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-18",
-  "headline": "The paired 27B comparison can now use both Sparks across 63,955 answers.",
+  "headline": "Flash 3.7 and 3.8 account for 76 of the official mistakes with the right writer second. Reversing all those contests loses 159 correct choices.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,11 +30,10 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Jethro is scoring Jessie. Its generic 27B job follows the existing Kimi and reference work.",
-    "Cletus is waiting for another competition to release its GPU.",
-    "Kaggle is scoring Fingerprint and v4."
+    "Cletus has finished all three 9B models on the fresh questions.",
+    "Jethro is advancing Kimi."
   ],
   "next": [
-    "Compare the entire first generic block on both GPUs. Measure how much work transfers and grade both instructions."
+    "Test new evidence for the two Flash versions against the existing decision on close and confident calls."
   ]
 }
