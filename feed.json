@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-19",
-        "headline": "Jethro completed 63,955 scores. The common-token adjustment lost 28 answers on v30 across five publishers. Fingerprint timed out.",
+        "headline": "The v30 opening saved 108 seconds on Jethro for 997 passages. One final answer improved. Fingerprint timed out.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,10 +40,11 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Jethro is measuring the two batching methods and Cletus is generating individual requests."
+          "Jethro started matching instructions across both Qwen models.",
+          "Cletus is building individual requests."
         ],
         "next": [
-          "Compare identical prefixes and then the effect of adding individual requests."
+          "Score Qwen Max separately on 3,947 outside passages and check the request handoff."
         ]
       },
       "note": null
