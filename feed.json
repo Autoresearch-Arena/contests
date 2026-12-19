@@ -14,7 +14,7 @@
         "title": "Name That LLM",
         "state": "live",
         "updated": "2026-12-19",
-        "headline": "Fingerprint 60082770 remains pending. Three runs agreed on 31 changes outside, correcting eight and losing eight.",
+        "headline": "Areeb 60082770 pending at 00:54 ET. Jessie Kimi finished all 2754 answers. All 32 frozen repeat decisions held.",
         "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
         "deadline": "2027-01-13",
         "board": {
@@ -40,11 +40,11 @@
           "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
         },
         "running": [
-          "Jethro is scoring fresh Kimi answers. Cletus finished Flash and is loading GLM for Colton.",
-          "The separate test on 153 fresh questions still awaits both native model results."
+          "Jethro moved to Qwen 27B on Colton.",
+          "Cletus is processing the ninth GLM segment on Colton."
         ],
         "next": [
-          "Grade the frozen predictions first, then check the small gains from score differences on fresh questions."
+          "Score the frozen 0.75615 recipe after GLM on Jessie. Keep the rare token change out of the entry."
         ]
       },
       "note": null
