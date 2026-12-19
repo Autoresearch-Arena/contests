@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-18",
-  "headline": "Exact phrase odds fixed 57 and lost 57 outside. Adjusting for shared questions lost four outside. Keep the existing entry.",
+  "headline": "The paired 27B comparison can now use both Sparks across 63,955 answers.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,11 +30,11 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Jethro has reached layer 89 on the third sample.",
-    "Cletus completed both CPU comparisons while the GPU remained occupied.",
-    "Fingerprint and v4 await scores."
+    "Jethro is scoring Jessie. Its generic 27B job follows the existing Kimi and reference work.",
+    "Cletus is waiting for another competition to release its GPU.",
+    "Kaggle is scoring Fingerprint and v4."
   ],
   "next": [
-    "Compare frozen predictions with the submitted versions once the full third sample finishes."
+    "Compare the entire first generic block on both GPUs. Measure how much work transfers and grade both instructions."
   ]
 }
