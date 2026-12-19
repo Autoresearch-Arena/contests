@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-19",
-  "headline": "Fingerprint timed out. On Jessie v3 scored 0.62346 and v11 and v29 each scored 0.63108. Extra Flash reached 0.63725 with additional calls.",
+  "headline": "Matching questions gained two official answers but shuffling gained three. The cheaper agreement check gained eight outside answers across five sets. Fingerprint timed out.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,9 +30,9 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Cletus finished both GLMs and is scoring Gemma for the original recipe. Jethro passed 47,000 generic answers."
+    "Jethro continues generic scoring and Cletus continues individual requests."
   ],
   "next": [
-    "Compare the original 0.75615 recipe on the same questions. Measure Flash at fixed work."
+    "Compare writer evidence at individual tokens before and after adding request context."
   ]
 }
