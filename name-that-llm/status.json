@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-18",
-  "headline": "Fingerprint is still scoring. On reused development questions, 78 v4 fixes and 36 losses came from choosing writers ranked third or lower by the original recipe.",
+  "headline": "Kaggle still lists unchanged Fingerprint 60082770 as pending. The sequence experiment has started on Cletus.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,11 +30,10 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Cletus is scoring Jessie with the local models.",
-    "Jethro is processing Kimi on Jessie.",
-    "The Mini will measure ranks after both sets of predictions are saved."
+    "Cletus and Jethro are scoring Jessie.",
+    "The Mini will grade both networks when ready."
   ],
   "next": [
-    "Check the Fingerprint score and test whether the larger changes transfer to 153 fresh questions."
+    "Compare both networks across the five official question partitions and seven development collections. Check the frozen recipe on 153 fresh questions."
   ]
 }
