@@ -4,7 +4,7 @@
   "title": "Name That LLM",
   "state": "live",
   "updated": "2026-12-19",
-  "headline": "Cletus reconstructed 63,955 questions. No word overlap adjustment beat v30 reliably. Fingerprint timed out.",
+  "headline": "Punctuation broke even on v30. Removing shared words from the request comparison lost 46 answers outside in the preliminary run. Fingerprint timed out.",
   "kaggle_url": "https://www.kaggle.com/competitions/name-that-llm",
   "deadline": "2027-01-13",
   "board": {
@@ -30,10 +30,10 @@
     "note": "Rented graphics cards on Vast, 2-3 Dec 2026 only, about $78 (receipts: Team 4TB vast-nextwave-20261202/LEDGER.log and Vast invoices). Earlier rentals and paid chatbot data from October and November are not summed here."
   },
   "running": [
-    "Cletus is scoring individual requests and will recompute generic scores because the two Sparks differed.",
-    "Jethro is scoring matched prefixes."
+    "Jethro is finishing matched prefix scores with the larger training comparison queued.",
+    "Cletus continues scoring reconstructed questions."
   ],
   "next": [
-    "Compare request effects outside repeated words against rotated positions. Confirm with same-machine scores."
+    "Verify same-machine contrasts, the 27B instruction interaction and performance on Jessie."
   ]
 }
